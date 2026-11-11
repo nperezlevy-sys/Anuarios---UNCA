@@ -1,0 +1,156 @@
+import re
+from pathlib import Path
+
+import pandas as pd
+import pdfplumber
+
+CARPETA_PDF = Path("data/raw")
+
+# Columnas que puede tener un cuadro, según el año
+COLUMNAS_6 = ["alumnos", "nuevos_inscriptos", "nuevos_primera_vez",
+              "nuevos_equivalencia", "reinscriptos", "egresados"]
+COLUMNAS_4 = ["alumnos", "nuevos_inscriptos", "reinscriptos", "egresados"]
+COLUMNAS = COLUMNAS_6   # esquema único: las que falten quedan vacías (NA)
+
+# Título: "Cuadro 1.4. <ámbito> - Nuevos Inscriptos..." o "Cuadro 1 <ámbito> - Alumnos..."
+PATRON_TITULO = re.compile(
+    r"Cuadro\s+(?P<cuadro>\d+(?:\.\d+)?)\.?\s+(?P<ambito>.+?)\s*-\s*(?:Alumnos|Nuevos)"
+)
+
+# Filas que marcan un bloque (no llevan nombre de carrera)
+PATRON_BLOQUE = re.compile(r"^(TOTAL|Sexo Masculino|Sexo Femenino)\s+((?:\d+\s*)+)$")
+
+
+def _patron_fila(n):
+    """Una fila de datos = un nombre + exactamente n números al final."""
+    return re.compile(r"^(?P<nombre>.+?)\s+" + r"\s+".join([r"(\d+)"] * n) + r"$")
+
+
+def _detectar_n_columnas(lineas):
+    """Cuenta cuántos números tiene la fila TOTAL de la página (4 o 6)."""
+    for linea in lineas:
+        m = PATRON_BLOQUE.match(linea.strip())
+        if m:
+            return len(m.group(2).split())
+    return None
+
+
+def extraer_cuadro(anio, pagina, sexo_inicial=None):
+    """Lee UNA página del anuario `anio` y devuelve sus filas en un DataFrame."""
+    ruta = CARPETA_PDF / f"{anio}.pdf"
+    with pdfplumber.open(ruta) as pdf:
+        texto = pdf.pages[pagina - 1].extract_text() or ""
+
+    lineas = texto.split("\n")
+    m_titulo = PATRON_TITULO.search(" ".join(lineas[:3]))
+    if not m_titulo:
+        raise ValueError(f"{anio} p.{pagina}: no encontré el título 'Cuadro ...'")
+    cuadro = m_titulo.group("cuadro")
+    ambito = re.sub(r"\s+", " ", m_titulo.group("ambito")).strip()
+
+    n = _detectar_n_columnas(lineas)
+    if n not in (4, 6):
+        raise ValueError(f"{anio} p.{pagina}: no pude saber cuántas columnas numéricas "
+                         f"tiene la tabla (encontré: {n}).")
+    columnas = COLUMNAS_6 if n == 6 else COLUMNAS_4
+    patron = _patron_fila(n)
+
+    filas = []
+    sexo = sexo_inicial
+    for linea in lineas:
+        m = patron.match(linea.strip())
+        if not m:
+            continue
+        nombre = m.group("nombre").strip()
+        valores = [int(v) for v in m.groups()[1:]]
+
+        # Las filas TOTAL / Sexo Masculino / Sexo Femenino marcan el bloque
+        es_total = True
+        if nombre.upper() == "TOTAL":
+            sexo = "Total"
+        elif nombre.startswith("Sexo Masculino"):
+            sexo = "Masculino"
+        elif nombre.startswith("Sexo Femenino"):
+            sexo = "Femenino"
+        else:
+            es_total = False
+
+        if sexo is None:
+            raise ValueError(
+                f"{anio} p.{pagina}: hay filas antes de saber el sexo. "
+                f"Pasá sexo_inicial='Masculino' (o el que corresponda)."
+            )
+        fila = {c: pd.NA for c in COLUMNAS}
+        fila.update(dict(zip(columnas, valores)))
+        filas.append({
+            "anio": anio, "pagina": pagina, "cuadro": cuadro, "ambito": ambito,
+            "sexo": sexo, "nombre": "TOTAL" if es_total else nombre,
+            "es_total": es_total, **fila,
+        })
+    df = pd.DataFrame(filas)
+    if not df.empty:
+        df[COLUMNAS] = df[COLUMNAS].astype("Int64")
+    return df
+
+
+def extraer_paginas(anio, paginas):
+    """Junta varias páginas (ej: [15, 16, 17]) en un solo DataFrame."""
+    return pd.concat([extraer_cuadro(anio, p) for p in paginas], ignore_index=True)
+
+
+def validar(df):
+    """Devuelve una lista de problemas encontrados (vacía = todo bien)."""
+    problemas = []
+    claves = ["cuadro", "ambito", "sexo"]
+    activas = [c for c in COLUMNAS if df[c].notna().any()]   # las que existen ese año
+
+    # 1) las filas de detalle deben sumar la fila TOTAL de su bloque
+    detalle = df[~df.es_total].groupby(claves)[activas].sum()
+    total = df[df.es_total].groupby(claves)[activas].sum()
+    dif = (detalle - total).abs().sum(axis=1)
+    for clave, d in dif[dif != 0].items():
+        problemas.append(f"Suma != total en {clave}: diferencia {d}")
+
+    # 2) Masculino + Femenino = Total
+    t = df[df.es_total].groupby(claves)[activas].sum()
+    for (cu, am), _ in t.groupby(level=[0, 1]):
+        try:
+            d = (t.loc[(cu, am, "Masculino")] + t.loc[(cu, am, "Femenino")]
+                 - t.loc[(cu, am, "Total")]).abs().sum()
+            if d != 0:
+                problemas.append(f"M + F != Total en {cu} {am}: {d}")
+        except KeyError:
+            problemas.append(f"Falta algún bloque de sexo en {cu} {am}")
+
+    # 3) coherencias internas de cada fila
+    if "nuevos_primera_vez" in activas:
+        mal1 = df[df.nuevos_inscriptos != df.nuevos_primera_vez + df.nuevos_equivalencia]
+    else:
+        mal1 = df.iloc[0:0]
+    mal2 = df[df.alumnos != df.nuevos_inscriptos + df.reinscriptos]
+    for _, f in pd.concat([mal1, mal2]).drop_duplicates().iterrows():
+        problemas.append(f"Fila incoherente: {f.cuadro} {f.sexo} {f.nombre}")
+
+    # 4) nombres repetidos dentro de un mismo bloque
+    det = df[~df.es_total]
+    rep = det[det.duplicated(["cuadro", "ambito", "sexo", "nombre"], keep=False)]
+    for _, f in rep.iterrows():
+        problemas.append(f"Nombre repetido: {f.cuadro} {f.sexo} '{f.nombre}' (p.{f.pagina})")
+
+    return list(dict.fromkeys(problemas))   # sin avisos repetidos
+
+
+def buscar_paginas(anio, hasta_pagina=80):
+    """Busca en qué páginas están el Cuadro 1 y los Cuadros 1.1, 1.2, ...
+    Devuelve una lista de (numero_de_pagina, numero_de_cuadro)."""
+    ruta = CARPETA_PDF / f"{anio}.pdf"
+    encontradas = []
+    with pdfplumber.open(ruta) as pdf:
+        for n, pagina in enumerate(pdf.pages[:hasta_pagina], start=1):
+            # Solo miro el 20% de arriba de la página, donde está el título
+            arriba = pagina.crop((0, 0, pagina.width, pagina.height * 0.2))
+            texto = arriba.extract_text() or ""
+            m = PATRON_TITULO.search(" ".join(texto.split("\n")[:3]))
+            if m and re.fullmatch(r"1(\.\d+)?", m.group("cuadro")):
+                encontradas.append((n, m.group("cuadro")))
+    return encontradas
