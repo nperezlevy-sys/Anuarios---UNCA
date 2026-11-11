@@ -1,0 +1,295 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,egresados
+2018,10,1,Universidad Nacional de Catamarca,Total,TOTAL,True,14241,3576,,,10665,490
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS AGRARIAS,False,526,100,,,426,16
+2018,10,1,Universidad Nacional de Catamarca,Total,ESCUELA DE ARQUEOLOGIA,False,135,43,,,92,1
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE DERECHO,False,2081,629,,,1452,28
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,1488,270,,,1218,70
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,3568,826,,,2742,156
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE HUMANIDADES,False,3391,808,,,2583,123
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS DE LA SALUD,False,1380,378,,,1002,34
+2018,10,1,Universidad Nacional de Catamarca,Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,1672,522,,,1150,62
+2018,10,1,Universidad Nacional de Catamarca,Masculino,TOTAL,True,6156,1577,,,4579,179
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,291,45,,,246,9
+2018,10,1,Universidad Nacional de Catamarca,Masculino,ESCUELA DE ARQUEOLOGIA,False,62,24,,,38,0
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE DERECHO,False,854,267,,,587,10
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,614,114,,,500,29
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1853,445,,,1408,55
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE HUMANIDADES,False,945,208,,,737,33
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,405,128,,,277,7
+2018,10,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,1132,346,,,786,36
+2018,10,1,Universidad Nacional de Catamarca,Femenino,TOTAL,True,8085,1999,,,6086,311
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,235,55,,,180,7
+2018,10,1,Universidad Nacional de Catamarca,Femenino,ESCUELA DE ARQUEOLOGIA,False,73,19,,,54,1
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE DERECHO,False,1227,362,,,865,18
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,874,156,,,718,41
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1715,381,,,1334,101
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE HUMANIDADES,False,2446,600,,,1846,90
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,975,250,,,725,27
+2018,10,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,540,176,,,364,26
+2018,12,1.1,Facultad de Ciencias Agrarias,Total,TOTAL,True,526,100,,,426,16
+2018,12,1.1,Facultad de Ciencias Agrarias,Total,Ingeniería Agronómica,False,403,55,,,348,16
+2018,12,1.1,Facultad de Ciencias Agrarias,Total,Ingeniería de Paisajes,False,32,9,,,23,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Total,Tecnicatura Universitario en Parques y Jardines,False,56,18,,,38,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Total,Tecnicatura Universitario en Procesamiento Agroalimentario,False,35,18,,,17,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,291,45,,,246,9
+2018,12,1.1,Facultad de Ciencias Agrarias,Masculino,Ingeniería Agronómica,False,244,30,,,214,9
+2018,12,1.1,Facultad de Ciencias Agrarias,Masculino,Ingeniería de Paisajes,False,9,1,,,8,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Masculino,Tecnicatura Universitario en Parques y Jardines,False,22,6,,,16,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Masculino,Tecnicatura Universitario en Procesamiento Agroalimentario,False,16,8,,,8,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,235,55,,,180,7
+2018,12,1.1,Facultad de Ciencias Agrarias,Femenino,Ingeniería Agronómica,False,159,25,,,134,7
+2018,12,1.1,Facultad de Ciencias Agrarias,Femenino,Ingeniería de Paisajes,False,23,8,,,15,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Femenino,Tecnicatura Universitario en Parques y Jardines,False,34,12,,,22,0
+2018,12,1.1,Facultad de Ciencias Agrarias,Femenino,Tecnicatura Universitario en Procesamiento Agroalimentario,False,19,10,,,9,0
+2018,13,1.2,Escuela de Arqueología,Total,TOTAL,True,135,43,,,92,1
+2018,13,1.2,Escuela de Arqueología,Total,Licenciado en Antropológica Social y Cultural,False,42,22,,,20,0
+2018,13,1.2,Escuela de Arqueología,Total,Licenciado en Arqueología,False,62,9,,,53,1
+2018,13,1.2,Escuela de Arqueología,Total,Licenciado en Patrimonio Cultural,False,31,12,,,19,0
+2018,13,1.2,Escuela de Arqueología,Masculino,TOTAL,True,62,24,,,38,0
+2018,13,1.2,Escuela de Arqueología,Masculino,Licenciado en Antropológica Social y Cultural,False,21,11,,,10,0
+2018,13,1.2,Escuela de Arqueología,Masculino,Licenciado en Arqueología,False,27,6,,,21,0
+2018,13,1.2,Escuela de Arqueología,Masculino,Licenciado en Patrimonio Cultural,False,14,7,,,7,0
+2018,13,1.2,Escuela de Arqueología,Femenino,TOTAL,True,73,19,,,54,1
+2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Antropológica Social y Cultural,False,21,11,,,10,0
+2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,35,3,,,32,1
+2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Patrimonio Cultural,False,17,5,,,12,0
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,1488,270,,,1218,70
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1164,211,,,953,50
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Administración,False,206,59,,,147,7
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Gestión de Educación Superior,False,13,0,,,13,1
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Gestión Pública,False,73,0,,,73,6
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Tecnicatura en Administración de Educación Superior,False,32,0,,,32,6
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,TOTAL,True,614,114,,,500,29
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Contador Público Nacional,False,480,93,,,387,19
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Administración,False,86,21,,,65,4
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Gestión de Educación Superior,False,5,0,,,5,1
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Gestión Pública,False,29,0,,,29,2
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Tecnicatura en Administración de Educación Superior,False,14,0,,,14,3
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,TOTAL,True,874,156,,,718,41
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Contador Público Nacional,False,684,118,,,566,31
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Administración,False,120,38,,,82,3
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Gestión de Educación Superior,False,8,0,,,8,0
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Gestión Pública,False,44,0,,,44,4
+2018,16,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Tecnicatura en Administración de Educación Superior,False,18,0,,,18,3
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,TOTAL,True,3568,826,,,2742,156
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Ciencias Ambientales,False,128,27,,,101,7
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Ciencias Biológicas,False,276,39,,,237,4
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Computación,False,5,0,,,5,4
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Matemática,False,195,71,,,124,3
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de las Ciencias Experimentales,False,98,48,,,50,6
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Estadística,False,2,0,,,2,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Física,False,63,7,,,56,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Matemática,False,85,13,,,72,3
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Química,False,115,15,,,100,2
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología,False,1,0,,,1,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología Educativa,False,28,0,,,28,1
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología Educativa ( Ciclo Complementación),False,34,34,,,0,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Biología,False,707,117,,,590,62
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Computación,False,173,38,,,135,4
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Computación (Ciclo de Profesorado),False,149,38,,,111,23
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Física,False,59,9,,,50,7
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Ciencias Naturales,False,30,0,,,30,5
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Matemática,False,190,38,,,152,13
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Química,False,109,16,,,93,2
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Tecnología,False,5,0,,,5,1
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,1
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Energías Renovables,False,52,30,,,22,1
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Física Médica,False,3,0,,,3,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática,False,245,0,,,245,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientacion en Diseño Web,False,225,99,,,126,0
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientacion en Mantenimiento de Equipos,False,246,81,,,165,1
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientacion en Redes,False,233,89,,,144,2
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura Químico Universitario,False,100,17,,,83,2
+2018,18,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura Universitario en Tecnología Educativa,False,12,0,,,12,2
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,TOTAL,True,1853,445,,,1408,55
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Ciencias Ambientales,False,51,14,,,37,4
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Ciencias Biológicas,False,84,12,,,72,1
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Computación,False,5,0,,,5,4
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Matemática,False,81,22,,,59,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de las Ciencias Experimentales,False,37,14,,,23,3
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Estadística,False,1,0,,,1,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Física,False,44,4,,,40,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Matemática,False,41,8,,,33,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Química,False,38,7,,,31,2
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología,False,1,0,,,1,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología Educativa,False,11,0,,,11,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología Educativa ( Ciclo Complementación),False,14,14,,,0,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Biología,False,204,31,,,173,15
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Computación,False,118,25,,,93,1
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Computación (Ciclo de Profesorado),False,101,20,,,81,12
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Física,False,38,6,,,32,3
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Ciencias Naturales,False,9,0,,,9,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Matemática,False,86,19,,,67,5
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Química,False,24,3,,,21,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Tecnología,False,3,0,,,3,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Energías Renovables,False,34,20,,,14,1
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Física Médica,False,2,0,,,2,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática,False,200,0,,,200,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientacion en Diseño Web,False,174,78,,,96,0
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientacion en Mantenimiento de Equipos,False,216,70,,,146,1
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientacion en Redes,False,199,75,,,124,2
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura Químico Universitario,False,32,3,,,29,1
+2018,19,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura Universitario en Tecnología Educativa,False,5,0,,,5,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,TOTAL,True,1715,381,,,1334,101
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Ciencias Ambientales,False,77,13,,,64,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Ciencias Biológicas,False,192,27,,,165,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Computación,False,0,0,,,0,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Matemática,False,114,49,,,65,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de las Ciencias Experimentales,False,61,34,,,27,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Estadística,False,1,0,,,1,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Física,False,19,3,,,16,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Matemática,False,44,5,,,39,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Química,False,77,8,,,69,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología,False,0,0,,,0,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología Educativa,False,17,0,,,17,1
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología Educativa ( Ciclo Complementación),False,20,20,,,0,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Biología,False,503,86,,,417,47
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Computación,False,55,13,,,42,3
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Computación (Ciclo de Profesorado),False,48,18,,,30,11
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Física,False,21,3,,,18,4
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Ciencias Naturales,False,21,0,,,21,5
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Matemática,False,104,19,,,85,8
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Química,False,85,13,,,72,2
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Tecnología,False,2,0,,,2,1
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,1
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Energías Renovables,False,18,10,,,8,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Física Médica,False,1,0,,,1,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática,False,45,0,,,45,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientacion en Diseño Web,False,51,21,,,30,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientacion en Mantenimiento de Equipos,False,30,11,,,19,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientacion en Redes,False,34,14,,,20,0
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura Químico Universitario,False,68,14,,,54,1
+2018,21,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura Universitario en Tecnología Educativa,False,7,0,,,7,2
+2018,22,1.6,Facultad de Humanidades,Total,TOTAL,True,3391,808,,,2583,123
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Ciencias de la Educación,False,92,9,,,83,1
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Comunicación Social,False,20,3,,,17,2
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Educación Especial (* ),False,42,0,,,42,0
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Filosofía,False,16,4,,,12,1
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Francés,False,21,4,,,17,0
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Geografía,False,97,33,,,64,2
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Gestión Educativa,False,128,7,,,121,2
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Historia,False,90,9,,,81,1
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Inglés,False,47,17,,,30,0
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Letras,False,297,103,,,194,1
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Nivel Inicial,False,0,0,,,0,0
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Psicopedagogía,False,476,151,,,325,18
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Trabajo Social,False,469,97,,,372,16
+2018,22,1.6,Facultad de Humanidades,Total,Licenciatura en Turismo,False,0,0,,,0,0
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Ciencias de la Educación,False,359,95,,,264,12
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Filosofía,False,70,18,,,52,0
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Filosofía y Ciencias de la Educación,False,63,0,,,63,9
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Francés,False,40,16,,,24,1
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Geografía,False,206,44,,,162,7
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Historia,False,226,50,,,176,3
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Inglés,False,294,57,,,237,31
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado en Letras,False,148,38,,,110,8
+2018,22,1.6,Facultad de Humanidades,Total,Profesorado Superior en Inglés,False,0,0,,,0,0
+2018,22,1.6,Facultad de Humanidades,Total,Traductorado Público Nacional en Francés,False,29,11,,,18,1
+2018,22,1.6,Facultad de Humanidades,Total,Traductorado Público Nacional en Inglés,False,161,42,,,119,7
+2018,24,1.6,Facultad de Humanidades,Masculino,TOTAL,True,945,208,,,737,33
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Ciencias de la Educación,False,27,3,,,24,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Comunicación Social,False,10,0,,,10,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Educación Especial (* ),False,2,0,,,2,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Filosofía,False,12,3,,,9,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Francés,False,7,2,,,5,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Geografía,False,51,16,,,35,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Gestión Educativa,False,35,1,,,34,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Historia,False,44,6,,,38,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Inglés,False,15,3,,,12,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Letras,False,47,17,,,30,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Nivel Inicial,False,0,0,,,0,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Psicopedagogía,False,57,1,,,56,6
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Trabajo Social,False,112,27,,,85,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Licenciatura en Turismo,False,0,0,,,0,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Ciencias de la Educación,False,75,25,,,50,2
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Filosofía,False,33,7,,,26,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Filosofía y Ciencias de la Educación,False,16,0,,,16,4
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Francés,False,10,2,,,8,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Geografía,False,106,25,,,81,5
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Historia,False,119,28,,,91,1
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Inglés,False,77,15,,,62,5
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado en Letras,False,31,6,,,25,2
+2018,24,1.6,Facultad de Humanidades,Masculino,Profesorado Superior en Inglés,False,0,0,,,0,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Francés,False,14,7,,,7,0
+2018,24,1.6,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Inglés,False,45,14,,,31,2
+2018,26,1.6,Facultad de Humanidades,Femenino,TOTAL,True,2446,600,,,1846,90
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Ciencias de la Educación,False,65,6,,,59,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Comunicación Social,False,10,3,,,7,1
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Educación Especial (* ),False,40,0,,,40,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Filosofía,False,4,1,,,3,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Francés,False,14,2,,,12,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Geografía,False,46,17,,,29,1
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Gestión Educativa,False,93,6,,,87,2
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Historia,False,46,3,,,43,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Inglés,False,32,14,,,18,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Letras,False,250,86,,,164,1
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Nivel Inicial,False,0,0,,,0,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Psicopedagogía,False,419,150,,,269,12
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Trabajo Social,False,357,70,,,287,16
+2018,26,1.6,Facultad de Humanidades,Femenino,Licenciatura en Turismo,False,0,0,,,0,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Ciencias de la Educación,False,284,70,,,214,10
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Filosofía,False,37,11,,,26,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Filosofía y Ciencias de la Educación,False,47,0,,,47,5
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Francés,False,30,14,,,16,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Geografía,False,100,19,,,81,2
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Historia,False,107,22,,,85,2
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Inglés,False,217,42,,,175,26
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado en Letras,False,117,32,,,85,6
+2018,26,1.6,Facultad de Humanidades,Femenino,Profesorado Superior en Inglés,False,0,0,,,0,0
+2018,26,1.6,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Francés,False,15,4,,,11,1
+2018,26,1.6,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Inglés,False,116,28,,,88,5
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,TOTAL,True,1380,378,,,1002,34
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Bromatología,False,105,10,,,95,1
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Educación Física,False,176,58,,,118,7
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Enfermería,False,357,91,,,266,7
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Nutrición,False,465,153,,,312,6
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Obstetricia,False,20,0,,,20,4
+2018,27,1.7,Facultad de Ciencias de la Salud,Total,Tecnicatura en Hemoterapia,False,257,66,,,191,9
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,TOTAL,True,405,128,,,277,7
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Bromatología,False,34,5,,,29,0
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Educación Física,False,130,42,,,88,6
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Enfermería,False,102,33,,,69,1
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Nutrición,False,87,39,,,48,0
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Obstetricia,False,0,0,,,0,0
+2018,27,1.7,Facultad de Ciencias de la Salud,Masculino,Tecnicatura en Hemoterapia,False,52,9,,,43,0
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,TOTAL,True,975,250,,,725,27
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Bromatología,False,71,5,,,66,1
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Educación Física,False,46,16,,,30,1
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Enfermería,False,255,58,,,197,6
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Nutrición,False,378,114,,,264,6
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Obstetricia,False,20,0,,,20,4
+2018,27,1.7,Facultad de Ciencias de la Salud,Femenino,Tecnicatura en Hemoterapia,False,205,57,,,148,9
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,TOTAL,True,1672,522,,,1150,62
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Arquitectura,False,339,339,,,0,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería de Minas,False,205,14,,,191,5
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería Electrónica,False,209,45,,,164,5
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería en Agrimensura,False,190,22,,,168,4
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería en Informática,False,261,55,,,206,3
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciatura en Geología,False,142,13,,,129,16
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciatura en Sistema de Información,False,20,0,,,20,4
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria en Higiene y Seguridad,False,222,1,,,221,17
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria en Minas,False,35,7,,,28,6
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria Industrial,False,49,26,,,23,2
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,TOTAL,True,1132,346,,,786,36
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Arquitectura,False,210,210,,,0,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería de Minas,False,121,11,,,110,3
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería Electrónica,False,177,36,,,141,5
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería en Agrimensura,False,124,13,,,111,4
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería en Informática,False,214,48,,,166,3
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciatura en Geología,False,63,5,,,58,4
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciatura en Sistema de Información,False,12,0,,,12,2
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria en Higiene y Seguridad,False,141,0,,,141,8
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria en Minas,False,28,2,,,26,5
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria Industrial,False,42,21,,,21,2
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,TOTAL,True,559,205,,,354,26
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Arquitectura,False,129,129,,,0,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería de Minas,False,88,34,,,54,2
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería Electrónica,False,66,9,,,57,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería en Agrimensura,False,47,7,,,40,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería en Informática,False,47,7,,,40,0
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciatura en Geología,False,79,8,,,71,12
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciatura en Sistema de Información,False,8,0,,,8,2
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria en Higiene y Seguridad,False,81,1,,,80,9
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria en Minas,False,7,5,,,2,1
+2018,29,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria Industrial,False,7,5,,,2,0

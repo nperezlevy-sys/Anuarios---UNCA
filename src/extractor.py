@@ -1,9 +1,12 @@
+import logging
 import re
 from pathlib import Path
 
 import pandas as pd
 import pdfplumber
 
+# Silenciar avisos molestos de pdfminer (la librería que usa pdfplumber por debajo)
+logging.getLogger("pdfminer").setLevel(logging.ERROR)
 CARPETA_PDF = Path("data/raw")
 
 # Columnas que puede tener un cuadro, según el año
@@ -147,9 +150,15 @@ def buscar_paginas(anio, hasta_pagina=80):
     encontradas = []
     with pdfplumber.open(ruta) as pdf:
         for n, pagina in enumerate(pdf.pages[:hasta_pagina], start=1):
-            # Solo miro el 20% de arriba de la página, donde está el título
-            arriba = pagina.crop((0, 0, pagina.width, pagina.height * 0.2))
-            texto = arriba.extract_text() or ""
+            try:
+                # Solo miro el 20% de arriba de la página, donde está el título.
+                # Uso los límites reales de la página (algunas no empiezan en 0).
+                x0, arriba, x1, abajo = pagina.bbox
+                zona = pagina.crop((x0, arriba, x1, arriba + (abajo - arriba) * 0.2))
+                texto = zona.extract_text() or ""
+            except ValueError:
+                # Si el recorte falla, leo la página entera
+                texto = pagina.extract_text() or ""
             m = PATRON_TITULO.search(" ".join(texto.split("\n")[:3]))
             if m and re.fullmatch(r"1(\.\d+)?", m.group("cuadro")):
                 encontradas.append((n, m.group("cuadro")))

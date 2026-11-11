@@ -1,0 +1,298 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,egresados
+2017,9,1,Universidad Nacional de Catamarca,Total,TOTAL,True,13007,3699,,,9308,408
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,1385,251,,,1134,83
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS DE LA SALUD,False,1423,304,,,1119,40
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE HUMANIDADES,False,3215,984,,,2231,107
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,3091,1222,,,1869,104
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,1532,264,,,1268,49
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS AGRARIAS,False,423,84,,,339,11
+2017,9,1,Universidad Nacional de Catamarca,Total,ESCUELA DE ARQUEOLOGIA,False,139,56,,,83,1
+2017,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE DERECHO,False,1799,534,,,1265,13
+2017,9,1,Universidad Nacional de Catamarca,Masculino,TOTAL,True,5690,1772,,,3918,174
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,980,172,,,808,66
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,401,97,,,304,12
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE HUMANIDADES,False,980,270,,,710,36
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1629,806,,,823,30
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,654,116,,,538,20
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,244,53,,,191,6
+2017,9,1,Universidad Nacional de Catamarca,Masculino,ESCUELA DE ARQUEOLOGIA,False,70,32,,,38,0
+2017,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE DERECHO,False,732,226,,,506,4
+2017,9,1,Universidad Nacional de Catamarca,Femenino,TOTAL,True,7317,1927,,,5390,234
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,405,79,,,326,17
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,1022,207,,,815,28
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE HUMANIDADES,False,2235,714,,,1521,71
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1462,416,,,1046,74
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,878,148,,,730,29
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,179,31,,,148,5
+2017,9,1,Universidad Nacional de Catamarca,Femenino,ESCUELA DE ARQUEOLOGIA,False,69,24,,,45,1
+2017,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE DERECHO,False,1067,308,,,759,9
+2017,11,1.1,Escuela de Arqueología,Total,TOTAL,True,139,56,,,83,1
+2017,11,1.1,Escuela de Arqueología,Total,Licenciado en Antropológica Social y Cultural,False,33,15,,,18,0
+2017,11,1.1,Escuela de Arqueología,Total,Licenciado en Arqueología,False,73,10,,,63,1
+2017,11,1.1,Escuela de Arqueología,Total,Licenciado en Patrimonio Cultural,False,33,31,,,2,0
+2017,11,1.1,Escuela de Arqueología,Masculino,TOTAL,True,70,32,,,38,0
+2017,11,1.1,Escuela de Arqueología,Masculino,Licenciado en Antropológica Social y Cultural,False,19,9,,,10,0
+2017,11,1.1,Escuela de Arqueología,Masculino,Licenciado en Arqueología,False,37,9,,,28,0
+2017,11,1.1,Escuela de Arqueología,Masculino,Licenciado en Patrimonio Cultural,False,14,14,,,0,0
+2017,11,1.1,Escuela de Arqueología,Femenino,TOTAL,True,69,24,,,45,1
+2017,11,1.1,Escuela de Arqueología,Femenino,Licenciado en Antropológica Social y Cultural,False,14,6,,,8,0
+2017,11,1.1,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,36,1,,,35,1
+2017,11,1.1,Escuela de Arqueología,Femenino,Licenciado en Patrimonio Cultural,False,19,17,,,2,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Total,TOTAL,True,423,84,,,339,11
+2017,12,1.2,Facultad de Ciencias Agrarias,Total,Ingeniero A grónomo,False,335,56,,,279,10
+2017,12,1.2,Facultad de Ciencias Agrarias,Total,Ingeniero de Paisajes,False,22,5,,,17,1
+2017,12,1.2,Facultad de Ciencias Agrarias,Total,Técnico Universitario en Parques y Jardines,False,47,16,,,31,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Total,Técnico Universitario en Procesamiento Agroalimentario,False,19,7,,,12,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,244,53,,,191,6
+2017,12,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero Agrónomo,False,206,35,,,171,5
+2017,12,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero de Paisajes,False,10,3,,,7,1
+2017,12,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico Universitario en Parques y Jardines,False,20,11,,,9,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico Universitario en Procesamiento Agroalimentario,False,8,4,,,4,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,179,31,,,148,5
+2017,12,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero Agrónomo,False,129,21,,,108,5
+2017,12,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero de Paisajes,False,12,2,,,10,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico Universitario en Parques y Jardines,False,27,5,,,22,0
+2017,12,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico Universitario en Procesamiento Agroalimentario,False,11,3,,,8,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,1532,264,,,1268,49
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1162,197,,,965,35
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Administración,False,200,66,,,134,6
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Técnico Universitario en Administración Pública,False,0,0,,,0,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Técnico en Administración de Educación Superior,False,48,0,,,48,3
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Gestión Pública,False,99,0,,,99,4
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Gestión de Educación Superior,False,23,1,,,22,1
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,TOTAL,True,654,116,,,538,20
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Contador Público Nacional,False,492,88,,,404,17
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Administración,False,92,28,,,64,2
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Técnico Universitario en Administración Pública,False,0,0,,,0,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Técnico en Administración de Educación Superior,False,21,0,,,21,1
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Gestión Pública,False,40,0,,,40,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Gestión de Educación Superior,False,9,0,,,9,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,TOTAL,True,878,148,,,730,29
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Contador Público Nacional,False,670,109,,,561,18
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Administración,False,108,38,,,70,4
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Técnico Universitario en Administración Pública,False,0,0,,,0,0
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Técnico en Administración de Educación Superior,False,27,0,,,27,2
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Gestión Pública,False,59,0,,,59,4
+2017,13,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Gestión de Educación Superior,False,14,1,,,13,1
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,TOTAL,True,3091,1222,,,1869,104
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Química,False,105,22,,,83,7
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Química,False,100,17,,,83,3
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Biología,False,699,121,,,578,51
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Ciencias Biológicas,False,203,48,,,155,2
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Matemática,False,168,49,,,119,4
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Matemática,False,82,25,,,57,3
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Enseñanza de la Matemática,False,124,36,,,88,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Fí sica,False,55,11,,,44,3
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Física,False,44,11,,,33,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Ciencias Naturales,False,53,0,,,53,15
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Ciencias Ambientales,False,114,29,,,85,3
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Tecnología,False,4,0,,,4,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico Universitario en Tecnología Educativa,False,12,0,,,12,1
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Tecnología Educativa,False,30,0,,,30,3
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Computación,False,209,65,,,144,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Informática,False,210,25,,,185,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Computación,False,1,0,,,1,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico Químico Universitario,False,93,27,,,66,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Física Médica,False,1,0,,,1,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Estadística,False,1,0,,,1,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Ciencias Ambientales,False,0,0,,,0,1
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Energías Renovables,False,34,22,,,12,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Informática con Orientacion en Diseño Web,False,203,203,,,0,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Informática con Orientacion en Mantenimiento de Equipos,False,295,295,,,0,1
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Informática con Orientacion en Redes,False,211,211,,,0,0
+2017,14,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Enseñanza de las Cs. Experimentales,False,40,5,,,35,7
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,TOTAL,True,1629,806,,,823,30
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Química,False,25,5,,,20,2
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Química,False,32,4,,,28,3
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Biología,False,206,42,,,164,11
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Ciencias Biológicas,False,64,13,,,51,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Matemática,False,77,18,,,59,1
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Matemática,False,38,10,,,28,3
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Enseñanza de la Matemática,False,57,14,,,43,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Física,False,35,7,,,28,2
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Física,False,34,8,,,26,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Ciencias Naturales,False,15,0,,,15,3
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Ciencias Ambientales,False,46,8,,,38,1
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Tecnología,False,4,0,,,4,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico Universitario en Tecnología Educativa,False,5,0,,,5,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Tecnología Educativa,False,10,0,,,10,2
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Computación,False,150,44,,,106,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Informática,False,174,23,,,151,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Computación,False,1,0,,,1,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico Químico Universitario,False,33,10,,,23,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Física Médica,False,0,0,,,0,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Estadística,False,1,0,,,1,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Ciencias Ambientales,False,0,0,,,0,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Energías Renovables,False,20,13,,,7,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Informática con Orientacion en Diseño Web,False,157,157,,,0,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Informática con Orientacion en Mantenimiento de Equipos,False,254,254,,,0,1
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Informática con Orientacion en Redes,False,173,173,,,0,0
+2017,15,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Enseñanza de las Cs. Experimentales,False,18,3,,,15,1
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,TOTAL,True,1462,416,,,1046,74
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Química,False,80,17,,,63,5
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Química,False,68,13,,,55,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Biología,False,493,79,,,414,40
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Ciencias Biológicas,False,139,35,,,104,2
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Matemática,False,91,31,,,60,3
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Matemática,False,44,15,,,29,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Enseñanza de la Matemática,False,67,22,,,45,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Física,False,20,4,,,16,1
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Física,False,10,3,,,7,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Ciencias Naturales,False,38,0,,,38,12
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Ciencias Ambientales,False,68,21,,,47,2
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Tecnología,False,0,0,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico Universitario en Tecnología Educativa,False,7,0,,,7,1
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Tecnología Educativa,False,20,0,,,20,1
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Computación,False,59,21,,,38,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Informática,False,36,2,,,34,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Computación,False,0,0,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico Químico Universitario,False,60,17,,,43,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Física Médica,False,1,0,,,1,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Estadística,False,0,0,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Ciencias Ambientales,False,0,0,,,0,1
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Energías Renovables,False,14,9,,,5,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Informática con Orientacion en Diseño Web,False,46,46,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Informática con Orientacion en Mantenimiento de Equipos,False,41,41,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Informática con Orientacion en Redes,False,38,38,,,0,0
+2017,16,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Enseñanza de las Cs. Experimentales,False,22,2,,,20,6
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,TOTAL,True,1423,304,,,1119,40
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Educación Física,False,180,53,,,127,7
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Enfermería,False,362,78,,,284,3
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Técnico en Hemoterapia,False,303,58,,,245,22
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Bromatología,False,100,6,,,94,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Obstetricia,False,15,0,,,15,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Nutrición,False,462,109,,,353,6
+2017,17,1.5,Facultad de Ciencias de la Salud,Total,Obstetra,False,1,0,,,1,0
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,TOTAL,True,401,97,,,304,12
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Educación Física,False,128,39,,,89,7
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Enfermería,False,93,26,,,67,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Técnico en Hemoterapia,False,74,13,,,61,3
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Bromatología,False,30,1,,,29,0
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Obstetricia,False,0,0,,,0,0
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Nutrición,False,76,18,,,58,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Masculino,Obstetra,False,0,0,,,0,0
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,TOTAL,True,1022,207,,,815,28
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Educación Física,False,52,14,,,38,0
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Enfermería,False,269,52,,,217,2
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Técnico en Hemoterapia,False,229,45,,,184,19
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Bromatología,False,70,5,,,65,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Obstetricia,False,15,0,,,15,1
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Nutrición,False,386,91,,,295,5
+2017,17,1.5,Facultad de Ciencias de la Salud,Femenino,Obstetra,False,1,0,,,1,0
+2017,18,1.6,Facultad de Derecho,Total,TOTAL,True,1799,534,,,1265,13
+2017,18,1.6,Facultad de Derecho,Total,Abogado,False,1416,409,,,1007,10
+2017,18,1.6,Facultad de Derecho,Total,Perito en Ciencias Criminalisticas,False,383,125,,,258,3
+2017,18,1.6,Facultad de Derecho,Masculino,TOTAL,True,732,226,,,506,4
+2017,18,1.6,Facultad de Derecho,Masculino,Abogado,False,590,184,,,406,4
+2017,18,1.6,Facultad de Derecho,Masculino,Perito en Ciencias Criminalisticas,False,142,42,,,100,0
+2017,18,1.6,Facultad de Derecho,Femenino,TOTAL,True,1067,308,,,759,9
+2017,18,1.6,Facultad de Derecho,Femenino,Abogado,False,826,225,,,601,6
+2017,18,1.6,Facultad de Derecho,Femenino,Perito en Ciencias Criminalisticas,False,241,83,,,158,3
+2017,19,1.7,Facultad de Humanidades,Total,TOTAL,True,3215,984,,,2231,107
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Geografía,False,205,42,,,163,5
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Geografía,False,99,50,,,49,6
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Filosofía y Ciencias de la Educación,False,68,0,,,68,9
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Ciencias de la Educación,False,313,76,,,237,6
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Filosofía,False,64,21,,,43,1
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Ciencias de la Educación,False,105,16,,,89,1
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Filosofía,False,13,1,,,12,1
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Inglés,False,257,50,,,207,7
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Inglés,False,37,9,,,28,0
+2017,19,1.7,Facultad de Humanidades,Total,Profesor Superior en Inglés,False,0,0,,,0,0
+2017,19,1.7,Facultad de Humanidades,Total,Traductor Público Nacional en Inglés,False,149,33,,,116,5
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Francés,False,40,15,,,25,0
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Francés,False,42,14,,,28,1
+2017,19,1.7,Facultad de Humanidades,Total,Traductor Público Nacional en Francés,False,28,6,,,22,1
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Letras,False,135,30,,,105,7
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Letras,False,192,147,,,45,1
+2017,19,1.7,Facultad de Humanidades,Total,Profesor en Historia,False,208,48,,,160,12
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Historia,False,96,20,,,76,2
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Trabajo Social,False,471,82,,,389,25
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Nivel Inicial,False,0,0,,,0,0
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Psicopedagogía,False,367,199,,,168,9
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Gestión Educativa,False,245,125,,,120,7
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Comunicación Social,False,29,0,,,29,0
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Educación Especial (* ),False,49,0,,,49,1
+2017,19,1.7,Facultad de Humanidades,Total,Licenciado en Turismo,False,3,0,,,3,0
+2017,20,1.7,Facultad de Humanidades,Masculino,TOTAL,True,980,270,,,710,36
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Geografía,False,110,22,,,88,4
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Geografía,False,60,38,,,22,4
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Filosofía y Ciencias de la Educación,False,31,0,,,31,6
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Ciencias de la Educación,False,65,14,,,51,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Filosofía,False,28,12,,,16,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Ciencias de la Educación,False,27,5,,,22,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Filosofía,False,11,1,,,10,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Inglés,False,70,20,,,50,2
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Inglés,False,12,2,,,10,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor Superior en Inglés,False,0,0,,,0,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Traductor Público Nacional en Inglés,False,39,7,,,32,2
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Francés,False,13,7,,,6,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Francés,False,13,9,,,4,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Traductor Público Nacional en Francés,False,10,3,,,7,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Letras,False,33,6,,,27,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Letras,False,31,22,,,9,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Profesor en Historia,False,108,21,,,87,6
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Historia,False,46,9,,,37,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Trabajo Social,False,108,23,,,85,5
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Nivel Inicial,False,0,0,,,0,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Psicopedagogía,False,76,17,,,59,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Gestión Educativa,False,71,32,,,39,1
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Comunicación Social,False,16,0,,,16,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Educación Especial (* ),False,2,0,,,2,0
+2017,20,1.7,Facultad de Humanidades,Masculino,Licenciado en Turismo,False,0,0,,,0,0
+2017,21,1.7,Facultad de Humanidades,Femenino,TOTAL,True,2235,714,,,1521,71
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Geografía,False,95,20,,,75,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Geografía,False,39,12,,,27,2
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Filosofía y Ciencias de la Educación,False,37,0,,,37,3
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Ciencias de la Educación,False,248,62,,,186,5
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Filosofía,False,36,9,,,27,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Ciencias de la Educación,False,78,11,,,67,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Filosofía,False,2,0,,,2,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Inglés,False,187,30,,,157,5
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Inglés,False,25,7,,,18,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor Superior en Inglés,False,0,0,,,0,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Traductor Público Nacional en Inglés,False,110,26,,,84,3
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Francés,False,27,8,,,19,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Francés,False,29,5,,,24,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Traductor Público Nacional en Francés,False,18,3,,,15,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Letras,False,102,24,,,78,6
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Letras,False,161,125,,,36,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Profesor en Historia,False,100,27,,,73,6
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Historia,False,50,11,,,39,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Trabajo Social,False,363,59,,,304,20
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Nivel Inicial,False,0,0,,,0,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Psicopedagogía,False,291,182,,,109,9
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Gestión Educativa,False,174,93,,,81,6
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Comunicación Social,False,13,0,,,13,0
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Educación Especial (* ),False,47,0,,,47,1
+2017,21,1.7,Facultad de Humanidades,Femenino,Licenciado en Turismo,False,3,0,,,3,0
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,TOTAL,True,1385,251,,,1134,83
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero de Minas,False,215,26,,,189,5
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero en Informática,False,252,63,,,189,6
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciado en Sistemas de Información,False,15,0,,,15,8
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Técnico Universitario en Minas,False,49,3,,,46,16
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Técnico Universitario en Higiene y Seguridad,False,282,59,,,223,7
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciado en Geología,False,170,22,,,148,27
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero en Agrimensura,False,171,32,,,139,2
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero Electrónico,False,194,46,,,148,2
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Técnico Universitario Industrial,False,37,0,,,37,10
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,TOTAL,True,980,172,,,808,66
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero de Minas,False,122,15,,,107,4
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero en Informática,False,205,49,,,156,5
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciado en Sistemas de Información,False,9,0,,,9,5
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Técnico Universitario en Minas,False,46,2,,,44,14
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Técnico Universitario en Higiene y Seguridad,False,188,35,,,153,6
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciado en Geología,False,85,10,,,75,18
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero en Agrimensura,False,117,21,,,96,2
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero Electrónico,False,172,40,,,132,2
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Técnico Universitario Industrial,False,36,0,,,36,10
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,TOTAL,True,405,79,,,326,17
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero de Minas,False,93,11,,,82,1
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero en Informática,False,47,14,,,33,1
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciado en Sistemas de Información,False,6,0,,,6,3
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Técnico Universitario en Minas,False,3,1,,,2,2
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Técnico Universitario en Higiene y Seguridad,False,94,24,,,70,1
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciado en Geología,False,85,12,,,73,9
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero en Agrimensura,False,54,11,,,43,0
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero Electrónico,False,22,6,,,16,0
+2017,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Técnico Universitario Industrial,False,1,0,,,1,0

@@ -1,0 +1,29 @@
+2014: Suma != total en ('1.2', 'Faculta d de Ciencias Agrarias', 'Femenino'): diferencia 146
+2014: M + F != Total en 1.2 Faculta d de Ciencias Agrarias: 146
+2014: M + F != Total en 1.7 Facultad de Humanidades: 4
+2014: Fila incoherente: 1.2 Femenino TOTAL
+2014: Fila incoherente: 1.7 Total TOTAL
+2014: Fila incoherente: 1.7 Total Traductor Público Nacional en Inglés
+2015: Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Femenino'): diferencia 144
+2015: Suma != total en ('1.8', 'Facultad de Tecnología y Cs. Aplicadas', 'Femenino'): diferencia 22
+2015: M + F != Total en 1.2 Facultad de Ciencias Agrarias: 144
+2015: M + F != Total en 1.4 Facultad de Ciencias Exactas y Naturales: 256
+2015: Fila incoherente: 1.1 Masculino TOTAL
+2015: Fila incoherente: 1.1 Masculino Licenciado en Arqueología
+2015: Fila incoherente: 1.1 Femenino TOTAL
+2015: Fila incoherente: 1.1 Femenino Licenciado en Arqueología
+2015: Fila incoherente: 1.2 Femenino TOTAL
+2016: Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Femenino'): diferencia 30
+2016: Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Masculino'): diferencia 12
+2018: M + F != Total en 1.8 Facultad de Tecnología y Cs. Aplicadas: 58
+2023: Suma != total en ('1.3', 'Facultad de Derecho', 'Femenino'): diferencia 70
+2023: M + F != Total en 1.3 Facultad de Derecho: 70
+2023: Nombre repetido: 1.4 Femenino 'Tecnicatura en Administración de Educación Superior' (p.14)
+2024: Fila incoherente: 1.5 Femenino Tecnicatura Universitaria en Energías Renovables
+2024: Fila incoherente: 1.5 Femenino Tecnicatura en Informática con Orientación en Diseño Web
+2024: Fila incoherente: 1.5 Femenino Tecnicatura en Informática con Orientación en Mantenimiento de Equipos
+2024: Fila incoherente: 1.5 Femenino Tecnicatura en Informática con Orientación en Redes
+2024: Fila incoherente: 1.5 Femenino Tecnicatura en Tecnología Educativa
+2024: Fila incoherente: 1.5 Femenino Tecnicatura Química Universitaria
+2024: Nombre repetido: 1.4 Femenino 'Tecnicatura en Administración de Educación Superior' (p.14)
+2025: Nombre repetido: 1.4 Femenino 'Tecnicatura en Administración de Educación Superior' (p.14)

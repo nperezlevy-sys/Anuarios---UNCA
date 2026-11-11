@@ -1,0 +1,199 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,egresados
+2015,7,1,Universidad Nacional de Catamarca,Total,TOTAL,True,11895,2867,,,9028,432
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,993,222,,,771,22
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS DE LA SALUD,False,1385,326,,,1059,33
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE HUMANIDADES,False,2759,634,,,2125,96
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,3000,688,,,2312,203
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,1591,345,,,1246,37
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS AGRARIAS,False,466,115,,,351,15
+2015,7,1,Universidad Nacional de Catamarca,Total,ESCUELA DE ARQUEOLOGIA,False,80,34,,,46,10
+2015,7,1,Universidad Nacional de Catamarca,Total,FACULTAD DE DERECHO,False,1621,503,,,1118,16
+2015,7,1,Universidad Nacional de Catamarca,Masculino,TOTAL,True,5106,1289,,,3817,157
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,738,164,,,574,13
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,407,91,,,316,10
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE HUMANIDADES,False,853,184,,,669,22
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1425,397,,,1028,81
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,677,155,,,522,15
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,266,62,,,204,6
+2015,7,1,Universidad Nacional de Catamarca,Masculino,ESCUELA DE ARQUEOLOGIA,False,29,12,,,17,4
+2015,7,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE DERECHO,False,711,224,,,487,6
+2015,7,1,Universidad Nacional de Catamarca,Femenino,TOTAL,True,6789,1578,,,5211,275
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,255,58,,,197,9
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,978,235,,,743,23
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE HUMANIDADES,False,1906,450,,,1456,74
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1575,291,,,1284,122
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,914,190,,,724,22
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,200,53,,,147,9
+2015,7,1,Universidad Nacional de Catamarca,Femenino,ESCUELA DE ARQUEOLOGIA,False,51,22,,,29,6
+2015,7,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE DERECHO,False,910,279,,,631,10
+2015,9,1.1,Escuela de Arqueología,Total,TOTAL,True,80,34,,,46,10
+2015,9,1.1,Escuela de Arqueología,Total,Licenciado en Antropología Social y Cultural,False,10,10,,,0,0
+2015,9,1.1,Escuela de Arqueología,Total,Licenciado en Arqueología,False,69,23,,,46,10
+2015,9,1.1,Escuela de Arqueología,Total,Licenciado en Patrimonio Cultural,False,1,1,,,0,0
+2015,9,1.1,Escuela de Arqueología,Masculino,TOTAL,True,35,22,,,17,4
+2015,9,1.1,Escuela de Arqueología,Masculino,Licenciado en Antropología Social y Cultural,False,4,4,,,0,0
+2015,9,1.1,Escuela de Arqueología,Masculino,Licenciado en Arqueología,False,31,18,,,17,4
+2015,9,1.1,Escuela de Arqueología,Masculino,Licenciado en Patrimonio Cultural,False,0,0,,,0,0
+2015,9,1.1,Escuela de Arqueología,Femenino,TOTAL,True,45,12,,,29,6
+2015,9,1.1,Escuela de Arqueología,Femenino,Licenciado en Antropología Social y Cultural,False,6,6,,,0,0
+2015,9,1.1,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,38,5,,,29,6
+2015,9,1.1,Escuela de Arqueología,Femenino,Licenciado en Patrimonio Cultural,False,1,1,,,0,0
+2015,10,1.2,Facultad de Ciencias Agrarias,Total,TOTAL,True,466,115,,,351,15
+2015,10,1.2,Facultad de Ciencias Agrarias,Total,Ingeniero Agrónomo,False,357,57,,,300,12
+2015,10,1.2,Facultad de Ciencias Agrarias,Total,Ingeniero de Paisajes,False,28,4,,,24,1
+2015,10,1.2,Facultad de Ciencias Agrarias,Total,Técnico Universitario en Parques y Jardines,False,37,10,,,27,2
+2015,10,1.2,Facultad de Ciencias Agrarias,Total,Técnico Universitario en Procesamiento Agroalimentario,False,44,44,,,0,0
+2015,10,1.2,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,266,62,,,204,6
+2015,10,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero Agrónomo,False,213,32,,,181,5
+2015,10,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero de Paisajes,False,10,2,,,8,0
+2015,10,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico Universitario en Parques y Jardines,False,22,7,,,15,1
+2015,10,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico Universitario en Procesamiento Agroalimentario,False,21,21,,,0,0
+2015,10,1.2,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,56,53,,,147,9
+2015,10,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero Agrónomo,False,144,25,,,119,7
+2015,10,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero de Paisajes,False,18,2,,,16,1
+2015,10,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico Universitario en Parques y Jardines,False,15,3,,,12,1
+2015,10,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico Universitario en Procesamiento Agroalimentario,False,23,23,,,0,0
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,1592,346,,,1246,37
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1174,229,,,945,20
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Administración,False,198,43,,,155,1
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,Técnico en Administración de Educación Superior,False,61,0,,,61,7
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Gestión Pública,False,134,68,,,66,8
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Gestión de Educación Superior,False,25,6,,,19,1
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,TOTAL,True,678,156,,,522,15
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Contador Público Nacional,False,501,100,,,401,9
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Administración,False,82,18,,,64,1
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Técnico en Administración de Educación Superior,False,23,0,,,23,1
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Gestión Pública,False,60,34,,,26,4
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Masculino,Licenciado en Gestión de Educación Superior,False,12,4,,,8,0
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,TOTAL,True,914,190,,,724,22
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Contador Público Nacional,False,673,129,,,544,11
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Administración,False,116,25,,,91,0
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Técnico en Administración de Educación Superior,False,38,0,,,38,6
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Gestión Pública,False,74,34,,,40,4
+2015,11,1.3,Fac. de Cs. Económicas y de Administración,Femenino,Licenciado en Gestión de Educación Superior,False,13,2,,,11,1
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,TOTAL,True,3000,688,,,2312,203
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Química,False,106,30,,,76,6
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Química,False,104,33,,,71,2
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Biología,False,811,207,,,604,61
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Ciencias Biológicas,False,194,46,,,148,0
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Matemática,False,187,75,,,112,1
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Matemática,False,75,20,,,55,3
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Enseñanza de la Matemática,False,194,22,,,172,3
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Física,False,47,10,,,37,1
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Física,False,46,12,,,34,0
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Ciencias Naturales,False,89,0,,,89,21
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Ciencias Ambientales,False,97,25,,,72,12
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor en Tecnología,False,32,0,,,32,20
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Tecnología,False,5,0,,,5,0
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico Universitario en Tecnología Educativa,False,20,0,,,20,3
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Tecnología Educativa,False,61,0,,,61,2
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesor de Computación,False,259,35,,,224,53
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Informática,False,387,125,,,262,1
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Computación,False,15,0,,,15,1
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico Químico Universitario,False,88,24,,,64,5
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Física Médica,False,10,0,,,10,4
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Estadística,False,6,0,,,6,3
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnico en Estadísticas,False,0,0,,,0,0
+2015,12,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciado en Enseñanza de las Cs. Experimentales,False,167,24,,,143,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,TOTAL,True,1425,397,,,1028,81
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Química,False,32,13,,,19,2
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Química,False,39,16,,,23,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Biología,False,231,74,,,157,15
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Ciencias Biológicas,False,68,15,,,53,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Matemática,False,101,51,,,50,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Matemática,False,45,16,,,29,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Enseñanza de la Matemática,False,106,14,,,92,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Física,False,31,9,,,22,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Física,False,36,10,,,26,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Ciencias Naturales,False,27,0,,,27,5
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Ciencias Ambientales,False,47,16,,,31,4
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor en Tecnología,False,10,0,,,10,5
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Tecnología,False,4,0,,,4,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico Universitario en Tecnología Educativa,False,7,0,,,7,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Tecnología Educativa,False,22,0,,,22,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesor de Computación,False,181,24,,,157,40
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Informática,False,309,118,,,191,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Computación,False,9,0,,,9,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico Químico Universitario,False,32,10,,,22,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico Universitario en Física Médica,False,3,0,,,3,2
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Estadística,False,3,0,,,3,1
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnico en Estadísticas,False,0,0,,,0,0
+2015,13,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciado en Enseñanza de las Cs. Experimentales,False,82,11,,,71,1
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,TOTAL,True,1681,345,,,1336,166
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Química,False,69,9,,,60,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Química,False,61,11,,,50,12
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Biología,False,573,157,,,416,31
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Ciencias Biológicas,False,116,20,,,96,1
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Matemática,False,104,48,,,56,4
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Matemática,False,30,9,,,21,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Enseñanza de la Matemática,False,79,15,,,64,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Física,False,17,5,,,12,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Física,False,11,0,,,11,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Ciencias Naturales,False,126,0,,,126,62
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Ciencias Ambientales,False,50,16,,,34,4
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor en Tecnología,False,22,0,,,22,2
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Tecnología,False,2,0,,,2,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico Universitario en Tecnología Educativa,False,30,0,,,30,8
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Tecnología Educativa,False,46,0,,,46,3
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesor de Computación,False,91,4,,,87,28
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Informática,False,83,21,,,62,2
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Computación,False,7,0,,,7,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico Químico Universitario,False,66,15,,,51,5
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Física Médica,False,13,0,,,13,3
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Estadística,False,1,0,,,1,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnico en Estadísticas,False,0,0,,,0,0
+2015,14,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciado en Enseñanza de las Cs. Experimentales,False,84,15,,,69,1
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,TOTAL,True,1385,326,,,1059,33
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Educación Física,False,124,39,,,85,5
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Enfermería,False,336,83,,,253,8
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Técnico en Hemoterapia,False,340,46,,,294,17
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Bromatología,False,121,10,,,111,1
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Obstetricia,False,19,0,,,19,2
+2015,15,1.5,Facultad de Ciencias de la Salud,Total,Licenciado en Nutrición,False,445,148,,,297,0
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,TOTAL,True,407,91,,,316,10
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Educación Física,False,93,27,,,66,5
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Enfermería,False,91,22,,,69,2
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Tecnico en Hemoterapia,False,96,12,,,84,3
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Bromatología,False,37,2,,,35,0
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Obstetricia,False,0,0,,,0,0
+2015,15,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciado en Nutrición,False,90,28,,,62,0
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,TOTAL,True,978,235,,,743,23
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Educación Física,False,31,12,,,19,0
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Enfermería,False,245,61,,,184,6
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Técnico en Hemoterapia,False,244,34,,,210,14
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Bromatología,False,84,8,,,76,1
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Obstetricia,False,19,0,,,19,2
+2015,15,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciado en Nutrición,False,355,120,,,235,0
+2015,16,1.6,Facultad de Derecho,Total,TOTAL,True,1621,503,,,1118,16
+2015,16,1.6,Facultad de Derecho,Total,Abogado,False,1325,411,,,914,12
+2015,16,1.6,Facultad de Derecho,Total,Perito en Ciencias Criminalisticas,False,296,92,,,204,4
+2015,16,1.6,Facultad de Derecho,Masculino,TOTAL,True,711,224,,,487,6
+2015,16,1.6,Facultad de Derecho,Masculino,Abogado,False,587,192,,,395,4
+2015,16,1.6,Facultad de Derecho,Masculino,Perito en Ciencias Criminalisticas,False,124,32,,,92,2
+2015,16,1.6,Facultad de Derecho,Femenino,TOTAL,True,910,279,,,631,10
+2015,16,1.6,Facultad de Derecho,Femenino,Abogado,False,738,219,,,519,8
+2015,16,1.6,Facultad de Derecho,Femenino,Perito en Ciencias Criminalisticas,False,172,60,,,112,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,TOTAL,True,993,222,,,771,22
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero de Minas,False,243,47,,,196,10
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero en Informática,False,208,50,,,158,3
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciado en Sistemas de Información,False,0,0,,,0,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciado en Geología,False,143,13,,,130,5
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero en Agrimensura,False,143,35,,,108,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniero Electrónico,False,150,29,,,121,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Técnico Universitario Industrial,False,106,48,,,58,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,TOTAL,True,738,164,,,574,13
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero de Minas,False,149,25,,,124,4
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero en Informática,False,173,40,,,133,3
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciado en Sistemas de Información,False,0,0,,,0,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciado en Geología,False,73,4,,,69,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero en Agrimensura,False,103,23,,,80,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniero Electrónico,False,138,26,,,112,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Técnico Universitario Industrial,False,102,46,,,56,2
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,TOTAL,True,255,58,,,197,9
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero de Minas,False,94,22,,,72,6
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero en Informática,False,35,10,,,25,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciado en Sistemas de Información,False,0,0,,,0,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciado en Geología,False,70,9,,,61,3
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero en Agrimensura,False,40,12,,,28,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniero Electrónico,False,12,3,,,9,0
+2015,18,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Técnico Universitario Industrial 4,False,2,2,,,0,18

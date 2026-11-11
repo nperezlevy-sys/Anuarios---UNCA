@@ -1,0 +1,286 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,egresados
+2022,9,1,Universidad Nacional de Catamarca,Total,TOTAL,True,15893,4131,,,11762,386
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS AGRARIAS,False,595,204,,,391,23
+2022,9,1,Universidad Nacional de Catamarca,Total,ESCUELA DE ARQUEOLOGIA,False,241,43,,,198,4
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE DERECHO,False,2099,590,,,1509,49
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,2159,607,,,1552,48
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,3572,787,,,2785,118
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE HUMANIDADES,False,3351,701,,,2650,60
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS DE LA SALUD,False,1817,626,,,1191,55
+2022,9,1,Universidad Nacional de Catamarca,Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,2059,573,,,1486,29
+2022,9,1,Universidad Nacional de Catamarca,Masculino,TOTAL,True,6249,1664,,,4585,131
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,282,98,,,184,10
+2022,9,1,Universidad Nacional de Catamarca,Masculino,ESCUELA DE ARQUEOLOGIA,False,82,17,,,65,3
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE DERECHO,False,790,241,,,549,11
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,875,257,,,618,18
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1651,364,,,1287,41
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE HUMANIDADES,False,878,185,,,693,11
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,440,159,,,281,14
+2022,9,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,1251,343,,,908,23
+2022,9,1,Universidad Nacional de Catamarca,Femenino,TOTAL,True,9644,2467,,,7177,255
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,313,106,,,207,13
+2022,9,1,Universidad Nacional de Catamarca,Femenino,ESCUELA DE ARQUEOLOGIA,False,159,26,,,133,1
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE DERECHO,False,1309,349,,,960,38
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,1284,350,,,934,30
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1921,423,,,1498,77
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE HUMANIDADES,False,2473,516,,,1957,49
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,1377,467,,,910,41
+2022,9,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,808,230,,,578,6
+2022,11,1.1,Facultad de Ciencias Agrarias,Total,TOTAL,True,595,204,,,391,23
+2022,11,1.1,Facultad de Ciencias Agrarias,Total,Ingeniería Agronómica,False,384,96,,,288,16
+2022,11,1.1,Facultad de Ciencias Agrarias,Total,Ingeniería de Paisajes,False,41,12,,,29,2
+2022,11,1.1,Facultad de Ciencias Agrarias,Total,Tecnicatura Universitario en Parques y Jardines,False,106,59,,,47,4
+2022,11,1.1,Facultad de Ciencias Agrarias,Total,Tecnicatura Universitario en Procesamiento Agroalimentario,False,64,37,,,27,1
+2022,11,1.1,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,282,98,,,184,10
+2022,11,1.1,Facultad de Ciencias Agrarias,Masculino,Ingeniería Agronómica,False,208,56,,,152,8
+2022,11,1.1,Facultad de Ciencias Agrarias,Masculino,Ingeniería de Paisajes,False,13,3,,,10,1
+2022,11,1.1,Facultad de Ciencias Agrarias,Masculino,Tecnicatura Universitario en Parques y Jardines,False,41,27,,,14,1
+2022,11,1.1,Facultad de Ciencias Agrarias,Masculino,Tecnicatura Universitario en Procesamiento Agroalimentario,False,20,12,,,8,0
+2022,11,1.1,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,313,106,,,207,13
+2022,11,1.1,Facultad de Ciencias Agrarias,Femenino,Ingeniería Agronómica,False,176,40,,,136,8
+2022,11,1.1,Facultad de Ciencias Agrarias,Femenino,Ingeniería de Paisajes,False,28,9,,,19,1
+2022,11,1.1,Facultad de Ciencias Agrarias,Femenino,Tecnicatura Universitario en Parques y Jardines,False,65,32,,,33,3
+2022,11,1.1,Facultad de Ciencias Agrarias,Femenino,Tecnicatura Universitario en Procesamiento Agroalimentario,False,44,25,,,19,1
+2022,12,1.2,Escuela de Arqueología,Total,TOTAL,True,241,43,,,198,4
+2022,12,1.2,Escuela de Arqueología,Total,Licenciado en Antropológica Social y Cultural,False,61,11,,,50,0
+2022,12,1.2,Escuela de Arqueología,Total,Licenciado en Arqueología,False,109,24,,,85,3
+2022,12,1.2,Escuela de Arqueología,Total,Licenciado en Patrimonio Cultural,False,71,8,,,63,1
+2022,12,1.2,Escuela de Arqueología,Masculino,TOTAL,True,82,17,,,65,3
+2022,12,1.2,Escuela de Arqueología,Masculino,Licenciado en Antropológica Social y Cultural,False,22,1,,,21,0
+2022,12,1.2,Escuela de Arqueología,Masculino,Licenciado en Arqueología,False,44,14,,,30,2
+2022,12,1.2,Escuela de Arqueología,Masculino,Licenciado en Patrimonio Cultural,False,16,2,,,14,1
+2022,12,1.2,Escuela de Arqueología,Femenino,TOTAL,True,159,26,,,133,1
+2022,12,1.2,Escuela de Arqueología,Femenino,Licenciado en Antropológica Social y Cultural,False,39,10,,,29,0
+2022,12,1.2,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,65,10,,,55,1
+2022,12,1.2,Escuela de Arqueología,Femenino,Licenciado en Patrimonio Cultural,False,55,6,,,49,0
+2022,13,1.3,Facultad de Derecho,Total,TOTAL,True,2099,590,,,1509,49
+2022,13,1.3,Facultad de Derecho,Total,Abogacía,False,1782,496,,,1286,26
+2022,13,1.3,Facultad de Derecho,Total,Licenciatura en Seguridad,False,174,63,,,111,0
+2022,13,1.3,Facultad de Derecho,Total,Notario - Ciclo de Complementación Curricular,False,34,31,,,3,19
+2022,13,1.3,Facultad de Derecho,Total,Perito en Criminalística,False,109,0,,,109,4
+2022,13,1.3,Facultad de Derecho,Masculino,TOTAL,True,790,241,,,549,11
+2022,13,1.3,Facultad de Derecho,Masculino,Abogacía,False,617,182,,,435,6
+2022,13,1.3,Facultad de Derecho,Masculino,Licenciatura en Seguridad,False,134,51,,,83,0
+2022,13,1.3,Facultad de Derecho,Masculino,Notario - Ciclo de Complementación Curricular,False,10,8,,,2,5
+2022,13,1.3,Facultad de Derecho,Masculino,Perito en Criminalística,False,29,0,,,29,0
+2022,13,1.3,Facultad de Derecho,Femenino,TOTAL,True,1309,349,,,960,38
+2022,13,1.3,Facultad de Derecho,Femenino,Abogacía,False,1165,314,,,851,20
+2022,13,1.3,Facultad de Derecho,Femenino,Licenciatura en Seguridad,False,40,12,,,28,0
+2022,13,1.3,Facultad de Derecho,Femenino,Notario - Ciclo de Complementación Curricular,False,24,23,,,1,14
+2022,13,1.3,Facultad de Derecho,Femenino,Perito en Criminalística,False,80,0,,,80,4
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,2159,607,,,1552,48
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1435,286,,,1149,23
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Administración,False,404,169,,,235,5
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Gestión de Educación Superior,False,56,31,,,25,6
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Gestión Pública,False,134,33,,,101,10
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Total,Tecnicatura en Administración de Educación Superior,False,130,88,,,42,4
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,TOTAL,True,875,257,,,618,18
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Contador Público Nacional,False,593,132,,,461,9
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Administración,False,155,68,,,87,2
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Gestión de Educación Superior,False,22,11,,,11,3
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Licenciatura en Gestión Pública,False,45,8,,,37,2
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Masculino,Tecnicatura en Administración de Educación Superior,False,60,38,,,22,2
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,TOTAL,True,1284,350,,,934,30
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Contador Público Nacional,False,842,154,,,688,14
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Administración,False,249,101,,,148,3
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Gestión de Educación Superior,False,34,20,,,14,3
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Licenciatura en Gestión Pública,False,89,25,,,64,8
+2022,14,1.4,Fac. de Cs. Económicas y de Administración,Femenino,Tecnicatura en Administración de Educación Superior,False,70,50,,,20,2
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,TOTAL,True,3572,787,,,2785,118
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Ciencias Biológicas,False,263,46,,,217,5
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Ciencias Ambientales,False,392,149,,,243,7
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Computación (Ciclo Licenciatura),False,40,1,,,39,3
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de la Matemática (Ciclo Licenciatura),False,285,34,,,251,10
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Enseñanza de las Cs. Experimentales (Ciclo Licenciatura),False,200,31,,,169,7
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Física,False,61,13,,,48,2
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Matemática,False,89,27,,,62,0
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Química,False,112,20,,,92,2
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología Educativa,False,6,0,,,6,2
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología Educativa (Ciclo Complementario),False,2,0,,,2,1
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Biología,False,438,51,,,387,19
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Computación,False,68,0,,,68,0
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Computación (Ciclo de Profesorado),False,125,29,,,96,11
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Física,False,56,11,,,45,1
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Matemática,False,162,47,,,115,7
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Química,False,89,12,,,77,4
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Tecnología,False,1,0,,,1,0
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,8
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura Universitaria en Energías Renovables,False,217,110,,,107,7
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientación en Diseño Web,False,301,72,,,229,1
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientación en Mantenimiento de Equipos,False,322,69,,,253,4
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Informática con Orientación en Redes,False,223,44,,,179,5
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura en Tecnología Educativa,False,0,0,,,0,1
+2022,15,1.5,Facultad de Ciencias Exactas y Naturales,Total,Tecnicatura Química Universitaria,False,120,21,,,99,11
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,TOTAL,True,1651,364,,,1287,41
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Ciencias Biológicas,False,83,14,,,69,2
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Ciencias Ambientales,False,109,39,,,70,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Computación (Ciclo Licenciatura),False,26,1,,,25,3
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de la Matemática (Ciclo Licenciatura),False,106,10,,,96,3
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Enseñanza de las Cs. Experimentales (Ciclo Licenciatura),False,56,5,,,51,3
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Física,False,43,8,,,35,2
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Matemática,False,44,12,,,32,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Química,False,31,9,,,22,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología Educativa,False,1,0,,,1,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología Educativa (Ciclo Complementario),False,2,0,,,2,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Biología,False,109,14,,,95,4
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Computación,False,40,0,,,40,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Computación (Ciclo de Profesorado),False,81,17,,,64,6
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Física,False,39,7,,,32,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Matemática,False,73,24,,,49,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Química,False,24,4,,,20,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Tecnología,False,1,0,,,1,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,1
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura Universitaria en Energías Renovables,False,139,65,,,74,3
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientación en Diseño Web,False,188,44,,,144,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientación en Mantenimiento de Equipos,False,254,52,,,202,4
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Informática con Orientación en Redes,False,160,31,,,129,4
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura en Tecnología Educativa,False,0,0,,,0,0
+2022,16,1.5,Facultad de Ciencias Exactas y Naturales,Masculino,Tecnicatura Química Universitaria,False,42,8,,,34,1
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,TOTAL,True,1921,423,,,1498,77
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Ciencias Biológicas,False,180,32,,,148,3
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Ciencias Ambientales,False,283,110,,,173,6
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Computación (Ciclo Licenciatura),False,14,0,,,14,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de la Matemática (Ciclo Licenciatura),False,179,24,,,155,7
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de las Cs. Experimentales (Ciclo Licenciatura),False,144,26,,,118,4
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Física,False,18,5,,,13,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Matemática,False,45,15,,,30,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Química,False,81,11,,,70,2
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología Educativa,False,5,0,,,5,2
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología Educativa (Ciclo Complementario),False,0,0,,,0,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Biología,False,329,37,,,292,15
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Computación,False,28,0,,,28,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Computación (Ciclo de Profesorado),False,44,12,,,32,5
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Física,False,17,4,,,13,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Matemática,False,89,23,,,66,6
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Química,False,65,8,,,57,3
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Tecnología,False,0,0,,,0,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Ciencias Ambientales,False,0,0,,,0,7
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura Universitaria en Energías Renovables,False,78,45,,,33,4
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientación en Diseño Web,False,113,28,,,85,1
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientación en Mantenimiento de Equipos,False,68,17,,,51,0
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Informática con Orientación en Redes,False,63,13,,,50,1
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Tecnología Educativa,False,0,0,,,0,1
+2022,17,1.5,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura Química Universitaria,False,78,13,,,65,10
+2022,18,1.6,Facultad de Humanidades,Total,TOTAL,True,3351,701,,,2650,60
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Ciencias de la Educación,False,54,7,,,47,1
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Comunicación Social,False,57,27,,,30,1
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Educación Especial (* ),False,8,0,,,8,3
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Filosofía,False,16,2,,,14,2
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Francés,False,26,10,,,16,0
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Geografía,False,86,18,,,68,0
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Gestión Educativa,False,94,1,,,93,15
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Historia,False,73,7,,,66,0
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Inglés,False,44,5,,,39,0
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Letras,False,276,61,,,215,3
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Psicopedagogía,False,259,35,,,224,9
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Trabajo Social,False,634,151,,,483,5
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Trabajo Social - Ciclo de Licenciatura,False,85,78,,,7,0
+2022,18,1.6,Facultad de Humanidades,Total,Licenciatura en Turismo,False,32,26,,,6,0
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Ciencias de la Educación,False,391,49,,,342,6
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Filosofía,False,91,14,,,77,0
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Francés,False,54,13,,,41,1
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Geografía,False,158,14,,,144,2
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Historia,False,217,34,,,183,1
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Inglés,False,269,53,,,216,5
+2022,18,1.6,Facultad de Humanidades,Total,Profesorado en Letras,False,143,23,,,120,1
+2022,18,1.6,Facultad de Humanidades,Total,Traductorado Público Nacional en Francés,False,30,6,,,24,1
+2022,18,1.6,Facultad de Humanidades,Total,Traductorado Público Nacional en Inglés,False,254,67,,,187,4
+2022,19,1.6,Facultad de Humanidades,Masculino,TOTAL,True,878,185,,,693,11
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Ciencias de la Educación,False,15,1,,,14,1
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Comunicación Social,False,22,10,,,12,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Educación Especial (* ),False,0,0,,,0,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Filosofía,False,12,1,,,11,1
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Francés,False,8,3,,,5,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Geografía,False,30,8,,,22,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Gestión Educativa,False,15,0,,,15,2
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Historia,False,39,4,,,35,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Inglés,False,13,1,,,12,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Letras,False,36,7,,,29,1
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Psicopedagogía,False,31,3,,,28,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Trabajo Social,False,120,28,,,92,1
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Trabajo Social - Ciclo de Licenciatura,False,11,9,,,2,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Licenciatura en Turismo,False,10,9,,,1,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Ciencias de la Educación,False,69,12,,,57,3
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Filosofía,False,45,8,,,37,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Francés,False,19,2,,,17,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Geografía,False,73,10,,,63,1
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Historia,False,114,21,,,93,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Inglés,False,81,13,,,68,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Profesorado en Letras,False,27,7,,,20,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Francés,False,13,3,,,10,0
+2022,19,1.6,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Inglés,False,75,25,,,50,1
+2022,20,1.6,Facultad de Humanidades,Femenino,TOTAL,True,2473,516,,,1957,49
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Ciencias de la Educación,False,39,6,,,33,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Comunicación Social,False,35,17,,,18,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Educación Especial (* ),False,8,0,,,8,3
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Filosofía,False,4,1,,,3,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Francés,False,18,7,,,11,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Geografía,False,56,10,,,46,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Gestión Educativa,False,79,1,,,78,13
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Historia,False,34,3,,,31,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Inglés,False,31,4,,,27,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Letras,False,240,54,,,186,2
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Psicopedagogía,False,228,32,,,196,9
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Trabajo Social,False,514,123,,,391,4
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Trabajo Social - Ciclo de Licenciatura,False,74,69,,,5,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Licenciatura en Turismo,False,22,17,,,5,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Ciencias de la Educación,False,322,37,,,285,3
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Filosofía,False,46,6,,,40,0
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Francés,False,35,11,,,24,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Geografía,False,85,4,,,81,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Historia,False,103,13,,,90,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Inglés,False,188,40,,,148,5
+2022,20,1.6,Facultad de Humanidades,Femenino,Profesorado en Letras,False,116,16,,,100,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Francés,False,17,3,,,14,1
+2022,20,1.6,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Inglés,False,179,42,,,137,3
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,TOTAL,True,1817,626,,,1191,55
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Bromatología,False,63,12,,,51,4
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Educación Física,False,203,61,,,142,4
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Enfermería,False,651,241,,,410,5
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,Licenciatura en Nutrición,False,612,233,,,379,22
+2022,21,1.7,Facultad de Ciencias de la Salud,Total,Tecnicatura en Hemoterapia,False,288,79,,,209,20
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,TOTAL,True,440,159,,,281,14
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Bromatología,False,9,1,,,8,1
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Educación Física,False,126,35,,,91,3
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Enfermería,False,132,52,,,80,3
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Nutrición,False,120,60,,,60,4
+2022,21,1.7,Facultad de Ciencias de la Salud,Masculino,Tecnicatura en Hemoterapia,False,53,11,,,42,3
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,TOTAL,True,1377,467,,,910,41
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Bromatología,False,54,11,,,43,3
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Educación Física,False,77,26,,,51,1
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Enfermería,False,519,189,,,330,2
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Nutrición,False,492,173,,,319,18
+2022,21,1.7,Facultad de Ciencias de la Salud,Femenino,Tecnicatura en Hemoterapia,False,235,68,,,167,17
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,TOTAL,True,2059,573,,,1486,29
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Arquitectura,False,490,129,,,361,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería en Agrimensura,False,154,19,,,135,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería de Minas,False,275,72,,,203,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería Electrónica,False,182,26,,,156,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Ingeniería en Informática,False,357,135,,,222,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciatura en Geología,False,154,46,,,108,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Licenciatura en Sistema de Información,False,8,0,,,8,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria en Minas,False,133,2,,,131,6
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria en Higiene y Seguridad,False,242,130,,,112,9
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Total,Tecnicatura Universitaria Industrial,False,64,14,,,50,5
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,TOTAL,True,1251,343,,,908,23
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Arquitectura,False,269,73,,,196,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería en Agrimensura,False,95,15,,,80,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería de Minas,False,146,35,,,111,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería Electrónica,False,159,24,,,135,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Ingeniería en Informática,False,279,104,,,175,2
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciatura en Geología,False,62,19,,,43,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Licenciatura en Sistema de Información,False,6,0,,,6,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria en Minas,False,58,1,,,57,5
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria en Higiene y Seguridad,False,127,60,,,67,8
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Masculino,Tecnicatura Universitaria Industrial,False,50,12,,,38,4
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,TOTAL,True,808,230,,,578,6
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Arquitectura,False,221,56,,,165,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería en Agrimensura,False,59,4,,,55,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería de Minas,False,129,37,,,92,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería Electrónica,False,23,2,,,21,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Ingeniería en Informática,False,78,31,,,47,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciatura en Geología,False,92,27,,,65,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Licenciatura en Sistema de Información,False,2,0,,,2,0
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria en Minas,False,75,1,,,74,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria en Higiene y Seguridad,False,115,70,,,45,1
+2022,22,1.8,Facultad de Tecnología y Cs. Aplicadas,Femenino,Tecnicatura Universitaria Industrial,False,14,2,,,12,1
