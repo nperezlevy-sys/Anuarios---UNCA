@@ -13,8 +13,8 @@
 2015: Fila incoherente: 1.1 Femenino TOTAL
 2015: Fila incoherente: 1.1 Femenino Licenciado en Arqueología
 2015: Fila incoherente: 1.2 Femenino TOTAL
-2016: Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Femenino'): diferencia 30
-2016: Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Masculino'): diferencia 12
+2016: Fila sin nombre en el PDF: 1.2 Masculino (p.11) valores 6/0/6/0
+2016: Fila sin nombre en el PDF: 1.2 Femenino (p.11) valores 15/0/15/0
 2018: M + F != Total en 1.8 Facultad de Tecnología y Cs. Aplicadas: 58
 2023: Suma != total en ('1.3', 'Facultad de Derecho', 'Femenino'): diferencia 70
 2023: M + F != Total en 1.3 Facultad de Derecho: 70

@@ -7,6 +7,7 @@ import pdfplumber
 
 # Silenciar avisos molestos de pdfminer (la librería que usa pdfplumber por debajo)
 logging.getLogger("pdfminer").setLevel(logging.ERROR)
+
 CARPETA_PDF = Path("data/raw")
 
 # Columnas que puede tener un cuadro, según el año
@@ -27,6 +28,9 @@ PATRON_BLOQUE = re.compile(r"^(TOTAL|Sexo Masculino|Sexo Femenino)\s+((?:\d+\s*)
 def _patron_fila(n):
     """Una fila de datos = un nombre + exactamente n números al final."""
     return re.compile(r"^(?P<nombre>.+?)\s+" + r"\s+".join([r"(\d+)"] * n) + r"$")
+
+
+SIN_NOMBRE = "(SIN NOMBRE EN EL PDF)"
 
 
 def _detectar_n_columnas(lineas):
@@ -57,15 +61,21 @@ def extraer_cuadro(anio, pagina, sexo_inicial=None):
                          f"tiene la tabla (encontré: {n}).")
     columnas = COLUMNAS_6 if n == 6 else COLUMNAS_4
     patron = _patron_fila(n)
+    patron_solo_numeros = re.compile(r"^(\d+)(?:\s+(\d+)){%d}$" % (n - 1))
 
     filas = []
     sexo = sexo_inicial
     for linea in lineas:
         m = patron.match(linea.strip())
-        if not m:
+        if m:
+            nombre = m.group("nombre").strip()
+            valores = [int(v) for v in m.groups()[1:]]
+        elif patron_solo_numeros.match(linea.strip()):
+            # Fila con los n números pero sin nombre de carrera en el PDF
+            nombre = SIN_NOMBRE
+            valores = [int(v) for v in linea.split()]
+        else:
             continue
-        nombre = m.group("nombre").strip()
-        valores = [int(v) for v in m.groups()[1:]]
 
         # Las filas TOTAL / Sexo Masculino / Sexo Femenino marcan el bloque
         es_total = True
@@ -134,6 +144,11 @@ def validar(df):
     for _, f in pd.concat([mal1, mal2]).drop_duplicates().iterrows():
         problemas.append(f"Fila incoherente: {f.cuadro} {f.sexo} {f.nombre}")
 
+    # 4a) filas cuyo nombre falta en el PDF
+    for _, f in df[df.nombre == SIN_NOMBRE].iterrows():
+        problemas.append(f"Fila sin nombre en el PDF: {f.cuadro} {f.sexo} (p.{f.pagina}) "
+                         f"valores {f.alumnos}/{f.nuevos_inscriptos}/{f.reinscriptos}/{f.egresados}")
+
     # 4) nombres repetidos dentro de un mismo bloque
     det = df[~df.es_total]
     rep = det[det.duplicated(["cuadro", "ambito", "sexo", "nombre"], keep=False)]
@@ -151,10 +166,10 @@ def buscar_paginas(anio, hasta_pagina=80):
     with pdfplumber.open(ruta) as pdf:
         for n, pagina in enumerate(pdf.pages[:hasta_pagina], start=1):
             try:
-                # Solo miro el 20% de arriba de la página, donde está el título.
+                # Solo miro la mitad de arriba de la página, donde está el título.
                 # Uso los límites reales de la página (algunas no empiezan en 0).
                 x0, arriba, x1, abajo = pagina.bbox
-                zona = pagina.crop((x0, arriba, x1, arriba + (abajo - arriba) * 0.2))
+                zona = pagina.crop((x0, arriba, x1, arriba + (abajo - arriba) * 0.5))
                 texto = zona.extract_text() or ""
             except ValueError:
                 # Si el recorte falla, leo la página entera

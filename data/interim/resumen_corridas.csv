@@ -1,22 +1,22 @@
 anio,paginas,filas,columnas,avisos,estado
 2001,4,0,0,0,ERROR: 2001 p.15: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
 2002,4,0,0,0,ERROR: 2002 p.14: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2003,5,0,0,0,ERROR: 2003 p.11: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2004,10,0,0,0,ERROR: 2004 p.9: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2005,7,0,0,0,ERROR: 2005 p.13: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2006,5,0,0,0,ERROR: 2006 p.16: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2007,7,0,0,0,ERROR: 2007 p.11: no pude saber cuántas columnas numéricas tiene la tabla (encontré: 5).
-2008,7,0,0,0,ERROR: 2008 p.12: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2009,5,0,0,0,ERROR: 2009 p.12: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2010,10,0,0,0,ERROR: 2010 p.7: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2011,9,0,0,0,ERROR: 2011 p.12: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2012,10,0,0,0,ERROR: 2012 p.10: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
-2013,11,0,0,0,ERROR: 2013 p.8: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2003,6,0,0,0,ERROR: 2003 p.11: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2004,11,0,0,0,ERROR: 2004 p.9: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2005,9,0,0,0,ERROR: 2005 p.12: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2006,7,0,0,0,ERROR: 2006 p.15: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2007,9,0,0,0,ERROR: 2007 p.10: no pude saber cuántas columnas numéricas tiene la tabla (encontré: 1).
+2008,9,0,0,0,ERROR: 2008 p.12: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2009,7,0,0,0,ERROR: 2009 p.9: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2010,12,0,0,0,ERROR: 2010 p.7: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2011,10,0,0,0,ERROR: 2011 p.9: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2012,12,0,0,0,ERROR: 2012 p.10: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
+2013,12,0,0,0,ERROR: 2013 p.8: no pude saber cuántas columnas numéricas tiene la tabla (encontré: None).
 2014,12,267,4,6,OK con avisos
 2015,10,198,4,9,OK con avisos
-2016,13,289,4,2,OK con avisos
+2016,13,291,4,2,OK con avisos
 2017,13,297,4,0,OK
-2018,12,294,4,1,OK con avisos
+2018,13,303,4,1,OK con avisos
 2019,13,299,4,0,OK
 2020,13,288,4,0,OK
 2021,13,282,4,0,OK

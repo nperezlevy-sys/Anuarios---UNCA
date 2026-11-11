@@ -50,10 +50,12 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2016,11,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero Agrónomo,False,241,58,,,183,6
 2016,11,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero de Paisajes,False,15,7,,,8,0
 2016,11,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico Universitario en Parques y Jardines,False,36,25,,,11,0
+2016,11,1.2,Facultad de Ciencias Agrarias,Masculino,(SIN NOMBRE EN EL PDF),False,6,0,,,6,0
 2016,11,1.2,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,220,62,,,158,3
 2016,11,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero Agrónomo,False,145,26,,,119,3
 2016,11,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero de Paisajes,False,22,8,,,14,0
 2016,11,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico Universitario en Parques y Jardines,False,38,28,,,10,0
+2016,11,1.2,Facultad de Ciencias Agrarias,Femenino,(SIN NOMBRE EN EL PDF),False,15,0,,,15,0
 2016,12,1.3,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,1733,455,,,1278,59
 2016,12,1.3,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1221,251,,,970,40
 2016,12,1.3,Fac. de Cs. Económicas y de Administración,Total,Licenciado en Administración,False,204,57,,,147,5

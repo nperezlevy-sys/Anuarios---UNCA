@@ -53,6 +53,15 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Antropológica Social y Cultural,False,21,11,,,10,0
 2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,35,3,,,32,1
 2018,13,1.2,Escuela de Arqueología,Femenino,Licenciado en Patrimonio Cultural,False,17,5,,,12,0
+2018,14,1.3,Facultad de Derecho,Total,TOTAL,True,2081,629,,,1452,28
+2018,14,1.3,Facultad de Derecho,Total,Abogacía,False,1557,400,,,1157,25
+2018,14,1.3,Facultad de Derecho,Total,Perito en Criminalística,False,524,229,,,295,3
+2018,14,1.3,Facultad de Derecho,Masculino,TOTAL,True,854,267,,,587,10
+2018,14,1.3,Facultad de Derecho,Masculino,Abogacía,False,648,171,,,477,9
+2018,14,1.3,Facultad de Derecho,Masculino,Perito en Criminalística,False,206,96,,,110,1
+2018,14,1.3,Facultad de Derecho,Femenino,TOTAL,True,1227,362,,,865,18
+2018,14,1.3,Facultad de Derecho,Femenino,Abogacía,False,909,229,,,680,16
+2018,14,1.3,Facultad de Derecho,Femenino,Perito en Criminalística,False,318,133,,,185,2
 2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,TOTAL,True,1488,270,,,1218,70
 2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Contador Público Nacional,False,1164,211,,,953,50
 2018,16,1.4,Fac. de Cs. Económicas y de Administración,Total,Licenciatura en Administración,False,206,59,,,147,7
