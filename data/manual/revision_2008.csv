@@ -1,0 +1,29 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p15-T0,15,Total,TOTAL,reinscriptos,444,441
+p15-T3,15,Total,Técnicatura en Parques y Jardines,reinscriptos,54,51
+p17-T0,17,Total,TOTAL,egresados,414,114
+p17-T7,17,Total,Profesorado de Física,no_reinscriptos,3,9
+p17-T7,17,Total,Profesorado de Física,egresados,4,1
+p19-F2,19,Femenino,Licenciatura en Quimica,no_reinscriptos,49,19
+p19-F10,19,Femenino,Profesorado en Tecnología,no_reinscriptos,10,-10
+p19-F11,19,Femenino,Técnicatura en Tecnología Educativa,egresados,13,18
+p19-F13,19,Femenino,Profesorado en Computación,egresados,3,9
+p19-F17,19,Femenino,Licenciatura en Estadística,egresados,9,0
+p19-F18,19,Femenino,Técnicatura en Estadísticas,no_reinscriptos,40,10
+p22-T3,22,Total,Profesorado en Filosofía y Ciencias de la Educación,no_reinscriptos,165,105
+p22-T11,22,Total,Licenciatura en Francés,egresados,9,0
+p22-T12,22,Total,Traductorado Público Nacional en Francés,egresados,6,0
+p22-T16,22,Total,Licenciatura en Historia,no_reinscriptos,2,25
+p23-M1,23,Masculino,Profesorado en Geografía,no_reinscriptos,28,29
+p23-M1,23,Masculino,Profesorado en Geografía,egresados,4,1
+p23-M7,23,Masculino,Licenciatura en Inglés,no_reinscriptos,9,0
+p23-M7,23,Masculino,Licenciatura en Inglés,egresados,6,0
+p23-M12,23,Masculino,Traductorado Público Nacional en Francés,no_reinscriptos,4,1
+p23-M12,23,Masculino,Traductorado Público Nacional en Francés,egresados,6,0
+p23-M13,23,Masculino,Profesorado en Letras,egresados,4,1
+p23-M21,23,Masculino,Licenciatura en Comunicación Social,no_reinscriptos,9,0
+p23-M23,23,Masculino,Licenciatura en Turismo Ñ,egresados,8,0
+p24-F15,24,Femenino,Profesorado en Historia,egresados,4,1
+p25-F0,25,Femenino,TOTAL,egresados,4,1
+p25-F2,25,Femenino,Ingeniería en informática,egresados,6,0
+p17-T10,17,Total,Profesorado en Tecnología,no_reinscriptos,36,30

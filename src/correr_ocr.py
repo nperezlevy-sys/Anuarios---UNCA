@@ -19,7 +19,13 @@ if df.empty:
     sys.exit("No se leyó ninguna fila. Revisá que Tesseract esté instalado y mostrame este mensaje.")
 print(f"\nFilas leídas: {len(df)} | cuadros: {df.cuadro.nunique()}")
 
-df, correcciones = O.conciliar(df)   # usa las lecturas alternativas que guardó el OCR
+# 2001-2008 (escaneos más borrosos): se usa la conciliación completa, que además de las sumas usa
+# Alumnos = Nuevos + Reinscriptos en cada fila y no da por buena una lectura solo porque se repitió.
+# Cada cambio queda anotado en ocr_correcciones_AAAA.csv para revisarlo contra el PDF.
+if anio <= 2008:
+    df, correcciones = O.conciliar_completo(df)
+else:
+    df, correcciones = O.conciliar(df)   # usa las lecturas alternativas que guardó el OCR
 print(f"Correcciones automáticas por sumas: {len(correcciones)}")
 
 # valores que confirmaste a mano en data/manual/revision_AAAA.csv (si existe)

@@ -8,6 +8,7 @@ Cómo lee: Tesseract devuelve cada palabra con su posición en la página. Los
 números de cada columna están alineados a la derecha, así que se agrupan por
 columna y por fila según su posición, en vez de leer "línea por línea".
 """
+from difflib import SequenceMatcher
 import csv
 import io
 import json
@@ -46,6 +47,8 @@ def columnas_de_la_pagina(anio, pagina):
         t = pdf.pages[pagina - 1].extract_text() or ""
     cabeza = t[:900]
     if re.search(r"(?i)\bno\s*\n?\s*re[il1]nscr", cabeza):
+        return COLUMNAS_5
+    if anio <= 2008:                 # 2001-2008: el PDF casi no trae texto útil; lo que se ve en la página manda
         return COLUMNAS_5
     if re.search(r"(?i)re[il1]nscr", cabeza):
         return COLUMNAS_4
@@ -105,22 +108,64 @@ def enderezar(gris):
     return girada, angulo
 
 
-def preparar_imagen(imagen_pil, minimo_area=12):
+def _refinar_giro(gris):
+    """Segunda pasada de enderezado para escaneos sin líneas largas (2001-2008): prueba
+    pequeños giros y se queda con el que deja las filas de texto más 'apretadas' (las filas
+    bien horizontales dan picos y valles marcados al sumar la tinta fila por fila)."""
+    _, t = cv2.threshold(gris, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
+    t = cv2.resize(t, None, fx=0.25, fy=0.25, interpolation=cv2.INTER_AREA)
+    h, w = t.shape
+    mejor, ang = -1.0, 0.0
+    for a in np.arange(-2.0, 2.01, 0.05):
+        M = cv2.getRotationMatrix2D((w / 2, h / 2), a, 1)
+        v = float(cv2.warpAffine(t, M, (w, h)).sum(axis=1).astype(float).var())
+        if v > mejor:
+            mejor, ang = v, float(a)
+    if abs(ang) < 0.1:
+        return gris
+    alto, ancho = gris.shape
+    M = cv2.getRotationMatrix2D((ancho / 2, alto / 2), ang, 1.0)
+    return cv2.warpAffine(gris, M, (ancho, alto), flags=cv2.INTER_CUBIC,
+                          borderMode=cv2.BORDER_CONSTANT, borderValue=255)
+
+
+def preparar_imagen(imagen_pil, minimo_area=12, unir_huecos=False):
     """Borra las líneas de la tabla y las motas del escaneo para que Tesseract
     lea solo el texto (con las líneas, confunde bordes con letras y números)."""
     gris = cv2.cvtColor(np.array(imagen_pil.convert("RGB")), cv2.COLOR_RGB2GRAY)
     gris, _ = enderezar(gris)
+    if unir_huecos:
+        gris = _refinar_giro(gris)
     _, tinta = cv2.threshold(gris, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
     alto, ancho = tinta.shape
     horiz = cv2.getStructuringElement(cv2.MORPH_RECT, (max(int(0.04 * ancho), 40), 1))
     vert = cv2.getStructuringElement(cv2.MORPH_RECT, (1, max(int(0.025 * alto), 40)))
     lineas = cv2.morphologyEx(tinta, cv2.MORPH_OPEN, horiz) | cv2.morphologyEx(tinta, cv2.MORPH_OPEN, vert)
+    if unir_huecos:
+        # Escaneos más viejos (2001-2008): las líneas verticales salen cortadas y dejan pedacitos
+        # pegados a los números (Tesseract los lee como un "1" o una "|"). Se buscan las posiciones
+        # donde hay una línea vertical (mucha tinta en esa columna de la página) y se borra esa franja.
+        filas_lin = np.where(cv2.morphologyEx(tinta, cv2.MORPH_OPEN, horiz).sum(axis=1) > 0)[0]
+        if len(filas_lin) > 1:
+            y0, y1 = int(filas_lin.min()), int(filas_lin.max())      # de arriba a abajo de la tabla
+            col = np.convolve((tinta[y0:y1] > 0).sum(axis=0).astype(float), np.ones(5) / 5, "same")
+            largo = max(y1 - y0, 1)
+            for x in range(3, ancho - 3):
+                if col[x] >= 0.45 * largo and col[x] == col[max(0, x - 15):x + 16].max():
+                    lineas[:, max(0, x - 4):x + 5] = 255
     lineas = cv2.dilate(lineas, np.ones((3, 3), np.uint8))
     limpio = cv2.bitwise_and(tinta, cv2.bitwise_not(lineas))
     n, etiquetas, stats, _ = cv2.connectedComponentsWithStats(limpio, 8)
     for i in range(1, n):
         if stats[i, cv2.CC_STAT_AREA] < minimo_area:
             limpio[etiquetas == i] = 0
+        elif unir_huecos:
+            w, h = stats[i, cv2.CC_STAT_WIDTH], stats[i, cv2.CC_STAT_HEIGHT]
+            x0 = stats[i, cv2.CC_STAT_LEFT]
+            # fuera los pedacitos finos de línea; los verticales solo a la derecha (zona de los números),
+            # porque a la izquierda hay letras (la "i", la "l") que también son rayitas finas
+            if (h <= 10 and w >= 20) or (w <= 5 and h >= 14 and x0 > 0.42 * ancho):
+                limpio[etiquetas == i] = 0       # pedacito de línea (horizontal o vertical) suelto
     return cv2.bitwise_not(limpio)
 
 
@@ -159,7 +204,8 @@ def _tesseract(imagen, idioma, psm=6, extra=()):
 
 def _imagen_limpia(anio, pagina, minimo_area=12):
     with pdfplumber.open(CARPETA_PDF / f"{anio}.pdf") as pdf:
-        return preparar_imagen(pdf.pages[pagina - 1].to_image(resolution=DPI).original, minimo_area)
+        return preparar_imagen(pdf.pages[pagina - 1].to_image(resolution=DPI).original, minimo_area,
+                               unir_huecos=anio <= 2008)
 
 
 def palabras_pagina(anio, pagina, idioma=None):
@@ -237,7 +283,7 @@ def _agrupar_columnas(x_derecha, n):
     return sorted(centros)
 
 
-def _agrupar_filas(palabras):
+def _agrupar_filas(palabras, unir_partidas=False):
     filas, actual = [], []
     for p in sorted(palabras, key=lambda p: p["yc"]):
         if actual and p["yc"] - np.mean([q["yc"] for q in actual]) > 0.7 * np.median([q["alto"] for q in actual]):
@@ -246,7 +292,34 @@ def _agrupar_filas(palabras):
         actual.append(p)
     if actual:
         filas.append(actual)
-    return filas
+    return _unir_filas_partidas(filas) if unir_partidas else filas
+
+
+def _unir_filas_partidas(filas):
+    """En escaneos torcidos, el nombre de una carrera y sus números pueden quedar en 'filas' distintas
+    (una con solo el nombre, otra con solo números). Si están pegadas, es una sola fila: se unen."""
+    def numeros(f):
+        return sum(1 for p in f if PAT_NUM.match(p["texto"]))
+
+    def letras(f):
+        return sum(len(re.findall(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]", p["texto"])) for p in f if not PAT_NUM.match(p["texto"]))
+
+    salida, i = [], 0
+    while i < len(filas):
+        if i + 1 < len(filas):
+            a, b = filas[i], filas[i + 1]
+            ya, yb = np.mean([p["yc"] for p in a]), np.mean([p["yc"] for p in b])
+            alto = np.median([p["alto"] for p in a + b])
+            solo_nombre_a = numeros(a) <= 1 and letras(a) >= 4
+            solo_nombre_b = numeros(b) <= 1 and letras(b) >= 4
+            if abs(yb - ya) <= 1.4 * alto and ((solo_nombre_a and numeros(b) >= 2 and letras(b) < 4)
+                                               or (solo_nombre_b and numeros(a) >= 2 and letras(a) < 4)):
+                salida.append(a + b)
+                i += 2
+                continue
+        salida.append(filas[i])
+        i += 1
+    return salida
 
 
 def _leer_celda(imagen, x_derecha, ancho_col, yc, alto):
@@ -290,14 +363,54 @@ def _leer_fila_numeros(imagen, centros, ancho_col, yc, alto, n):
     return [int(x) for x in numeros] if len(numeros) == n else None
 
 
-VERSION_LECTURA = "v8"      # subir el número si cambia la forma de leer: así se descarta el caché viejo
+VARIANTES_TIRA = [dict(s=0.8, blur=True), dict(s=0.7, blur=True), dict(s=1.0, grueso=True),
+                  dict(s=1.0), dict(s=0.9, blur=True), dict(s=0.8, grueso=True, blur=True)]
+
+
+def _leer_fila_numeros_multi(imagen, centros, ancho_col, yc, alto, n):
+    """Como _leer_fila_numeros, pero lee la fila varias veces con la imagen un poco cambiada
+    (más chica, suavizada, con la tinta engrosada) y se queda con el valor más votado de cada
+    columna. En escaneos viejos (2001-2008) el mismo dígito se lee mal de una manera con una
+    imagen y de otra con otra, y la votación compensa.
+    Devuelve (valores_por_columna o None, lista_de_valores_alternativos_por_columna)."""
+    y0, y1 = max(int(yc - alto), 0), int(yc + alto)
+    x0, x1 = max(int(centros[0] - 0.8 * ancho_col), 0), int(centros[-1] + 40)
+    base = imagen[y0:y1, x0:x1]
+    if base.size == 0:
+        return None, None
+    base = cv2.copyMakeBorder(base, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=255)
+    lecturas = []
+    for v in VARIANTES_TIRA:
+        t = base
+        if v["s"] != 1.0:
+            t = cv2.resize(t, None, fx=v["s"], fy=v["s"], interpolation=cv2.INTER_AREA)
+        if v.get("blur"):
+            t = cv2.GaussianBlur(t, (3, 3), 0)
+        if v.get("grueso"):
+            t = cv2.erode(t, np.ones((2, 2), np.uint8))
+        texto = _tesseract(t, "eng", 7, ("-c", "tessedit_char_whitelist=0123456789 "))
+        numeros = [int(x) for x in re.findall(r"\d{1,5}", texto)]
+        if len(numeros) == n:
+            lecturas.append(numeros)
+    if not lecturas:
+        return None, None
+    votos = [Counter(l[j] for l in lecturas) for j in range(n)]
+    return [c.most_common(1)[0][0] for c in votos], [sorted(c) for c in votos]
+
+
+VERSION_LECTURA = "v12"      # subir el número si cambia la forma de leer: así se descarta el caché viejo
+VERSION_LECTURA_2009_EN_ADELANTE = "v8"   # esos años no cambiaron: se conserva lo ya leído
+
+
+def _version(anio):
+    return VERSION_LECTURA if anio <= 2008 else VERSION_LECTURA_2009_EN_ADELANTE
 
 
 def leer_pagina(anio, pagina, idioma=None, modo_celdas=True):
     """Lee una página con OCR. Lo leído se guarda en disco (caché) para no repetir el trabajo."""
     idioma = idioma or IDIOMA or idioma_disponible()
     CARPETA_OCR.mkdir(parents=True, exist_ok=True)
-    cache = CARPETA_OCR / f"{anio}_p{pagina}_{idioma}_lectura_{VERSION_LECTURA}.json"
+    cache = CARPETA_OCR / f"{anio}_p{pagina}_{idioma}_lectura_{_version(anio)}.json"
     if cache.exists():
         d = json.loads(cache.read_text(encoding="utf-8"))
         return d["cuadro"], d["ambito"], d["filas"], d["avisos"], d["columnas"]
@@ -309,14 +422,14 @@ def leer_pagina(anio, pagina, idioma=None, modo_celdas=True):
 
 
 PAT_TITULO_FLEX = re.compile(
-    r"C\w{0,2}adro\s*(\d+(?:[\.,]\d+)?)\.?\s+(.+?)\s*[-–—•■·]\s*(?:Nue\w+|Alumnos)")
+    r"C\w{0,2}adro\s*([\dfFlI|]+(?:[\.,][\dfFlI|]+)?)\.?\s+(.+?)\s*[-–—•■·]\s*(?:Nue\w+|Alumnos)")
 
 
 def _parsear_titulo(texto):
     """Número de cuadro y ámbito de un título, aunque el OCR haya cambiado letras o el guion."""
     m = PAT_TITULO_FLEX.search(re.sub(r"\s+", " ", texto))
     if m:
-        numero = m.group(1).replace(",", ".")
+        numero = m.group(1).replace(",", ".").translate(str.maketrans("fFlI|", "11111"))   # "f.1" es un "1.1" mal leído
         if not numero.startswith("1"):          # todos los cuadros del Capítulo 1 empiezan con 1: "7.4" es un "1.4" mal leído
             numero = "1" + numero[1:]
         return numero, re.sub(r"\s+", " ", m.group(2)).strip()
@@ -335,7 +448,7 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
     columnas = columnas_de_la_pagina(anio, pagina)
     n = len(columnas)
     palabras = palabras_pagina(anio, pagina, idioma)
-    filas_pal = _agrupar_filas(palabras)
+    filas_pal = _agrupar_filas(palabras, unir_partidas=anio <= 2008)
 
     # título del cuadro (primera fila de texto)
     titulo = " ".join(p["texto"] for p in sorted(filas_pal[0], key=lambda p: p["x0"])) if filas_pal else ""
@@ -395,7 +508,8 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
                           if p["x1"] < izq and not PAT_NUM.match(p["texto"]))
         nombre = re.sub(r"\s+", " ", nombre).strip(" .,;:-|\\/[]")
         letras = len(re.findall(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]", nombre))
-        if PAT_TOTAL.search(nombre):
+        if PAT_TOTAL.search(nombre) or (len(nombre) <= 8 and
+                                        SequenceMatcher(None, nombre.upper(), "TOTAL").ratio() >= 0.7):   # "TOTAE"
             tipo, marca = "bloque", "Total"
         elif PAT_MASC.search(nombre):
             tipo, marca = "bloque", "Masculino"
@@ -410,7 +524,10 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
             imagen_limpia[0] = _imagen_limpia(anio, pagina, 45)   # motas de hasta 45 px fuera
         alto_fila = float(np.median([p["alto"] for p in fila]))
         yc_fila = float(np.mean([p["yc"] for p in fila]))
-        tira = _leer_fila_numeros(imagen_limpia[0], centros, ancho_col, yc_fila, alto_fila, n)   # lectura 2
+        if anio <= 2008:
+            tira, extra = _leer_fila_numeros_multi(imagen_limpia[0], centros, ancho_col, yc_fila, alto_fila, n)
+        else:
+            tira, extra = _leer_fila_numeros(imagen_limpia[0], centros, ancho_col, yc_fila, alto_fila, n), None   # lectura 2
         por_celda = [_leer_celda(imagen_limpia[0], centros[j], ancho_col, yc_fila, alto_fila)     # lectura 3
                      for j in range(n)]
         celdas, candidatos = [], []
@@ -425,7 +542,7 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
             if veces < 2:                            # ninguna coincide: prefiero la de la tira
                 valor = tira[j] if tira else lecturas[0]
             celdas.append(valor)
-            candidatos.append(sorted(set(lecturas)))
+            candidatos.append(sorted(set(lecturas) | set(extra[j] if extra else [])))
         if tipo == "bloque" and marca is None and all(v is None for v in celdas):
             continue                  # algo parecido a un encabezado pero sin ningún número: es ruido
         filas.append({"tipo": tipo, "marca": marca, "nombre": nombre, "valores": celdas,
@@ -522,7 +639,7 @@ def _distancia(a, b):
     return previa[-1]
 
 
-def conciliar(df, candidatos=None):
+def conciliar(df, candidatos=None, confiar_unanimes=True):
     """Corrige errores de LECTURA del OCR usando dos controles que el propio anuario
     trae: (1) en cada carrera, Total = Masculino + Femenino y (2) las filas de cada
     bloque suman el total del bloque (y Total = Masculino + Femenino también en los
@@ -605,7 +722,7 @@ def conciliar(df, candidatos=None):
                 for celda in val:
                     viejo = val[celda]
                     clave = (det[celda[1]][celda[2]] if celda[0] == "d" else cab[celda[1]], c)
-                    if viejo is not None and len(candidatos.get(clave, [])) == 1:
+                    if confiar_unanimes and viejo is not None and len(candidatos.get(clave, [])) == 1:
                         continue          # las tres lecturas coinciden: es lo que dice el anuario impreso
                     for nuevo in propuestas(celda, val):
                         if nuevo == viejo:
@@ -634,6 +751,135 @@ def conciliar(df, candidatos=None):
                 df.at[i, c] = nuevo
                 val[celda] = nuevo
                 actual -= mejora_max
+    out = pd.DataFrame(log)
+    df.attrs.update(atributos)
+    return df, out
+
+
+def conciliar_completo(df, candidatos=None):
+    """Como `conciliar`, pero para escaneos viejos (2001-2008), donde el OCR falla más. Además de
+    (1) Total = Masculino + Femenino y (2) las filas de cada bloque suman su encabezado, usa
+    (3) en cada fila: Alumnos = Nuevos inscriptos + Reinscriptos. Un número mal leído rompe varios
+    controles a la vez y los controles dicen cuál debería ser. Solo se cambia una celda si eso
+    arregla al menos dos controles, es la única mejor opción y el valor nuevo se parece al leído
+    (o salió de otra lectura). No se confía en una lectura solo porque se repitió igual: puede
+    estar igual de mal en todas. Cada cambio queda anotado para revisarlo contra el PDF."""
+    atributos = dict(df.attrs)
+    df = df.copy()
+    df.attrs.update(atributos)
+    candidatos = candidatos if candidatos is not None else atributos.get("candidatos", {})
+    log = []
+    activas = [c for c in COLUMNAS if df[c].notna().any()]
+    ident = all(c in activas for c in ("alumnos", "nuevos_inscriptos", "reinscriptos"))
+
+    for cuadro, g in df.groupby("cuadro", dropna=True):
+        det = {s: list(g[(g.sexo == s) & (~g.es_total)].index) for s in ORDEN_BLOQUES}
+        cab = {s: (g[(g.sexo == s) & (g.es_total)].index[0] if ((g.sexo == s) & (g.es_total)).any() else None)
+               for s in ORDEN_BLOQUES}
+        k = len(det["Total"])
+        if not (k == len(det["Masculino"]) == len(det["Femenino"]) and k > 0):
+            continue
+        filas = [("d", s, pos) for s in ORDEN_BLOQUES for pos in range(k)] + [("h", s, None) for s in ORDEN_BLOQUES]
+        indice = lambda f: det[f[1]][f[2]] if f[0] == "d" else cab[f[1]]
+        val = {}
+        for f in filas:
+            i = indice(f)
+            for c in activas:
+                val[(c,) + f] = None if i is None or pd.isna(df.at[i, c]) else int(df.at[i, c])
+
+        def violaciones(v):
+            """Conjunto de controles que no se cumplen (cada uno con un código)."""
+            malas = set()
+            for c in activas:
+                for pos in range(k):
+                    t, m, f_ = (v[(c, "d", s, pos)] for s in ORDEN_BLOQUES)
+                    if None in (t, m, f_) or t != m + f_:
+                        malas.add(("tmf", c, pos))
+                for s in ORDEN_BLOQUES:
+                    h = v[(c, "h", s, None)]
+                    suma = [v[(c, "d", s, pos)] for pos in range(k)]
+                    if h is None or None in suma or h != sum(suma):
+                        malas.add(("suma", c, s))
+                ht, hm, hf = (v[(c, "h", s, None)] for s in ORDEN_BLOQUES)
+                if None in (ht, hm, hf) or ht != hm + hf:
+                    malas.add(("enc", c))
+            if ident:
+                for f in filas:
+                    a, n, r = (v[(c,) + f] for c in ("alumnos", "nuevos_inscriptos", "reinscriptos"))
+                    if None in (a, n, r) or a != n + r:
+                        malas.add(("fila",) + f)
+            return malas
+
+        def propuestas(celda, v):
+            c, tipo, s, pos = celda
+            out = set(candidatos.get((indice((tipo, s, pos)), c), []))
+            if tipo == "d":
+                t, m, f_ = (v[(c, "d", x, pos)] for x in ORDEN_BLOQUES)
+                if s == "Total" and m is not None and f_ is not None:
+                    out.add(m + f_)
+                if s == "Masculino" and t is not None and f_ is not None:
+                    out.add(t - f_)
+                if s == "Femenino" and t is not None and m is not None:
+                    out.add(t - m)
+                resto = [v[(c, "d", s, p)] for p in range(k) if p != pos]
+                if v[(c, "h", s, None)] is not None and None not in resto:
+                    out.add(v[(c, "h", s, None)] - sum(resto))
+            else:
+                suma = [v[(c, "d", s, p)] for p in range(k)]
+                if None not in suma:
+                    out.add(sum(suma))
+                ht, hm, hf = (v[(c, "h", x, None)] for x in ORDEN_BLOQUES)
+                if s == "Total" and hm is not None and hf is not None:
+                    out.add(hm + hf)
+                if s == "Masculino" and ht is not None and hf is not None:
+                    out.add(ht - hf)
+                if s == "Femenino" and ht is not None and hm is not None:
+                    out.add(ht - hm)
+            if ident and c in ("alumnos", "nuevos_inscriptos", "reinscriptos"):
+                a, n, r = (v[(x, tipo, s, pos)] for x in ("alumnos", "nuevos_inscriptos", "reinscriptos"))
+                if c == "alumnos" and None not in (n, r):
+                    out.add(n + r)
+                if c == "nuevos_inscriptos" and None not in (a, r):
+                    out.add(a - r)
+                if c == "reinscriptos" and None not in (a, n):
+                    out.add(a - n)
+            return {x for x in out if x is not None and x >= 0}
+
+        actual = violaciones(val)
+        for _ in range(4 * len(val)):
+            if not actual:
+                break
+            opciones = []                                  # (cantidad_que_arregla, celda, valor_nuevo, controles_que_arregla)
+            for celda in val:
+                viejo = val[celda]
+                clave = (indice(celda[1:]), celda[0])
+                for nuevo in propuestas(celda, val):
+                    if nuevo == viejo:
+                        continue
+                    if not (viejo is None or _distancia(viejo, nuevo) <= 2 or nuevo in candidatos.get(clave, [])):
+                        continue
+                    val[celda] = nuevo
+                    despues = violaciones(val)
+                    val[celda] = viejo
+                    arregla = actual - despues
+                    if len(arregla) - len(despues - actual) >= 2:
+                        opciones.append((len(arregla) - len(despues - actual), celda, nuevo, frozenset(arregla)))
+            # Dos opciones que arreglan los mismos controles son alternativas (¿cuál de las celdas está mal?):
+            # ahí hay duda y no se toca. Las que no comparten controles con ninguna otra son claras.
+            claras = [o for o in opciones
+                      if not any(o2 is not o and (o2[3] & o[3]) for o2 in opciones)]
+            if not claras:
+                break
+            mejora, celda, nuevo, _ = max(claras, key=lambda o: o[0])
+            c, tipo, s, pos = celda
+            i = indice((tipo, s, pos))
+            log.append({"anio": df.at[i, "anio"], "pagina": df.at[i, "pagina"], "cuadro": cuadro,
+                        "sexo": s, "nombre": df.at[i, "nombre"], "columna": c,
+                        "leido": val[celda], "corregido": nuevo,
+                        "motivo": "arregla %d controles (Total = M + F, sumas y Alumnos = Nuevos + Reinscriptos)" % mejora})
+            df.at[i, c] = nuevo
+            val[celda] = nuevo
+            actual = violaciones(val)
     out = pd.DataFrame(log)
     df.attrs.update(atributos)
     return df, out

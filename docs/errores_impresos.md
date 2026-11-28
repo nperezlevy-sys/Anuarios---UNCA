@@ -58,6 +58,19 @@ impresos** en los cuadros del Capítulo 1. Todos los controles cierran.
 `data/manual/nombres.csv`, que guarda el año, la página, el cuadro, el nombre leído y el
 correcto, con una nota de dónde se verificó.
 
+## 2008
+
+Verificado contra las imágenes de las páginas 12 y 14 a 25. Los valores se cargan **tal
+como están impresos** (decisión del tutor); no se corrigen.
+
+| Página | Cuadro | Dónde | Qué dice el anuario | Observación |
+|---|---|---|---|---|
+| 12 | 1 | Escuela de Arqueología, no reinscriptos | Total 15; Masculino 5 y Femenino 12 | M + F = 17 ≠ 15 (diferencia de 2). Se deja el 15 impreso. |
+| 19 | 1.4 | Femenino, Profesorado en Tecnología, no reinscriptos | **−10** | Valor negativo impreso. Con −10 el bloque suma 515 = TOTAL. En egresados dice 40. Se dejan ambos. |
+
+Los 28 valores que el OCR leyó mal se confirmaron contra las imágenes y están en
+`data/manual/revision_2008.csv` (son errores de lectura, no del anuario).
+
 ## Cómo se completa
 
 Cada año se agrega su tabla acá cuando se corre el OCR y se revisa la página escaneada.
