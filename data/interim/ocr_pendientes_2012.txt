@@ -1,0 +1,23 @@
+CELDAS QUE EL OCR NO PUDO LEER
+p.10: no pude leer la celda alumnos de 'Cuadro Universidad Nacional de Catamarca'
+p.10: no pude leer la celda reinscriptos de 'Cuadro Universidad Nacional de Catamarca'
+p.10: no pude leer la celda alumnos de ''
+p.10: no pude leer la celda nuevos_inscriptos de ''
+p.10: no pude leer la celda egresados de ''
+p.10: no pude leer la celda alumnos de 'Unidades Académicas'
+p.10: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
+p.10: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.15: no pude leer la celda alumnos de ''
+p.15: no pude leer la celda nuevos_inscriptos de ''
+p.15: no pude leer la celda egresados de ''
+p.15: no pude leer la celda alumnos de 'Carreras'
+p.15: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.15: no pude leer la celda reinscriptos de 'Carreras'
+
+PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
+Suma != total en ('1.5', 'Facuttad de Ciencias de la Salud', 'Femenino'): diferencia 3
+Suma != total en ('1.8', 'Facultad de Tecnologia y Cs, Aplicadas', 'Femenino'): diferencia 50
+Falta algún bloque de sexo en 1.5 Facuttad de Ciencias de la Salud
+M + F != Total en 1.8 Facultad de Tecnologia y Cs, Aplicadas: 50
+Fila incoherente: 1.5 Femenino Licenciatura en Bromatología
+Fila incoherente: 1.8 Femenino TOTAL

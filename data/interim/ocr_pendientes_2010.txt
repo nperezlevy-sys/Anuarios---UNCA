@@ -1,0 +1,12 @@
+CELDAS QUE EL OCR NO PUDO LEER
+p.7: no pude leer la celda alumnos de 'Cuadro Universidad Nacional de Catamarca'
+p.7: no pude leer la celda nuevos_inscriptos de 'Cuadro Universidad Nacional de Catamarca'
+p.7: no pude leer la celda reinscriptos de 'Cuadro Universidad Nacional de Catamarca'
+p.7: no pude leer la celda alumnos de 'Unidades Académicas'
+p.7: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
+p.7: no pude leer la celda reinscriptos de 'Unidades Académicas'
+
+PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
+Suma != total en ('1.8', 'Facultad de Tecnologia y Cs. Aplicadas', 'Femenino'): diferencia 3
+M + F != Total en 1.8 Facultad de Tecnologia y Cs. Aplicadas: 3
+Fila incoherente: 1.8 Femenino TOTAL

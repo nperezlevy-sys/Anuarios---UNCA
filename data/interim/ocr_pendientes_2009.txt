@@ -1,0 +1,19 @@
+CELDAS QUE EL OCR NO PUDO LEER
+p.7: no pude leer la celda alumnos de 'Cuadro Universidad Nacional de Catamarca'
+p.7: no pude leer la celda reinscriptos de 'Cuadro Universidad Nacional de Catamarca'
+p.7: no pude leer la celda alumnos de 'Unidades Académicas'
+p.7: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
+p.7: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.10: no pude leer la celda alumnos de '—'
+p.10: no pude leer la celda nuevos_inscriptos de '—'
+p.10: no pude leer la celda reinscriptos de '—'
+p.10: no pude leer la celda no_reinscriptos de '—'
+p.10: no pude leer la celda nuevos_inscriptos de ''
+p.10: no pude leer la celda reinscriptos de ''
+p.10: no pude leer la celda no_reinscriptos de ''
+p.10: no pude leer la celda egresados de ''
+
+PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
+Suma != total en ('1', 'Universidad Nacional de Catamarca', 'Femenino'): diferencia 10
+Suma != total en ('1.1', 'Escuela de Arqueologia', 'Masculino'): diferencia 1
+M + F != Total en 1.1 Escuela de Arqueologia: 1

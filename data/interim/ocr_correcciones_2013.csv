@@ -1,0 +1,12 @@
+anio,pagina,cuadro,sexo,nombre,columna,leido,corregido,motivo
+2013,8,1,Total,FACULTAD DE HUMANIDADES,alumnos,2342,2842,arregla 2 controles (Total = M + F y sumas)
+2013,8,1,Femenino,FACULTAD DE DERECHO,reinscriptos,613,618,arregla 2 controles (Total = M + F y sumas)
+2013,8,1,Total,FACULTAD DE CIENCIAS DE LA SALUD,egresados,31,51,arregla 2 controles (Total = M + F y sumas)
+2013,14,1.4,Masculino,Profesor de Computación,nuevos_inscriptos,3,73,arregla 2 controles (Total = M + F y sumas)
+2013,16,1.5,Total,Licenciado en Educación Física,alumnos,400,100,arregla 2 controles (Total = M + F y sumas)
+2013,16,1.5,Total,Licenciado en Educación Física,egresados,143,13,arregla 2 controles (Total = M + F y sumas)
+2013,17,1.6,Total,Abogado,nuevos_inscriptos,37,377,arregla 2 controles (Total = M + F y sumas)
+2013,20,1.7,Femenino,Licenciado en Letras,alumnos,79,70,arregla 2 controles (Total = M + F y sumas)
+2013,18,1.7,Total,Licenciado en Comunicación Social,reinscriptos,7,77,arregla 2 controles (Total = M + F y sumas)
+2013,20,1.7,Femenino,Traductor Público Nacional en Francés,egresados,8,0,arregla 2 controles (Total = M + F y sumas)
+2013,21,1.8,Masculino,TOTAL,alumnos,74,741,arregla 2 controles (Total = M + F y sumas)

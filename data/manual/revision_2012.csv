@@ -1,0 +1,5 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p16-M11,16,Masculino,Licenciatura en Ciencias Ambientales,reinscriptos,1,11
+p16-M21,16,Masculino,Licenciatura en Estadística,nuevos_inscriptos,4,0
+p17-F11,17,Femenino,Licenciatura en Ciencias Ambientales,reinscriptos,1,11
+p23-M3,23,Masculino,Licenciatura en Sistemas de Información,nuevos_inscriptos,6,0

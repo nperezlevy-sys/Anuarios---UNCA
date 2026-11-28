@@ -1,0 +1,3 @@
+fila_id,anio,pagina_pdf,cuadro,bloque,fila,columna,valor_leido,otras_lecturas,motivo,valor_correcto
+p20-F0,2010,20,1.8,Femenino,TOTAL,reinscriptos,197,197/497,la fila no suma (¿error impreso?),
+p20-F0,2010,20,1.8,Femenino,TOTAL,nuevos_inscriptos,39,39,el bloque no suma el total,

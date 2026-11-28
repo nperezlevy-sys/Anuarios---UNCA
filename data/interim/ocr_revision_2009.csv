@@ -1,0 +1,3 @@
+fila_id,anio,pagina_pdf,cuadro,bloque,fila,columna,valor_leido,otras_lecturas,motivo,valor_correcto
+p7-F0,2009,7,1,Femenino,TOTAL,egresados,259,259,el bloque no suma el total,
+p9-M0,2009,9,1.1,Masculino,TOTAL,no_reinscriptos,8,8,el bloque no suma el total,

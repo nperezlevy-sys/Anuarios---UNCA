@@ -1,0 +1,69 @@
+# Errores impresos en los anuarios
+
+Regla acordada con el tutor: **se usa el valor impreso tal como fue publicado**. Si un
+número impreso no cierra con los controles del propio cuadro, no se corrige: se deja
+como está y se anota acá, para que quede claro que la diferencia es del anuario y no
+del programa.
+
+Los controles que se usan son los que trae el cuadro:
+
+- **Alumnos = Nuevos inscriptos + Reinscriptos** en cada fila.
+- **Total = Masculino + Femenino** en cada carrera y en los encabezados de bloque.
+- **La suma de las carreras = fila TOTAL** de cada bloque.
+
+También se ignoran las anotaciones hechas a mano sobre el papel (por ejemplo, los
+números escritos a mano en la página 8 de 2013): son correcciones de alguien, no
+valores publicados.
+
+## 2013
+
+Verificado contra las imágenes de las páginas 8, 10 a 21.
+
+| Cuadro | Pág. | Fila | Sexo | Columna | Impreso | Lo que dicen los controles | Diferencia |
+|--------|------|------|------|---------|--------:|----------------------------|-----------:|
+| 1 | 8 | Facultad de Derecho | Masculino | Alumnos | 696 | Nuevos 281 + Reinscriptos 478 = 759 | −63 |
+| 1 | 8 | Facultad de Derecho | Femenino | Alumnos | 830 | Nuevos 149 + Reinscriptos 618 = 767 | +63 |
+| 1.2 | 11 | TOTAL | Femenino | Alumnos | 47 | Las carreras suman 138 + 27 + 20 = 185 | −138 |
+| 1.4 | 13 | Profesor de Computación | Total | Alumnos | 338 | Nuevos 98 + Reinscriptos 252 = 350 | −12 |
+| 1.4 | 15 | Profesor de Computación | Femenino | Alumnos | 101 | Nuevos 25 + Reinscriptos 88 = 113 | −12 |
+| 1.4 | 13 | Técnico Químico Universitario | Total | Alumnos | 99 | Nuevos 24 + Reinscriptos 77 = 101 | −2 |
+| 1.4 | 15 | Técnico Químico Universitario | Femenino | Alumnos | 67 | Nuevos 13 + Reinscriptos 56 = 69 | −2 |
+
+Efectos derivados (no son errores nuevos, son consecuencia de los de arriba):
+
+- Cuadro 1, encabezados: Masculino 5213 y Femenino 6853 no cierran con sus propios
+  Nuevos + Reinscriptos, por el error de Derecho.
+- Cuadro 1.4, encabezados: Total 3166 y Femenino 1769 no cierran por los errores de
+  Profesor de Computación y Técnico Químico Universitario.
+
+Dato útil: el total del Cuadro 1.6 (Facultad de Derecho) coincide con la fila de
+Derecho del Cuadro 1 (1526 / 430 / 1096 / 14), así que el problema está solo en cómo
+se repartió Alumnos entre Masculino y Femenino.
+
+### Totales de sexo que el anuario no imprime
+
+En el Cuadro 1.1 (p.10) las filas "Sexo Masculino" y "Sexo Femenino" van con las celdas
+en blanco: el anuario no imprime el total de cada sexo. El programa completa esas celdas
+con la **suma de las carreras del bloque** (26/10/16/1 y 30/7/23/1), porque cada bloque
+tiene una sola carrera. No es la corrección de un error impreso: es un total derivado y
+queda anotado con ese motivo en `data/interim/ocr_correcciones_2013.csv`.
+
+## 2012
+
+Verificado contra las imágenes de las páginas 10 y 12 a 23: **no se encontraron errores
+impresos** en los cuadros del Capítulo 1. Todos los controles cierran.
+
+Único arreglo de nombre (los valores no se tocan): en el Cuadro 1.6 (p.19) el OCR leyó
+`posea` donde el impreso dice **Abogacía** (bloque Masculino). Se corrige con
+`data/manual/nombres.csv`, que guarda el año, la página, el cuadro, el nombre leído y el
+correcto, con una nota de dónde se verificó.
+
+## Cómo se completa
+
+Cada año se agrega su tabla acá cuando se corre el OCR y se revisa la página escaneada.
+Las diferencias también quedan listadas en `data/interim/ocr_pendientes_<año>.txt`, que
+genera el propio programa.
+
+Los nombres de carreras mal leídos por el OCR se corrigen en `data/manual/nombres.csv`
+(no son valores publicados: el número no cambia). Los valores que se confirmaron a mano
+en la hoja de revisión van en `data/manual/revision_<año>.csv`.

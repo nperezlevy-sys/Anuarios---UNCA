@@ -1,0 +1,10 @@
+anio,pagina,cuadro,sexo,nombre,columna,leido,corregido,motivo
+2010,11,1.3,Femenino,Contador Público Nacional,reinscriptos,72,572,arregla 2 controles (Total = M + F y sumas)
+2010,12,1.4,Total,¡Licenciatura en Enseñanza de las Cs. Experimentales,alumnos,2,52,arregla 2 controles (Total = M + F y sumas)
+2010,14,1.4,Masculino,Técnicatura en Informática,egresados,19,10,arregla 2 controles (Total = M + F y sumas)
+2010,15,1.5,Femenino,TOTAL,egresados,3,31,arregla 2 controles (Total = M + F y sumas)
+2010,16,1.6,Total,TOTAL,alumnos,14384,1484,arregla 2 controles (Total = M + F y sumas)
+2010,16,1.6,Total,TOTAL,reinscriptos,4122,1122,arregla 2 controles (Total = M + F y sumas)
+2010,17,1.7,Total,Licenciatura en Educación Especial (*),reinscriptos,3,53,arregla 2 controles (Total = M + F y sumas)
+2010,20,1.8,Total,Tecnicatura Universitaria Industrial,alumnos,9,99,arregla 2 controles (Total = M + F y sumas)
+2010,20,1.8,Total,Licenciatura en Geología,nuevos_inscriptos,1,11,arregla 2 controles (Total = M + F y sumas)

@@ -1,0 +1,40 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p11-F2,11,Femenino,Ingeniero de Paisajes,alumnos,2,27
+p13-T7,13,Total,Licenciado en Enseñanza de la Matemática,nuevos_inscriptos,2,27
+p13-T19,13,Total,Técnico Químico Universitario,reinscriptos,7,77
+p13-T21,13,Total,Licenciado en Estadística,nuevos_inscriptos,8,0
+p14-M0,14,Masculino,TOTAL,egresados,64,61
+p14-M21,14,Masculino,Licenciado en Estadística,nuevos_inscriptos,8,0
+p15-F15,15,Femenino,Licenciado en Tecnología Educativa,egresados,4,1
+p16-F0,16,Femenino,TOTAL,nuevos_inscriptos,131,181
+p16-F6,16,Femenino,Licenciado en Nutrición,nuevos_inscriptos,37,87
+p18-T2,18,Total,Licenciado en Geografía,alumnos,63,68
+p18-T23,18,Total,Licenciado en Comunicación Social,nuevos_inscriptos,,0
+p19-M2,19,Masculino,Licenciado en Geografía,reinscriptos,7,17
+p19-M22,19,Masculino,Licenciado en Gestión Educativa,reinscriptos,,7
+p20-F2,20,Femenino,Licenciado en Geografía,reinscriptos,23,29
+p20-F3,20,Femenino,Profesor en Filosofía y Ciencias de la Educación,alumnos,73,79
+p20-F3,20,Femenino,Profesor en Filosofía y Ciencias de la Educación,egresados,4,7
+p20-F7,20,Femenino,Licenciado en Filosofía,alumnos,3,8
+p20-F15,20,Femenino,Profesor en Letras,reinscriptos,2,72
+p20-F19,20,Femenino,Licenciado en Trabajo Social,nuevos_inscriptos,9,79
+,8,Total,FACULTAD DE HUMANIDADES,alumnos,,2842
+p8-F8,8,Femenino,FACULTAD DE DERECHO,reinscriptos,,618
+,10,Total,TOTAL,nuevos_inscriptos,,17
+,10,Total,Licenciado en Arqueología,nuevos_inscriptos,,17
+,10,Femenino,Licenciado en Arqueología,nuevos_inscriptos,,7
+p13-T13,13,Total,Licenciado en Tecnología,nuevos_inscriptos,8,0
+p14-M16,14,Masculino,Profesor de Computación,nuevos_inscriptos,3,73
+,16,Masculino,TOTAL,egresados,,21
+,18,Total,Licenciado en Francés,alumnos,,38
+,18,Total,Licenciado en Comunicación Social,alumnos,,77
+,18,Total,Licenciado en Comunicación Social,reinscriptos,,77
+,19,Masculino,Licenciado en Psicopedagogía,reinscriptos,,98
+p20-F16,20,Femenino,Licenciado en Letras,alumnos,79,70
+p20-F20,20,Femenino,Licenciado en Nivel Inicial,alumnos,4,0
+p20-F20,20,Femenino,Licenciado en Nivel Inicial,egresados,,0
+p20-F4,20,Femenino,Profesor en Ciencias de la Educación,nuevos_inscriptos,2,72
+p14-M4,14,Masculino,Licenciado en Ciencias Biológicas,egresados,4,1
+p18-T15,18,Total,Profesor en Letras,egresados,4,7
+p20-F10,20,Femenino,Profesor Superior en Inglés,egresados,6,0
+p20-F14,20,Femenino,Traductor Público Nacional en Francés,egresados,8,0

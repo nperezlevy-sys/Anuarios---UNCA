@@ -1,0 +1,6 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p10-M4,10,Masculino,TOTAL,nuevos_inscriptos,8,58
+p10-M7,10,Masculino,Técnicatura Universitaria en Parques y Jardines,nuevos_inscriptos,4,1
+p16-F1,16,Femenino,Abogacía,egresados,1,11
+,20,Femenino,Licenciatura en Geología,no_reinscriptos,,-2
+,10,Femenino,Ingeniería de Paisajes,egresados,4,1

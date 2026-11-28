@@ -14,7 +14,9 @@ CARPETA_PDF = Path("data/raw")
 COLUMNAS_6 = ["alumnos", "nuevos_inscriptos", "nuevos_primera_vez",
               "nuevos_equivalencia", "reinscriptos", "egresados"]
 COLUMNAS_4 = ["alumnos", "nuevos_inscriptos", "reinscriptos", "egresados"]
-COLUMNAS = COLUMNAS_6   # esquema único: las que falten quedan vacías (NA)
+# esquema único para todos los años: las columnas que un año no tiene quedan vacías (NA)
+COLUMNAS = ["alumnos", "nuevos_inscriptos", "nuevos_primera_vez", "nuevos_equivalencia",
+            "reinscriptos", "no_reinscriptos", "egresados"]
 
 # Título: "Cuadro 1.4. <ámbito> - Nuevos Inscriptos..." o "Cuadro 1 <ámbito> - Alumnos..."
 PATRON_TITULO = re.compile(
@@ -119,13 +121,13 @@ def validar(df):
 
     # 1) las filas de detalle deben sumar la fila TOTAL de su bloque
     detalle = df[~df.es_total].groupby(claves)[activas].sum()
-    total = df[df.es_total].groupby(claves)[activas].sum()
+    total = df[df.es_total].groupby(claves)[activas].sum(min_count=1)   # encabezado en blanco -> sin dato
     dif = (detalle - total).abs().sum(axis=1)
     for clave, d in dif[dif != 0].items():
         problemas.append(f"Suma != total en {clave}: diferencia {d}")
 
     # 2) Masculino + Femenino = Total
-    t = df[df.es_total].groupby(claves)[activas].sum()
+    t = df[df.es_total].groupby(claves)[activas].sum(min_count=1)
     for (cu, am), _ in t.groupby(level=[0, 1]):
         try:
             d = (t.loc[(cu, am, "Masculino")] + t.loc[(cu, am, "Femenino")]
