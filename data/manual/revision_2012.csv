@@ -3,3 +3,6 @@ p16-M11,16,Masculino,Licenciatura en Ciencias Ambientales,reinscriptos,1,11
 p16-M21,16,Masculino,Licenciatura en Estadística,nuevos_inscriptos,4,0
 p17-F11,17,Femenino,Licenciatura en Ciencias Ambientales,reinscriptos,1,11
 p23-M3,23,Masculino,Licenciatura en Sistemas de Información,nuevos_inscriptos,6,0
+p18-F1,18,Femenino,Licenciatura en Bromatología,alumnos,104,101
+p23-F0,23,Femenino,TOTAL,nuevos_inscriptos,2,52
+p18-T0,18,Total,TOTAL,reinscriptos,10589,1059

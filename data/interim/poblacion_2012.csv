@@ -134,6 +134,14 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2012,17,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Estadística,False,5,0,,,5,,0,p17-F21
 2012,17,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Tecnicatura en Estadísticas,False,0,0,,,0,,0,p17-F22
 2012,17,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Enseñanza de las Cs. Experimentales,False,0,0,,,0,,0,p17-F23
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,TOTAL,True,1365,306,,,1059,,41,p18-T0
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Licenciatura en Bromatología,False,158,17,,,141,,3,p18-T1
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Licenciatura en Educación Física,False,97,25,,,72,,4,p18-T2
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Licenciatura en Enfermería,False,326,61,,,265,,20,p18-T3
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Licenciatura en Nutrición,False,376,134,,,242,,0,p18-T4
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Licenciatura en Obtetricia,False,26,0,,,26,,1,p18-T5
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Obstetricia,False,1,0,,,1,,0,p18-T6
+2012,18,1.5,Facuttad de Ciencias de la Salud,Total,Tecnicatura en Hemoterapia,False,381,69,,,312,,13,p18-T7
 2012,18,1.5,Facuttad de Ciencias de la Salud,Masculino,TOTAL,True,433,120,,,313,,8,p18-M0
 2012,18,1.5,Facuttad de Ciencias de la Salud,Masculino,Licenciatura en Bromatología,False,57,8,,,49,,1,p18-M1
 2012,18,1.5,Facuttad de Ciencias de la Salud,Masculino,Licenciatura en Educación Física,False,72,18,,,54,,2,p18-M2
@@ -143,7 +151,7 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2012,18,1.5,Facuttad de Ciencias de la Salud,Masculino,Obstetricia,False,0,0,,,0,,0,p18-M6
 2012,18,1.5,Facuttad de Ciencias de la Salud,Masculino,¡Tecnicatura en Hemoterapia,False,109,30,,,79,,3,p18-M7
 2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,TOTAL,True,932,186,,,746,,33,p18-F0
-2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,Licenciatura en Bromatología,False,104,9,,,92,,2,p18-F1
+2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,Licenciatura en Bromatología,False,101,9,,,92,,2,p18-F1
 2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,Licenciatura en Educación Física,False,25,7,,,18,,2,p18-F2
 2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,Licenciatura en Enfermería,False,228,36,,,192,,18,p18-F3
 2012,18,1.5,Facuttad de Ciencias de la Salud,Femenino,Licenciatura en Nutrición,False,279,95,,,184,,0,p18-F4
@@ -253,7 +261,7 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Masculino,Ingeniería en Agrimensura,False,93,21,,,72,,0,p23-M5
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Masculino,ingeniería Electrónica,False,148,43,,,105,,1,p23-M6
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Masculino,Tecnicatura Universitaria Industrial,False,94,29,,,65,,0,p23-M7
-2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Femenino,TOTAL,True,208,2,,,156,,2,p23-F0
+2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Femenino,TOTAL,True,208,52,,,156,,2,p23-F0
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Femenino,Ingeniería de Minas,False,59,15,,,44,,0,p23-F1
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Femenino,ingeniería en Informática,False,41,10,,,31,,2,p23-F2
 2012,23,1.8,"Facultad de Tecnologia y Cs, Aplicadas",Femenino,Licenciatura en Sistemas de Información,False,1,0,,,1,,0,p23-F3

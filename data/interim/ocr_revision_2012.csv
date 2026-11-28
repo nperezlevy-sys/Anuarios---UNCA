@@ -1,8 +1,1 @@
-fila_id,anio,pagina_pdf,cuadro,bloque,fila,columna,valor_leido,otras_lecturas,motivo,valor_correcto
-p18-F0,2012,18,1.5,Femenino,TOTAL,alumnos,932,932,el bloque no suma el total,
-p18-F1,2012,18,1.5,Femenino,Licenciatura en Bromatología,alumnos,104,101/104/1017,la fila no suma (¿error impreso?),
-p18-F6,2012,18,1.5,Femenino,Obstetricia,alumnos,1,1/4,el bloque no suma el total,
-p23-F0,2012,23,1.8,Femenino,TOTAL,alumnos,208,208,la fila no suma (¿error impreso?),
-p23-F0,2012,23,1.8,Femenino,TOTAL,nuevos_inscriptos,2,2,la fila no suma (¿error impreso?),
-p23-F0,2012,23,1.8,Femenino,TOTAL,reinscriptos,156,156,la fila no suma (¿error impreso?),
-p23-F0,2012,23,1.8,Femenino,TOTAL,egresados,2,2,la fila no suma (¿error impreso?),
+

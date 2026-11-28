@@ -4,17 +4,16 @@ p.7: no pude leer la celda nuevos_inscriptos de 'Cuadro Universidad Naciona! de 
 p.7: no pude leer la celda alumnos de 'Unidades Académicas'
 p.7: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
 p.7: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.7: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro Universidad Naciona! de']
 p.9: no pude leer la celda alumnos de 'Carrera eras'
 p.9: no pude leer la celda nuevos_inscriptos de 'Carrera eras'
 p.9: no pude leer la celda alumnos de ''
 p.9: no pude leer la celda nuevos_inscriptos de ''
 p.9: no pude leer la celda reinscriptos de ''
 p.9: no pude leer la celda egresados de ''
+p.9: descarté 1 fila(s) con números antes del primer bloque: ['Carrera eras']
 p.16: no pude leer la celda nuevos_inscriptos de ''
 p.16: no pude leer la celda reinscriptos de ''
 p.16: no pude leer la celda egresados de ''
 
 PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
-Suma != total en ('1.7', 'Facultad de Humanidades', 'Total'): diferencia 330
-Fila incoherente: 1.7 Total Profesorado en Geografía
-Fila incoherente: 1.7 Total Licenciatura en Filosofia

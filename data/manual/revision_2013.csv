@@ -38,3 +38,7 @@ p14-M4,14,Masculino,Licenciado en Ciencias Biológicas,egresados,4,1
 p18-T15,18,Total,Profesor en Letras,egresados,4,7
 p20-F10,20,Femenino,Profesor Superior en Inglés,egresados,6,0
 p20-F14,20,Femenino,Traductor Público Nacional en Francés,egresados,8,0
+p13-T18,13,Total,Licenciatura en Enseñanza de la Computación,egresados,4,7
+p16-M4,16,Masculino,Licenciado en Bromatología,reinscriptos,4,45
+p20-F4,20,Femenino,Profesor en Ciencias de la Educación,reinscriptos,73,78
+p20-F22,20,Femenino,Licenciado en Gestión Educativa,nuevos_inscriptos,3,0

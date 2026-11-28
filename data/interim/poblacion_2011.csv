@@ -171,13 +171,13 @@ anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_
 2011,16,1.6,Facultad de Derecho,Femenino,Abogacía,False,857,196,,,661,,29,p16-F1
 2011,16,1.6,Facultad de Derecho,Femenino,Perito en Criminalística,False,401,401,,,0,,0,p16-F2
 2011,17,1.7,Facultad de Humanidades,Total,TOTAL,True,2524,541,,,1983,,89,p17-T0
-2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Geografía,False,225,54,,,471,,10,p17-T1
+2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Geografía,False,225,54,,,171,,10,p17-T1
 2011,17,1.7,Facultad de Humanidades,Total,Licenciatura en Geografía,False,74,10,,,64,,2,p17-T2
 2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Filosofía y Ciencias de la Educación,False,228,0,,,228,,2,p17-T3
 2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Ciencias de la Educación,False,96,96,,,0,,0,p17-T4
 2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Filosofía,False,25,25,,,0,,0,p17-T5
 2011,17,1.7,Facultad de Humanidades,Total,Licenciatura en Ciencias de la Educación,False,55,14,,,41,,3,p17-T6
-2011,17,1.7,Facultad de Humanidades,Total,Licenciatura en Filosofia,False,12,1,,,41,,0,p17-T7
+2011,17,1.7,Facultad de Humanidades,Total,Licenciatura en Filosofia,False,12,1,,,11,,0,p17-T7
 2011,17,1.7,Facultad de Humanidades,Total,Profesorado en Inglés,False,288,50,,,238,,16,p17-T8
 2011,17,1.7,Facultad de Humanidades,Total,Licenciatura en Inglés,False,36,14,,,22,,0,p17-T9
 2011,17,1.7,Facultad de Humanidades,Total,Profesorado Superior en inglés,False,8,0,,,8,,1,p17-T10

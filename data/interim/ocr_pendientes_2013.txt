@@ -7,6 +7,7 @@ p.8: no pude leer la celda egresados de ''
 p.8: no pude leer la celda alumnos de 'Unidades Académicas'
 p.8: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
 p.8: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.8: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro Universidad Nacional de']
 p.10: no pude leer la celda alumnos de 'Sexo Masculino'
 p.10: no pude leer la celda nuevos_inscriptos de 'Sexo Masculino'
 p.10: no pude leer la celda reinscriptos de 'Sexo Masculino'
@@ -18,9 +19,6 @@ p.10: no pude leer la celda egresados de 'Sexo Femenino'
 
 PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
 Suma != total en ('1.2', 'Facultad de Ciencias Agrarias', 'Femenino'): diferencia 138
-Suma != total en ('1.4', 'Facuttad de Ciencias Exactas y Naturales', 'Total'): diferencia 3
-Suma != total en ('1.5', 'Facultad de Ciencias de la Salud', 'Masculino'): diferencia 41
-Suma != total en ('1.7', 'Facultad de Humanidades', 'Femenino'): diferencia 8
 M + F != Total en 1.2 Facultad de Ciencias Agrarias: 138
 Fila incoherente: 1 Masculino TOTAL
 Fila incoherente: 1 Masculino FACULTAD DE DERECHO
@@ -33,6 +31,3 @@ Fila incoherente: 1.4 Total Técnico Químico Universitario
 Fila incoherente: 1.4 Femenino TOTAL
 Fila incoherente: 1.4 Femenino Profesor de Computación
 Fila incoherente: 1.4 Femenino Técnico Químico Universitario
-Fila incoherente: 1.5 Masculino Licenciado en Bromatología
-Fila incoherente: 1.7 Femenino Profesor en Ciencias de la Educación
-Fila incoherente: 1.7 Femenino Licenciado en Gestión Educativa

@@ -1,4 +1,1 @@
-fila_id,anio,pagina_pdf,cuadro,bloque,fila,columna,valor_leido,otras_lecturas,motivo,valor_correcto
-p17-T0,2011,17,1.7,Total,TOTAL,reinscriptos,1983,1983,el bloque no suma el total,
-p17-T1,2011,17,1.7,Total,Profesorado en Geografía,reinscriptos,471,171/471,la fila no suma (¿error impreso?),
-p17-T7,2011,17,1.7,Total,Licenciatura en Filosofia,reinscriptos,41,11/41,la fila no suma (¿error impreso?),
+

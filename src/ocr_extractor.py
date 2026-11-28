@@ -190,7 +190,7 @@ def palabras_pagina(anio, pagina, idioma=None):
 PAT_NUM = re.compile(r"^[\(\[]?(\d{1,5})[\)\]\.,;:]*$")
 PAT_MASC = re.compile(r"(?i)sexo\s*masc|varones|^\W*masc")
 PAT_FEM = re.compile(r"(?i)sexo\s*fem|mujeres|^\W*fem")
-PAT_TOTAL = re.compile(r"(?i)^\W*total\b")
+PAT_TOTAL = re.compile(r"(?i)^\W*\w?\W?total\b")      # tolera una letra de ruido delante (ej: "ÍTOTAL")
 ORDEN_BLOQUES = ["Total", "Masculino", "Femenino"]
 
 
@@ -290,7 +290,7 @@ def _leer_fila_numeros(imagen, centros, ancho_col, yc, alto, n):
     return [int(x) for x in numeros] if len(numeros) == n else None
 
 
-VERSION_LECTURA = "v7"      # subir el número si cambia la forma de leer: así se descarta el caché viejo
+VERSION_LECTURA = "v8"      # subir el número si cambia la forma de leer: así se descarta el caché viejo
 
 
 def leer_pagina(anio, pagina, idioma=None, modo_celdas=True):
@@ -439,6 +439,11 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
                                       and all(v is None for v in f["valores"]))]
     primero = next((i for i, f in enumerate(filas) if f["tipo"] == "bloque"), None)
     if primero:                      # lo anterior es el título y los rótulos de las columnas
+        perdidas = [f["nombre"][:30] for f in filas[:primero]
+                    if f["tipo"] == "detalle" and sum(v is not None for v in f["valores"]) >= 2]
+        if perdidas:                 # si hay filas con números acá, no es un título: avisar
+            avisos.append(f"p.{pagina}: descarté {len(perdidas)} fila(s) con números antes del "
+                          f"primer bloque: {perdidas}")
         filas = filas[primero:]
     return cuadro, ambito, filas, avisos, columnas
 
