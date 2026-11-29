@@ -67,8 +67,15 @@ def paginas_con_tablas(anio, hasta_pagina=45):
                 continue
             if re.search(r"(?i)ofertas\s+de\s+posgrado", t):
                 break                                    # empieza el Cuadro 2 (posgrado)
-            if re.search(r"(?i)reinscr|nuevos\s+insc", t) and re.search(r"(?i)cuadro\s*1", t):
+            if re.search(r"(?i)reinscr|nuevos\s+insc", t) and re.search(r"(?i)cua\w{2,3}\s*1", t):
                 paginas.append(n)
+        if paginas:                                      # el Cuadro 1 puede traer el título tan roto que no se reconoce
+            for n in range(min(paginas) - 1, 4, -1):
+                t = pdf.pages[n - 1].extract_text() or ""
+                if (n not in paginas and not re.search(r"(?i)gr[aá]fico", t[:300])
+                        and re.search(r"(?i)^\W*c\w{2,7}\s*1\s+\w*u\w*", t[:40])
+                        and re.search(r"(?i)\w{0,3}umn", t[:250]) and re.search(r"(?i)unid\w*\s+ac", t[:300])):
+                    paginas.append(n)
         if paginas:                                      # rellenar huecos con títulos rotos
             for n in range(min(paginas), max(paginas) + 1):
                 if n in paginas:
@@ -422,17 +429,19 @@ def leer_pagina(anio, pagina, idioma=None, modo_celdas=True):
 
 
 PAT_TITULO_FLEX = re.compile(
-    r"C\w{0,2}adro\s*([\dfFlI|]+(?:[\.,][\dfFlI|]+)?)\.?\s+(.+?)\s*[-–—•■·]\s*(?:Nue\w+|Alumnos)")
+    r"C\w{0,2}adro\s*([\dfFlI|]+(?:[\.,]\s?[\dfFlI|]+)?)\.?\s+(.+?)\s*[-–—•■·~]\s*(?:Nue\w+|\w{3,9})")
 
 
 def _parsear_titulo(texto):
     """Número de cuadro y ámbito de un título, aunque el OCR haya cambiado letras o el guion."""
     m = PAT_TITULO_FLEX.search(re.sub(r"\s+", " ", texto))
     if m:
-        numero = m.group(1).replace(",", ".").translate(str.maketrans("fFlI|", "11111"))   # "f.1" es un "1.1" mal leído
+        numero = m.group(1).replace(" ", "").replace(",", ".").translate(str.maketrans("fFlI|", "11111"))   # "f.1" es un "1.1" mal leído
+        if re.fullmatch(r"1\d", numero):         # "14" es un "1.4" sin el punto
+            numero = "1." + numero[1]
         if not numero.startswith("1"):          # todos los cuadros del Capítulo 1 empiezan con 1: "7.4" es un "1.4" mal leído
             numero = "1" + numero[1:]
-        return numero, re.sub(r"\s+", " ", m.group(2)).strip()
+        return numero, re.sub(r"\s+", " ", m.group(2)).strip(" ■•·~-–—")
     return None, None
 
 
@@ -509,7 +518,9 @@ def _leer_pagina_sin_cache(anio, pagina, idioma=None, modo_celdas=True):
         nombre = re.sub(r"\s+", " ", nombre).strip(" .,;:-|\\/[]")
         letras = len(re.findall(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]", nombre))
         if PAT_TOTAL.search(nombre) or (len(nombre) <= 8 and
-                                        SequenceMatcher(None, nombre.upper(), "TOTAL").ratio() >= 0.7):   # "TOTAE"
+                                        SequenceMatcher(None, nombre.upper(), "TOTAL").ratio() >= 0.7) or (
+                len(nombre) <= 10 and nombre.split() and nombre.split()[0].upper().endswith("AL") and
+                SequenceMatcher(None, nombre.split()[0].upper(), "TOTAL").ratio() >= 0.5):   # "TOTAE", "IHOrAL l"
             tipo, marca = "bloque", "Total"
         elif PAT_MASC.search(nombre):
             tipo, marca = "bloque", "Masculino"

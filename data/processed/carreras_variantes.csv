@@ -1,0 +1,526 @@
+unidad_id,nombre_original,carrera_id,metodo_catalogo,anios
+AGR,(SIN NOMBRE EN EL PDF),AGR-04,inferido,2016
+AGR,Ingeniero A grónomo,AGR-03,aproximado,2017
+AGR,Ingeniero Agrénomo,AGR-03,exacto,2003
+AGR,Ingeniero Agrónomo,AGR-03,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+AGR,Ingeniero de Paisajes,AGR-02,exacto,"2013,2014,2015,2016,2017"
+AGR,Ingeniería Agronómica,AGR-03,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+AGR,Ingeniería Agronómica l,AGR-03,exacto,2011
+AGR,Ingeniería de Paisajes,AGR-02,exacto,"2004,2005,2006,2007,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+AGR,Tecnicatura Universitaria en Parques y Jardines,AGR-01,exacto,"2011,2012"
+AGR,Tecnicatura Universitario en Parques y Jardines,AGR-01,exacto,"2018,2019,2020,2021,2022,2023,2024,2025"
+AGR,Tecnicatura Universitario en Procesamiento Agroalimentario,AGR-04,exacto,"2018,2019,2020,2021,2022,2023,2024,2025"
+AGR,Técnicatura Universitaria en Parques y Jardines,AGR-01,exacto,"2009,2010"
+AGR,Técnicatura en Parques y Jardines,AGR-01,exacto,"2007,2008"
+AGR,Técnico Universitario en Parques y Jardines,AGR-01,exacto,"2013,2014,2015,2016,2017"
+AGR,Técnico Universitario en Procesamiento Agroalimentario,AGR-04,exacto,"2015,2016,2017"
+AGR,Técnico en Emprendimientos Comunitarios Rurales,AGR-05,exacto,"2001,2002,2003"
+AGR,Técnico en Parques y Jardines,AGR-01,exacto,"2001,2002,2003,2004,2005,2006"
+AGR,Técnico/a Universitario/a en Producción Animal de Zonas Áridas y Semiáridas,AGR-06,exacto,"2024,2025"
+AGR,Técnico/a Universitario/a en Producción Vegetal de Zonas Áridas y Semiáridas,AGR-07,exacto,"2024,2025"
+AGR,ingeniero Agrónomo,AGR-03,exacto,"2002,2005,2006,2013"
+AGR,ingeniero de Paisajes,AGR-02,exacto,2013
+AGR,ingeniería Agronómica,AGR-03,exacto,"2007,2008,2010,2012"
+AGR,ingeniería de Paisajes,AGR-02,exacto,"2005,2006,2007,2008,2009,2010,2011,2012"
+AGR,¡Tecnicatura Universitaria en Parques y Jardines,AGR-01,exacto,2012
+AGR,¡Técnico Universitario en Parques y Jardines,AGR-01,exacto,2013
+AGR,“Técnicatura Universitaria en Parques y Jardines,AGR-01,exacto,2010
+ARQ,+ Licenciado en Arqueología,ARQ-01,exacto,2001
+ARQ,Licenciado en Antropología Social y Cultural,ARQ-03,exacto,2015
+ARQ,Licenciado en Antropológica Social y Cultural,ARQ-03,exacto,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ARQ,Licenciado en Arqueologia,ARQ-01,exacto,2001
+ARQ,Licenciado en Arqueología,ARQ-01,exacto,"2001,2013,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ARQ,Licenciado en Arqueología - Plan 2014,ARQ-01,exacto,2016
+ARQ,Licenciado en Patrimonio Cultural,ARQ-02,exacto,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ARQ,Licenciatura en Arqueología,ARQ-01,exacto,"2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012"
+ARQ,Licenciatura en Arqueología”,ARQ-01,exacto,2006
+ARQ,¡Licenciado en Arqueología,ARQ-01,exacto,2013
+ARQ,¡Licenciatura en Arqueología,ARQ-01,exacto,2003
+DER,Abogacia,DER-01,exacto,"2002,2004,2005,2006,2007,2008,2009,2010"
+DER,Abogacía,DER-01,exacto,"2002,2005,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+DER,Abogado,DER-01,exacto,"2001,2003,2013,2014,2015,2016,2017,2025"
+DER,Abogado EN,DER-01,aproximado,2001
+DER,Abogado Ñ,DER-01,exacto,2003
+DER,Abogaácia Ñ,DER-01,aproximado,2005
+DER,Ciclo de Complementación Curricular,DER-07,aproximado,2021
+DER,Licenciado en Criminalistica,DER-04,exacto,2025
+DER,Licenciado/a en Relaciones Internacionales,DER-05,exacto,2025
+DER,Licenciado/a en Seguridad - Ciclo Compl. Curricular,DER-03,exacto,2025
+DER,Licenciatura en,DER-04,inferido,"2023,2024"
+DER,Licenciatura en Criminalistica,DER-04,exacto,"2023,2024"
+DER,Licenciatura en Criminalística,DER-04,exacto,"2023,2024"
+DER,Licenciatura en Relaciones Internacionales,DER-05,exacto,2024
+DER,Licenciatura en Seguridad,DER-03,exacto,"2021,2022,2023,2024"
+DER,Licenciatura en Seguridad - Ciclo Compl. Curricular,DER-03,exacto,"2023,2024"
+DER,Notariado - Ciclo de Complementación Curricular,DER-06,exacto,"2023,2024"
+DER,Notarido - Ciclo de Complementación Curricular,DER-06,exacto,"2023,2024"
+DER,Notario - Ciclo de Complementación Curricular,DER-06,exacto,"2022,2025"
+DER,Perito en Ciencias Criminalisticas,DER-02,exacto,"2013,2014,2015,2016,2017"
+DER,Perito en Ciencias Criminalística,DER-02,exacto,"2023,2024,2025"
+DER,Perito en Criminalística,DER-02,exacto,"2011,2012,2018,2019,2020,2021,2022"
+DER,Perito en Criminalística —,DER-02,exacto,2011
+DER,_ Abogacia,DER-01,exacto,2007
+DER,en Seguridad,DER-03,exacto,2020
+DER,¡Perito en Criminalistica,DER-02,exacto,2012
+DER,¡Perito en Criminalística,DER-02,exacto,2012
+DER,Ñ Abogado,DER-01,exacto,2001
+ECO,Contador Publico Nacional,ECO-01,exacto,"2001,2002,2003"
+ECO,Contador Público,ECO-01,exacto,2024
+ECO,Contador Público Nacional,ECO-01,exacto,"2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Contador Público Nacional ',ECO-01,exacto,2005
+ECO,Licenciado e n Gestión Pública,ECO-04,aproximado,2014
+ECO,Licenciado en Administración,ECO-02,exacto,"2001,2002,2003,2013,2014,2015,2016,2017"
+ECO,Licenciado en Administración Ñ,ECO-02,exacto,2001
+ECO,Licenciado en Gestión Pública,ECO-04,exacto,"2013,2014,2015,2016,2017"
+ECO,Licenciado en Gestión de Educación Superior,ECO-05,exacto,"2013,2014,2015,2016,2017"
+ECO,Licenciatura en Administración,ECO-02,exacto,"2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Licenciatura en Gestión Pública,ECO-04,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Licenciatura en Gestión de Eduación Superior,ECO-05,exacto,2010
+ECO,Licenciatura en Gestión de Educación Supenor,ECO-05,aproximado,2012
+ECO,Licenciatura en Gestión de Educación Superior,ECO-05,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Tecnicatura Universitaria en Administración Pública,ECO-06,exacto,"2023,2024,2025"
+ECO,Tecnicatura Universitaria en Administración de la Comercialización Digital,ECO-07,exacto,2025
+ECO,Tecnicatura Universitaria en Contabilidad,ECO-08,exacto,2025
+ECO,Tecnicatura en Administración de Educación Superior,ECO-03,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Técnicatura en Administración Pública,ECO-06,exacto,2007
+ECO,Técnicatura en Administración de Educación Superior,ECO-03,exacto,"2007,2009,2010"
+ECO,Técnicatura en Administración de la Educación Superior,ECO-03,exacto,2008
+ECO,Técnico Universitario en Administración Pública,ECO-06,exacto,"2013,2014,2016,2017"
+ECO,Técnico en Administración Pública,ECO-06,exacto,"2001,2002,2003,2004,2005,2006"
+ECO,Técnico en Administración de Educación Superior,ECO-03,exacto,"2004,2005,2006,2007,2009,2013,2014,2015,2016,2017"
+ECO,Técnico en Administrácion Pública,ECO-06,exacto,2006
+ECO,¡Contador Público Nacional!,ECO-01,exacto,2012
+ECO,¡Licenciatura en Gestión de Eduación Superior,ECO-05,exacto,2010
+EXA,"""Licenciatura en Estadística",EXA-15,exacto,2007
+EXA,"""Tecnicatura en Tecnología Educativa",EXA-34,exacto,2011
+EXA,'Profesorado de Física,EXA-03,exacto,2012
+EXA,'Técnicatura en Informática,EXA-30,exacto,2009
+EXA,* Licenciatura en Estadística,EXA-15,exacto,2005
+EXA,*. Técnico en Estadisticas ),EXA-35,exacto,2002
+EXA,> Técnico en informática,EXA-30,exacto,2004
+EXA,Féénico en Estadísticas,EXA-35,aproximado,2005
+EXA,Licenciado en Ciencias Ambientales,EXA-19,exacto,"2013,2014,2015,2016,2017,2025"
+EXA,Licenciado en Ciencias Biológicas,EXA-14,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+EXA,Licenciado en Ciencias biológicas,EXA-14,exacto,2002
+EXA,Licenciado en Enseñanza de la Computación - Ciclo de Licenciatura,EXA-23,exacto,2025
+EXA,Licenciado en Enseñanza de la Matemática,EXA-20,exacto,"2013,2014,2015,2016,2017"
+EXA,Licenciado en Enseñanza de la Matemática - Ciclo de Licenciatura,EXA-21,exacto,2025
+EXA,Licenciado en Enseñanza de las Ciencias Experimentales - Ciclo de Licenciatura,EXA-25,exacto,2025
+EXA,Licenciado en Enseñanza de las Cs. Experimentales,EXA-24,exacto,"2013,2014,2015,2016,2017"
+EXA,Licenciado en Estadística,EXA-15,exacto,"2013,2014,2015,2016,2017"
+EXA,Licenciado en Fisica,EXA-13,exacto,"2001,2002,2006"
+EXA,Licenciado en Física,EXA-13,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2025"
+EXA,Licenciado en Física 0%,EXA-13,exacto,2005
+EXA,Licenciado en Matemática,EXA-11,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2025"
+EXA,Licenciado en Quimica,EXA-10,exacto,2001
+EXA,Licenciado en Química,EXA-10,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+EXA,Licenciado en Química - Plan 2011,EXA-10,exacto,2025
+EXA,Licenciado en Tecnología,EXA-18,exacto,"2013,2014,2015,2016"
+EXA,Licenciado en Tecnología Educativa,EXA-16,exacto,"2013,2014,2015,2016,2017,2025"
+EXA,Licenciado en Tecnología Educativa - Ciclo de Complementación Curricular,EXA-17,exacto,2025
+EXA,Licenciado/a en Ciberseguridad,EXA-27,exacto,2025
+EXA,Licenciado/a en Ciencias Biológicas,EXA-14,exacto,2025
+EXA,Licenciado/a en Ciencias de Datos,EXA-28,exacto,2025
+EXA,Licenciado/a en Energías Renovables,EXA-26,exacto,2025
+EXA,Licenciado/a en Matemática Aplicada,EXA-12,exacto,2025
+EXA,Licenciado/a en Química,EXA-10,exacto,2025
+EXA,Licenciatura en Ciencia de Datos,EXA-28,exacto,2024
+EXA,Licenciatura en Ciencias Ambientales,EXA-19,exacto,"2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Ciencias Biológicas,EXA-14,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Ciencias de Datos,EXA-28,exacto,2024
+EXA,Licenciatura en Enseñanza de la Computación,EXA-22,exacto,"2010,2011,2012,2013,2014,2015,2016,2017,2018"
+EXA,Licenciatura en Enseñanza de la Computación (Ciclo Licenciatura),EXA-23,exacto,"2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Enseñanza de la Matemática,EXA-20,exacto,"2010,2011,2012,2018"
+EXA,Licenciatura en Enseñanza de la Matemática (Ciclo Licenciatura),EXA-21,exacto,"2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Enseñanza de las Ciencias Experimentales,EXA-24,exacto,"2018,2019"
+EXA,Licenciatura en Enseñanza de las Cs. Experimentales,EXA-24,exacto,"2010,2011,2012"
+EXA,Licenciatura en Enseñanza de las Cs. Experimentales (Ciclo Licenciatura),EXA-25,exacto,"2020,2021,2022,2023,2024"
+EXA,Licenciatura en Estadistica,EXA-15,exacto,2008
+EXA,Licenciatura en Estadística,EXA-15,exacto,"2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2021"
+EXA,Licenciatura en Fisica,EXA-13,exacto,"2008,2009,2012"
+EXA,Licenciatura en Física,EXA-13,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Matemática,EXA-11,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Quimica,EXA-10,exacto,"2008,2012"
+EXA,Licenciatura en Química,EXA-10,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Tecnoiogía Educativa,EXA-16,aproximado,2008
+EXA,Licenciatura en Tecnologia,EXA-18,exacto,2010
+EXA,Licenciatura en Tecnología,EXA-18,exacto,"2010,2011,2012,2018"
+EXA,Licenciatura en Tecnología Educativa,EXA-16,exacto,"2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Licenciatura en Tecnología Educativa ( Ciclo Complementación),EXA-17,exacto,"2018,2019"
+EXA,Licenciatura en Tecnología Educativa (Ciclo Complementario),EXA-17,exacto,"2021,2022,2023"
+EXA,Profescrado en Computación,EXA-06,aproximado,2008
+EXA,Profesor de Biología,EXA-04,exacto,"2013,2014,2015,2016,2017"
+EXA,Profesor de Computación,EXA-06,exacto,"2013,2014,2015,2016,2017"
+EXA,Profesor de Fisica,EXA-03,exacto,"2001,2003"
+EXA,Profesor de Fí sica,EXA-03,aproximado,2017
+EXA,Profesor de Física,EXA-03,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+EXA,Profesor en Biología,EXA-04,exacto,"2004,2005,2006,2025"
+EXA,Profesor en Ciencias Biológicas,EXA-05,exacto,"2001,2002,2003"
+EXA,Profesor en Ciencias Biológicas j,EXA-05,exacto,2003
+EXA,Profesor en Ciencias Naturales,EXA-09,exacto,"2013,2014,2015,2016,2017"
+EXA,Profesor en Computación,EXA-06,exacto,"2001,2002,2003,2004,2005,2006,2025"
+EXA,Profesor en Computación - Ciclo de Profesorado,EXA-07,exacto,2025
+EXA,Profesor en Cs. Naturales,EXA-09,exacto,"2002,2003,2004,2005,2006"
+EXA,Profesor en Cs. Naturales TA,EXA-09,aproximado,2002
+EXA,Profesor en Cs. Naturales Ñ Ñ,EXA-09,exacto,2002
+EXA,Profesor en Cs: Naturales,EXA-09,exacto,2005
+EXA,Profesor en Física,EXA-03,exacto,2025
+EXA,Profesor en Matemática,EXA-02,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2025"
+EXA,Profesor en Química,EXA-01,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2025"
+EXA,Profesor en Tecnologia,EXA-08,exacto,2002
+EXA,Profesor en Tecnología,EXA-08,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+EXA,Profesor en Tecnología Ñ,EXA-08,exacto,2001
+EXA,Profesor en ¡ecnología,EXA-08,aproximado,2002
+EXA,Profesorado de Biología,EXA-04,exacto,"2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado de Computación,EXA-06,exacto,"2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado de Computación (Ciclo de Profesorado),EXA-07,exacto,"2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado de Fisica,EXA-03,exacto,"2007,2009,2011"
+EXA,Profesorado de Física,EXA-03,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado en Bioiogía,EXA-04,aproximado,2008
+EXA,Profesorado en Biología,EXA-04,exacto,"2007,2008,2009,2010,2011,2012"
+EXA,Profesorado en Ciencias Naturales,EXA-09,exacto,"2018,2019,2020"
+EXA,Profesorado en Computación,EXA-06,exacto,"2007,2008,2009,2010,2011,2012"
+EXA,Profesorado en Computación - Ciclo,EXA-07,exacto,2011
+EXA,Profesorado en Cs Naturalas,EXA-09,aproximado,2008
+EXA,Profesorado en Cs. Naturales,EXA-09,exacto,"2007,2008,2009,2010,2011,2012"
+EXA,Profesorado en Matemática,EXA-02,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado en Quimica,EXA-01,exacto,"2008,2012"
+EXA,Profesorado en Química,EXA-01,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024"
+EXA,Profesorado en Tecnología,EXA-08,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2022,2023"
+EXA,Tecnicatura Química Universitaria,EXA-29,exacto,"2020,2021,2022,2023,2024"
+EXA,Tecnicatura Químico Universitario,EXA-29,exacto,"2018,2019"
+EXA,Tecnicatura Universitaria en Energías Renovables,EXA-38,exacto,"2020,2021,2022,2023,2024"
+EXA,Tecnicatura Universitario en Tecnología Educativa,EXA-34,exacto,"2018,2019"
+EXA,Tecnicatura en Ciberseguridad,EXA-40,exacto,2024
+EXA,Tecnicatura en Ciencias Ambientales,EXA-39,exacto,"2018,2019,2020,2021,2022,2023,2024"
+EXA,Tecnicatura en Ciencias de Datos,EXA-41,exacto,2024
+EXA,Tecnicatura en Ciencias de los Datos,EXA-41,exacto,2024
+EXA,Tecnicatura en Energías Renovables,EXA-38,exacto,"2018,2019,2023,2024"
+EXA,Tecnicatura en Estadísticas,EXA-35,exacto,"2010,2011,2012"
+EXA,Tecnicatura en Física Médica,EXA-37,exacto,"2011,2012,2018,2019"
+EXA,Tecnicatura en Informática,EXA-30,exacto,"2011,2012,2018,2019"
+EXA,Tecnicatura en Informática con Orientacion en Diseño Web,EXA-31,exacto,"2018,2019,2020"
+EXA,Tecnicatura en Informática con Orientacion en Mantenimiento de Equipos,EXA-32,exacto,"2018,2019,2020"
+EXA,Tecnicatura en Informática con Orientacion en Redes,EXA-33,exacto,"2018,2019,2020"
+EXA,Tecnicatura en Informática con Orientación en Diseño Web,EXA-31,exacto,"2021,2022,2023,2024"
+EXA,Tecnicatura en Informática con Orientación en Mantenimiento de Equipos,EXA-32,exacto,"2021,2022,2023,2024"
+EXA,Tecnicatura en Informática con Orientación en Redes,EXA-33,exacto,"2021,2022,2023,2024"
+EXA,Tecnicatura en Tecnología Educativa,EXA-34,exacto,"2011,2012,2022,2023,2024"
+EXA,Tecnicatura en informática,EXA-30,exacto,2012
+EXA,Técnicatura Químico Universitario,EXA-29,exacto,2007
+EXA,Técnicatura en Estadísticas,EXA-35,exacto,"2007,2008,2009,2010"
+EXA,Técnicatura en Estadísticas 2%,EXA-35,exacto,2009
+EXA,Técnicatura en Estadísticas a,EXA-35,exacto,2008
+EXA,Técnicatura en Física Médica,EXA-37,exacto,2010
+EXA,Técnicatura en Informática,EXA-30,exacto,"2007,2008,2009,2010"
+EXA,Técnicatura en Laboratorio de Biología,EXA-36,exacto,"2007,2008"
+EXA,Técnicatura en Tecnología Educativa,EXA-34,exacto,"2007,2008,2009,2010"
+EXA,Técnicatura en informática,EXA-30,exacto,"2007,2009"
+EXA,Técnicatura «n Estadisticas,EXA-35,exacto,2008
+EXA,Técnico Estadiudcas,EXA-35,exacto,2001
+EXA,Técnico Quimico Universitario,EXA-29,exacto,"2001,2003,2009"
+EXA,Técnico Químico Universitario,EXA-29,exacto,"2001,2002,2003,2004,2005,2006,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2025"
+EXA,Técnico Universitario en Física Médica,EXA-37,exacto,2015
+EXA,Técnico Universitario en Tecnología Educativa,EXA-34,exacto,"2013,2014,2015,2016,2017"
+EXA,Técnico en Ciencias Ambientales,EXA-39,exacto,"2017,2025"
+EXA,Técnico en Energías Renovables,EXA-38,exacto,"2017,2025"
+EXA,Técnico en Estadisticas,EXA-35,exacto,"2001,2006"
+EXA,Técnico en Estadísticas,EXA-35,exacto,"2002,2003,2005,2006,2013,2014,2015,2016"
+EXA,Técnico en Física Médica,EXA-37,exacto,"2013,2014,2015,2016,2017"
+EXA,Técnico en Informática,EXA-30,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+EXA,Técnico en Informática : e?,EXA-30,exacto,2002
+EXA,Técnico en Informática con Orientacion en Diseño Web,EXA-31,exacto,2017
+EXA,Técnico en Informática con Orientacion en Mantenimiento de Equipos,EXA-32,exacto,2017
+EXA,Técnico en Informática con Orientacion en Redes,EXA-33,exacto,2017
+EXA,Técnico en Informática con Orientación en Diseño Web,EXA-31,exacto,2025
+EXA,Técnico en Informática con Orientación en Mantenimiento de Equipos,EXA-32,exacto,2025
+EXA,Técnico en Informática con Orientación en Redes,EXA-33,exacto,2025
+EXA,Técnico en Laboratorio de Biologia,EXA-36,exacto,2001
+EXA,Técnico en Laboratorio de Biología,EXA-36,exacto,"2001,2002,2003,2004,2005,2006"
+EXA,Técnico en Tecnología Educativa,EXA-34,exacto,"2003,2004,2005,2006"
+EXA,Técnico en informática,EXA-30,exacto,"2001,2006"
+EXA,Técnico/a Químico/a Universitario/a,EXA-29,exacto,2025
+EXA,Técnico/a en Ciberseguridad,EXA-40,exacto,2025
+EXA,Técnico/a en Ciencias de Datos,EXA-41,exacto,2025
+EXA,Técnito en informática,EXA-30,aproximado,2001
+EXA,Téenicatura en Tecnología Educativa,EXA-34,aproximado,2007
+EXA,Téénico en Estadísticas,EXA-35,aproximado,2006
+EXA,licenciado en Química,EXA-10,exacto,2003
+EXA,¡Licenciado en Matemática,EXA-11,exacto,2013
+EXA,¡Licenciado en Química,EXA-10,exacto,2003
+EXA,¡Licenciatura en Enseñanza de las Cs. Experimentales,EXA-24,exacto,2010
+EXA,¡Licenciatura en Matemática,EXA-11,exacto,2008
+EXA,¡Profesor de Biología,EXA-04,exacto,2013
+EXA,¡Profesor en Ciencias Biológicas,EXA-05,exacto,2003
+EXA,¡Profesor en Química,EXA-01,exacto,2006
+EXA,¡Profesor en Tecnología,EXA-08,exacto,2003
+EXA,¡Profesorado en Computación,EXA-06,exacto,2011
+EXA,¡Profesorado en Matemática,EXA-02,exacto,"2008,2009"
+EXA,¡Técnico Universitario en Tecnología Educativa,EXA-34,exacto,2013
+EXA,¡Técnico en Estadísticas,EXA-35,exacto,2005
+EXA,¡Técnico en Laboratorio de Biología,EXA-36,exacto,2001
+EXA,¡Técnico en Tecnología Educativa,EXA-34,exacto,2003
+EXA,— Profesor en Química,EXA-01,exacto,2001
+HUM,"""Licenciatura en Ciencias de la Educación",HUM-06,exacto,2008
+HUM,"' Licenciatura en Educación Especial (*,)",HUM-27,exacto,2008
+HUM,' Profesorado en Filosofía y Ciencias de la Educación,HUM-03,exacto,2006
+HUM,Licenciado en Ciencias de la Educación,HUM-06,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2016,2017"
+HUM,Licenciado en Ciencias de ta Educación,HUM-06,aproximado,2004
+HUM,Licenciado en Comunicación Social,HUM-26,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Educación Especial (* ),HUM-27,exacto,"2014,2016,2017"
+HUM,"Licenciado en Educación Especial (*,)",HUM-27,exacto,2013
+HUM,Licenciado en Filosofía,HUM-07,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Francés,HUM-13,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Geografía,HUM-02,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Gestión Educativa,HUM-24,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Historia,HUM-19,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Inglés,HUM-09,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Letras,HUM-16,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Nivel Inicia!,HUM-22,aproximado,2013
+HUM,Licenciado en Nivel Inicial,HUM-22,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Psicopedagogía,HUM-23,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Trabajo Socia!,HUM-20,aproximado,2013
+HUM,Licenciado en Trabajo Social,HUM-20,exacto,"2013,2014,2016,2017"
+HUM,Licenciado en Turismo,HUM-28,exacto,"2013,2014,2016,2017"
+HUM,Licenciatura en Ciencias de la Educación,HUM-06,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Ciencias de la Educación !,HUM-06,exacto,2008
+HUM,Licenciatura en Comunicación Social,HUM-26,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Comunicación Social Ñ,HUM-26,exacto,2001
+HUM,Licenciatura en Educación Especial (* ),HUM-27,exacto,"2018,2020,2021,2022,2023,2024"
+HUM,Licenciatura en Educación Especial (*),HUM-27,exacto,"2010,2019,2021,2025"
+HUM,"Licenciatura en Educación Especial (*,)",HUM-27,exacto,"2007,2008,2009,2010,2011,2012"
+HUM,Licenciatura en Filosofia,HUM-07,exacto,"2001,2002,2011"
+HUM,Licenciatura en Filosofía,HUM-07,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Filosofía ws”,HUM-07,aproximado,2004
+HUM,Licenciatura en Fitosofía,HUM-07,aproximado,2001
+HUM,Licenciatura en Francés,HUM-13,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Geografía,HUM-02,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Geografía !,HUM-02,exacto,2006
+HUM,Licenciatura en Gestión Educativa,HUM-24,exacto,"2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023"
+HUM,Licenciatura en Gestión Educativa - Ciclo de Complementación,HUM-25,exacto,"2024,2025"
+HUM,Licenciatura en Historia,HUM-19,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Inglés,HUM-09,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Inglés >,HUM-09,exacto,2006
+HUM,Licenciatura en Letras,HUM-16,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Letras - Ciclo de Complementaciòn Curricular,HUM-17,exacto,2025
+HUM,Licenciatura en Nivel Inicial,HUM-22,exacto,"2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020"
+HUM,Licenciatura en Nivel inicial,HUM-22,exacto,"2008,2010"
+HUM,Licenciatura en Psicopedagogla,HUM-23,aproximado,2008
+HUM,Licenciatura en Psicopedagogía,HUM-23,exacto,"2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Trabajo Socia!,HUM-20,aproximado,2012
+HUM,Licenciatura en Trabajo Social,HUM-20,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Trabajo Social - Ciclo de Licenciatura,HUM-21,exacto,"2022,2023,2024"
+HUM,Licenciatura en Turismo,HUM-28,exacto,"2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Licenciatura en Turismo Ñ,HUM-28,exacto,2008
+HUM,Licenciatura en ingiés,HUM-09,aproximado,2003
+HUM,Licenciatura en inglés,HUM-09,exacto,"2002,2011"
+HUM,Licenciatura en rrancés,HUM-13,aproximado,2003
+HUM,Licenciatura en ¡Gestión Educativa,HUM-24,exacto,2006
+HUM,Licenciatura er: Gestión Educativa,HUM-24,aproximado,2008
+HUM,Licenciaívra en Turismo,HUM-28,aproximado,2008
+HUM,Pofesor Superior en Ingles,HUM-10,aproximado,2006
+HUM,Pofesor Superior en Inglés,HUM-10,aproximado,2005
+HUM,Profescrado en Geografia,HUM-01,aproximado,2008
+HUM,Profesor Superior en Inglés,HUM-10,exacto,"2005,2006,2013,2014,2016,2017"
+HUM,Profesor en Ciencias de la Educación,HUM-04,exacto,"2013,2014,2016,2017"
+HUM,Profesor en Filosofía,HUM-05,exacto,"2013,2014,2016,2017"
+HUM,Profesor en Filosofía y Ciencias de la Educación,HUM-03,exacto,"2013,2014,2016,2017"
+HUM,Profesor en Francés,HUM-12,exacto,"2013,2014,2016,2017"
+HUM,Profesor en Geografia,HUM-01,exacto,2006
+HUM,Profesor en Geografía,HUM-01,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2016,2017"
+HUM,Profesor en Historia,HUM-18,exacto,"2013,2014,2016,2017"
+HUM,Profesor en Inglés,HUM-08,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2016,2017"
+HUM,Profesor en Letras,HUM-15,exacto,"2013,2014,2016,2017"
+HUM,Profesor en inglés,HUM-08,exacto,"2002,2005"
+HUM,Profesor un Inylés,HUM-08,aproximado,2003
+HUM,Profesorado Enseñanza Pre-Primaria,HUM-32,exacto,2001
+HUM,Profesorado Enseñanza Primaria,HUM-31,exacto,"2001,2002"
+HUM,Profesorado Superior en Ingiés,HUM-10,aproximado,2007
+HUM,Profesorado Superior en Inglés,HUM-10,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020"
+HUM,Profesorado Superior en inglés,HUM-10,exacto,"2008,2011"
+HUM,Profesorado en Ciencias de la Educación,HUM-04,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en EGB,HUM-30,exacto,2005
+HUM,Profesorado en Educación General Básica,HUM-30,exacto,"2001,2002"
+HUM,Profesorado en Educación Primaria para Adulto,HUM-33,exacto,"2001,2002"
+HUM,Profesorado en Educación Primaña para Adulto,HUM-33,aproximado,2002
+HUM,Profesorado en Fiiosofía y Ciencias de la Educación,HUM-03,aproximado,2008
+HUM,Profesorado en Filosofia y Ciencias de la Educación,HUM-03,exacto,2010
+HUM,Profesorado en Filosofía,HUM-05,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Filosofía y Ciencias de la Educación,HUM-03,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020"
+HUM,Profesorado en Filosofía y Ciencias de ta Educación,HUM-03,aproximado,2005
+HUM,Profesorado en Francés,HUM-12,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Francés N,HUM-12,exacto,2004
+HUM,Profesorado en Geografia,HUM-01,exacto,"2010,2011"
+HUM,Profesorado en Geografía,HUM-01,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Geogratía,HUM-01,aproximado,2008
+HUM,Profesorado en Historia,HUM-18,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Ingiés,HUM-08,aproximado,2008
+HUM,Profesorado en Inglés,HUM-08,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Letras,HUM-15,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Profesorado en Letras te,HUM-15,aproximado,2006
+HUM,Profesorado en inglés,HUM-08,exacto,"2009,2011"
+HUM,Profesorado en'Filosofía y Ciencias de la Educación,HUM-03,exacto,2006
+HUM,Profesorado para Nivel Inicial,HUM-29,exacto,"2001,2002"
+HUM,Profesorado para Nivel inicial,HUM-29,exacto,2002
+HUM,Profusor en Inglés,HUM-08,aproximado,2003
+HUM,Traductor Público Nacional en Francés,HUM-14,exacto,"2013,2014,2016,2017"
+HUM,Traductor Público Nacional en Inglés,HUM-11,exacto,"2013,2014,2016,2017"
+HUM,Traductorado Público Naciona! en Francés,HUM-14,aproximado,2002
+HUM,Traductorado Público Naciona! en Inglés,HUM-11,aproximado,2002
+HUM,Traductorado Público Nacional en Francés,HUM-14,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Traductorado Público Nacional en Francés !,HUM-14,exacto,2008
+HUM,Traductorado Público Nacional en Inglés,HUM-11,exacto,"2001,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+HUM,Traductorado Público Nacional en Inglés ta a,HUM-11,aproximado,2004
+HUM,Traductorado Público Nacional en inglés,HUM-11,exacto,"2006,2010,2011"
+HUM,Traductórado Público Nacional en Francés,HUM-14,exacto,2001
+HUM,Troductorado Público Macional! en Inglés,HUM-11,aproximado,2002
+HUM,_ - Profesor en Geografía,HUM-01,exacto,2004
+HUM,lLicenciatura en Ciencias de la Educación,HUM-06,aproximado,2012
+HUM,licenciatura en Inglés,HUM-09,exacto,2001
+HUM,licenciatura en Trahajo Social,HUM-20,aproximado,2003
+HUM,"¡Licenciado en Educación Especial (*,)",HUM-27,exacto,2013
+HUM,¡Licenciado en Inglés,HUM-09,exacto,2013
+HUM,¡Licenciatura en Filosofía,HUM-07,exacto,2008
+HUM,¡Licenciatura en Francés,HUM-13,exacto,2012
+HUM,¡Licenciatura en Geografía,HUM-02,exacto,2010
+HUM,¡Licenciatura en Historia,HUM-19,exacto,2010
+HUM,¡Licenciatura en Letras,HUM-16,exacto,2012
+HUM,¡Licenciatura en Trabajo Social,HUM-20,exacto,2012
+HUM,¡Licenciatura en Turismo,HUM-28,exacto,"2008,2010,2012"
+HUM,¡Profesor en Inglés,HUM-08,exacto,2001
+HUM,¡Profesorado en Ciencias de la Educación,HUM-04,exacto,2012
+HUM,¡Profesorado en Filosofia,HUM-05,exacto,2012
+HUM,¡Profesorado en Filosofía,HUM-05,exacto,2011
+HUM,¡Profesorado en Francés,HUM-12,exacto,"2010,2012"
+HUM,¡Profesorado en Letras,HUM-15,exacto,2011
+HUM,¡Traductorado Público Nacional en Francés,HUM-14,exacto,2002
+HUM,¿Profesorado en Filosofia y Ciencias de ta Educación,HUM-03,aproximado,2001
+SAL,"""Técnico en inspección Bromatológica",SAL-08,exacto,2001
+SAL,' Obstetricia,SAL-07,exacto,2001
+SAL,Educador Sanitario,SAL-10,exacto,2001
+SAL,Enfermera/o Universitaria/o,SAL-11,exacto,2001
+SAL,Entermera/o Universitarialo,SAL-11,aproximado,2001
+SAL,Licenciado en Bromatología,SAL-03,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+SAL,Licenciado en Educación Fisica,SAL-01,exacto,"2001,2002,2003"
+SAL,Licenciado en Educación Física,SAL-01,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+SAL,Licenciado en Enfermeria,SAL-02,exacto,"2001,2002"
+SAL,Licenciado en Enfermería,SAL-02,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+SAL,Licenciado en Enfermería”,SAL-02,exacto,2004
+SAL,Licenciado en Enféiería Ñ,SAL-02,aproximado,2006
+SAL,Licenciado en Nutrición,SAL-06,exacto,"2013,2014,2015,2016,2017"
+SAL,Licenciado en Obstetricia,SAL-07,exacto,"2013,2014,2015,2016,2017"
+SAL,Licenciatura en Bromatología,SAL-03,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+SAL,Licenciatura en Brornatología,SAL-03,aproximado,2008
+SAL,Licenciatura en Educación Fisica,SAL-01,exacto,"2009,2010"
+SAL,Licenciatura en Educación Física,SAL-01,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+SAL,Licenciatura en Enfermería,SAL-02,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+SAL,Licenciatura en Hemoterapia,SAL-05,exacto,"2024,2025"
+SAL,Licenciatura en Nutrición,SAL-06,exacto,"2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+SAL,Licenciatura en Obstetricia,SAL-07,exacto,"2007,2008,2009,2018,2019,2020,2021"
+SAL,Licenciatura en Obtetricia,SAL-07,exacto,"2010,2011,2012"
+SAL,Licenciatura en Obtetrícia,SAL-07,exacto,"2010,2011"
+SAL,Lirenciatura en Obstetricia,SAL-07,aproximado,2008
+SAL,Obstetra,SAL-07,exacto,"2013,2014,2016,2017"
+SAL,Obstetricia,SAL-07,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012"
+SAL,Obstetricia ),SAL-07,exacto,2008
+SAL,Obstetricia >,SAL-07,exacto,2006
+SAL,Obstetricia s,SAL-07,exacto,2006
+SAL,Obstetricia Ñ,SAL-07,exacto,2003
+SAL,Tecnicatura en Hemoterapia,SAL-04,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+SAL,Tecnicatura en Hemoterapia y,SAL-04,aproximado,2008
+SAL,Tecnico en Hemoterapia,SAL-04,exacto,2015
+SAL,Técnico en Hemoterapia,SAL-04,exacto,"2013,2014,2015,2016,2017"
+SAL,Técnico en Inspección Bromatológica,SAL-08,exacto,"2001,2002,2003"
+SAL,Técnico en Inspección Brumatolóyica,SAL-08,aproximado,2003
+SAL,Técnico en Instrumentación Quirúrgica,SAL-09,exacto,"2001,2002"
+SAL,Técnico en inspección Bromatológica,SAL-08,exacto,2002
+SAL,Técnico en instrumentación Quirúrgica,SAL-09,exacto,"2001,2002"
+SAL,Técnico err Hemoterapia,SAL-04,aproximado,2013
+SAL,fecnicatura en Hemoterapia,SAL-04,aproximado,2008
+SAL,¡Licenciado en Bromatología,SAL-03,exacto,2002
+SAL,¡Licenciatura en Bromatología,SAL-03,exacto,2008
+SAL,¡Tecnicatura en Hemoterapia,SAL-04,exacto,2012
+TEC,> Licenciado en Sistemas de Información,TEC-02,exacto,2006
+TEC,Agrimensor Ñ,TEC-06,exacto,2006
+TEC,Arquitecto,TEC-08,exacto,"2024,2025"
+TEC,Arquitectura,TEC-08,exacto,"2018,2019,2020,2021,2022,2023"
+TEC,Ingenieria en Agrimensura,TEC-06,exacto,2008
+TEC,Ingeniero Agrimensor,TEC-06,exacto,"2001,2002,2003,2004,2005,2006,2014,2024,2025"
+TEC,Ingeniero Agrimensor a Ea,TEC-06,aproximado,2006
+TEC,Ingeniero Civil,TEC-07,exacto,"2001,2002,2003,2004,2005,2006"
+TEC,Ingeniero Electronico,TEC-03,exacto,"2001,2003"
+TEC,Ingeniero Electrónico,TEC-03,exacto,"2004,2005,2006,2013,2014,2015,2016,2017,2024,2025"
+TEC,Ingeniero Electrónico a,TEC-03,exacto,2006
+TEC,Ingeniero de Minas,TEC-05,exacto,"2013,2014,2015,2016,2017"
+TEC,Ingeniero en Agrimensura,TEC-06,exacto,"2013,2014,2015,2016,2017"
+TEC,Ingeniero en Inform ática,TEC-04,aproximado,2016
+TEC,Ingeniero en Informtática,TEC-04,aproximado,2006
+TEC,Ingeniero en Informática,TEC-04,exacto,"2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2024,2025"
+TEC,"Ingeniero en Informática """,TEC-04,exacto,2006
+TEC,Ingeniero en Infurn ética,TEC-04,aproximado,2003
+TEC,Ingeniero en Minas,TEC-05,exacto,"2001,2003,2004,2005,2024,2025"
+TEC,Ingeniero en informática,TEC-04,exacto,2002
+TEC,Ingeniero erí Minas +,TEC-05,aproximado,2006
+TEC,Ingeniería Agrimensor,TEC-06,exacto,2007
+TEC,Ingeniería Civil,TEC-07,exacto,2007
+TEC,Ingeniería Electrónica,TEC-03,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023"
+TEC,Ingeniería de Minas,TEC-05,exacto,"2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023"
+TEC,Ingeniería en Agrimensura,TEC-06,exacto,"2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023"
+TEC,Ingeniería en Informática,TEC-04,exacto,"2007,2009,2010,2011,2018,2019,2020,2021,2022,2023"
+TEC,Ingeniería en Minas,TEC-05,exacto,2007
+TEC,Ingeniería en informática,TEC-04,exacto,"2008,2010"
+TEC,Inger iría en Minas,TEC-05,aproximado,2007
+TEC,Ingerero Agrimensor,TEC-06,aproximado,2001
+TEC,Ingernero Civil,TEC-07,aproximado,2001
+TEC,Licenciado en Geologia,TEC-01,exacto,2001
+TEC,Licenciado en Geologla,TEC-01,aproximado,2001
+TEC,Licenciado en Geología,TEC-01,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2024,2025"
+TEC,Licenciado en Sistemas de Información,TEC-02,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
+TEC,Licenciado en Sistemas de información,TEC-02,exacto,"2002,2005"
+TEC,Licenciatura en Geología,TEC-01,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023"
+TEC,Licenciatura en Sistema de Información,TEC-02,exacto,"2018,2019,2020,2021,2022,2023"
+TEC,Licenciatura en Sistemas de Información,TEC-02,exacto,"2007,2008,2009,2010,2011,2012"
+TEC,Licenciatura en Sistemas de información,TEC-02,exacto,2010
+TEC,Licenciatura eri Geología,TEC-01,aproximado,2008
+TEC,Tecnicatura Universitaria Industrial,TEC-10,exacto,"2010,2011,2012,2018,2019,2020,2021,2022,2023"
+TEC,Tecnicatura Universitaria Industrial a,TEC-10,exacto,2012
+TEC,Tecnicatura Universitaria en Higiene y Seguridad,TEC-11,exacto,"2018,2019,2020,2021,2022,2023"
+TEC,Tecnicatura Universitaria en Minas,TEC-09,exacto,"2018,2019,2020,2021,2022,2023"
+TEC,Tecnicatura Universitaria industrial,TEC-10,exacto,"2010,2011"
+TEC,Técnico Universitario Industrial,TEC-10,exacto,"2013,2014,2015,2016,2017,2024,2025"
+TEC,Técnico Universitario Industrial 4,TEC-10,exacto,2015
+TEC,Técnico Universitario en Diseño de Software,TEC-12,exacto,"2024,2025"
+TEC,Técnico Universitario en Higiene y Seguridad,TEC-11,exacto,"2016,2017"
+TEC,Técnico Universitario en Minas,TEC-09,exacto,"2016,2017,2024,2025"
+TEC,Técnico Universitario en Procesamiento de Litio,TEC-13,exacto,"2024,2025"
+TEC,Técnico Universitaro en Higiene y Seguridad,TEC-11,aproximado,"2024,2025"
+TEC,Técnico Universttario Industrial,TEC-10,exacto,2013
+TEC,icenciado en Geología,TEC-01,aproximado,2004
+TEC,icenciado en Sistemas de Información,TEC-02,aproximado,2004
+TEC,ingenierc >n Minas,TEC-05,aproximado,2002
+TEC,ingeniero Agrimensor,TEC-06,exacto,"2001,2002,2003,2005"
+TEC,ingeniero Civil,TEC-07,exacto,"2002,2005"
+TEC,ingeniero Civil E . a,TEC-07,exacto,2006
+TEC,ingeniero Electronico,TEC-03,exacto,"2001,2002,2003"
+TEC,ingeniero Electronico _,TEC-03,exacto,2002
+TEC,ingeniero Electrónico,TEC-03,exacto,2001
+TEC,ingeniero Flectronico,TEC-03,aproximado,"2002,2003"
+TEC,ingeniero en Informática,TEC-04,exacto,"2002,2003,2004,2005,2013"
+TEC,ingeniero en Minas,TEC-05,exacto,"2001,2002,2003,2005,2006"
+TEC,ingeniero vavil,TEC-07,aproximado,2003
+TEC,ingeniería Agrimensor,TEC-06,exacto,2007
+TEC,ingeniería Electrónica,TEC-03,exacto,"2007,2008,2009,2010,2011,2012"
+TEC,ingeniería de Minas,TEC-05,exacto,"2008,2009,2010,2011,2012"
+TEC,ingeniería en Agrimensura,TEC-06,exacto,"2008,2009,2010,2011,2012"
+TEC,ingeniería en Informática,TEC-04,exacto,"2007,2009,2010,2012"
+TEC,ingeniería en Informática y,TEC-04,aproximado,2008
+TEC,ingeniería en informática,TEC-04,exacto,2008
+TEC,ingentero en Agrimensura,TEC-06,aproximado,2013
+TEC,l ingeniero Agrimensor,TEC-06,exacto,2005
+TEC,ngeniero Agrimensor,TEC-06,aproximado,2004
+TEC,ngeniero Civil,TEC-07,aproximado,2004
+TEC,ngeniero Electrónico,TEC-03,aproximado,2004
+TEC,¡ Tecnicatura Universitaria Industrial,TEC-10,exacto,2010
+TEC,¡Ingenieria Civil,TEC-07,exacto,2007
+TEC,¡Licenciatura en Sistemas de Información,TEC-02,exacto,2008
+TEC,“Ingeniero en Minas,TEC-05,exacto,2006

@@ -1,0 +1,8 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p19-F14,19,Femenino,Técnico en Informática,alumnos,249,312
+p22-T6,22,Total,Profesor un Inylés,alumnos,2,380
+p22-T7,22,Total,Licenciatura en ingiés,egresados,6,0
+p22-T9,22,Total,Profesorado en Francés,egresados,4,1
+p24-F4,24,Femenino,Licenciado en Ciencias de la Educación,alumnos,22,222
+p24-F6,24,Femenino,Profusor en Inglés,egresados,2,8
+p24-F7,24,Femenino,Licenciatura en ingiés,egresados,6,0

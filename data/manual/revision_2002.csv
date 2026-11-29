@@ -1,0 +1,8 @@
+fila_id,pagina_pdf,bloque,fila,columna,valor_leido,valor_correcto
+p11-M8,11,Masculino,FACULTAD DE DERECHO,no_reinscriptos,183,189
+p11-F0,11,Femenino,TOTAL,no_reinscriptos,1636,1630
+p11-F7,11,Femenino,ESCUELA DE ARQUEOLOGIA,no_reinscriptos,1,11
+p22-T17,22,Total,Profesorado para Nivel Inicial,egresados,1,11
+p22-T19,22,Total,Profesorado en Educación Primaña para Adulto,egresados,,7
+p25-M3,25,Masculino,Licenciado en Sistemas de Información,no_reinscriptos,158,156
+p25-F3,25,Femenino,Licenciado en Sistemas de información,no_reinscriptos,80,90
