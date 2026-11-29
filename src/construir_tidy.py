@@ -60,11 +60,25 @@ def clasificar(df, anio):
     return df
 
 
+def corregir_rotulos_repetidos(df):
+    """En 2023-2025 el último renglón del bloque Femenino de Económicas dice
+    «Tecnicatura en Administración de Educación Superior» (ECO-03) por segunda vez; por los totales
+    corresponde a la Tecnicatura Universitaria en Administración Pública (ver docs/errores_impresos.md).
+    Los números NO se tocan: solo se le asigna a la fila su carrera, marcada como 'inferido'."""
+    m = (df["nivel"] == "carrera") & (df["unidad_id"] == "ECO") & (df["sexo"] == "Femenino") \
+        & (df["carrera_id"] == "ECO-03")
+    idx = df.index[m]
+    if len(idx) > 1 and not ((df["carrera_id"] == "ECO-06") & (df["sexo"] == "Femenino")).any():
+        df.loc[idx[1:], "carrera_id"] = "ECO-06"
+        df.loc[idx[1:], "metodo_catalogo"] = "inferido"
+    return df
+
+
 def main():
     SALIDA.mkdir(parents=True, exist_ok=True)
     partes, variantes = [], []
     for anio in range(2001, 2026):
-        df = clasificar(leer_anio(anio), anio)
+        df = corregir_rotulos_repetidos(clasificar(leer_anio(anio), anio))
         df["fuente"] = "ocr" if anio <= 2013 else "texto_pdf"
         df = df.rename(columns={"pagina": "pagina_pdf", "nombre": "nombre_original"})
         partes.append(df[COLUMNAS])
@@ -82,7 +96,8 @@ def main():
 
     pd.DataFrame([{"unidad_id": k, "nombre": v} for k, v in C.UNIDADES.items()]) \
         .to_csv(SALIDA / "catalogo_unidades.csv", index=False, encoding="utf-8")
-    cat = pd.DataFrame(C._CARRERAS_LISTA)
+    cat = pd.DataFrame(C._CARRERAS_LISTA)[["carrera_id", "unidad_id", "nombre", "carrera_principal_id",
+                                            "continuidad_a_confirmar"]]
     uso = tidy[tidy["nivel"] == "carrera"].groupby("carrera_id")["anio"].agg(primer_anio="min", ultimo_anio="max",
                                                                           anios_con_datos="nunique")
     cat = cat.merge(uso, left_on="carrera_id", right_index=True, how="left")

@@ -1,124 +1,129 @@
-carrera_id,unidad_id,nombre,continuidad_a_confirmar,primer_anio,ultimo_anio,anios_con_datos
-ARQ-01,ARQ,Licenciatura en Arqueología,,2001,2025,24
-ARQ-02,ARQ,Licenciatura en Patrimonio Cultural,,2015,2025,11
-ARQ-03,ARQ,Licenciatura en Antropología Social y Cultural,,2015,2025,11
-AGR-01,AGR,Técnico en Parques y Jardines,,2001,2025,25
-AGR-02,AGR,Ingeniería de Paisajes,,2004,2025,22
-AGR-03,AGR,Ingeniería Agronómica,,2001,2025,25
-AGR-04,AGR,Técnico en Procesamiento Agroalimentario,,2015,2025,11
-AGR-05,AGR,Técnico en Emprendimientos Comunitarios Rurales,,2001,2003,3
-AGR-06,AGR,Técnico en Producción Animal de Zonas Áridas y Semiáridas,,2024,2025,2
-AGR-07,AGR,Técnico en Producción Vegetal de Zonas Áridas y Semiáridas,,2024,2025,2
-ECO-01,ECO,Contador Público Nacional,En 2024 aparece como «Contador Público»; se trata como la misma carrera.,2001,2025,25
-ECO-02,ECO,Licenciatura en Administración,,2001,2025,25
-ECO-03,ECO,Técnico en Administración de la Educación Superior,,2004,2025,22
-ECO-04,ECO,Licenciatura en Gestión Pública,,2011,2025,15
-ECO-05,ECO,Licenciatura en Gestión de la Educación Superior,,2010,2025,16
-ECO-06,ECO,Técnico en Administración Pública,,2001,2025,14
-ECO-07,ECO,Técnico en Administración de la Comercialización Digital,,2025,2025,1
-ECO-08,ECO,Técnico en Contabilidad,,2025,2025,1
-EXA-01,EXA,Profesorado en Química,,2001,2025,25
-EXA-02,EXA,Profesorado en Matemática,,2001,2025,25
-EXA-03,EXA,Profesorado en Física,,2001,2025,25
-EXA-04,EXA,Profesorado en Biología,,2004,2025,22
-EXA-05,EXA,Profesorado en Ciencias Biológicas,Hasta 2003 se llamaba así; desde 2004 aparece «Profesorado en Biología». NO se unificaron: confirmar.,2001,2003,3
-EXA-06,EXA,Profesorado en Computación,,2001,2025,25
-EXA-07,EXA,Profesorado en Computación (Ciclo de Profesorado),,2011,2025,9
-EXA-08,EXA,Profesorado en Tecnología,,2001,2023,22
-EXA-09,EXA,Profesorado en Ciencias Naturales,,2002,2020,19
-EXA-10,EXA,Licenciatura en Química,,2001,2025,25
-EXA-11,EXA,Licenciatura en Matemática,,2001,2025,25
-EXA-12,EXA,Licenciatura en Matemática Aplicada,,2025,2025,1
-EXA-13,EXA,Licenciatura en Física,,2001,2025,25
-EXA-14,EXA,Licenciatura en Ciencias Biológicas,,2001,2025,25
-EXA-15,EXA,Licenciatura en Estadística,,2005,2021,16
-EXA-16,EXA,Licenciatura en Tecnología Educativa,,2003,2025,23
-EXA-17,EXA,Licenciatura en Tecnología Educativa (Ciclo Complementario),,2018,2025,6
-EXA-18,EXA,Licenciatura en Tecnología,Aparece 2010-2017 junto a «Licenciatura en Tecnología Educativa»; NO se unificaron: confirmar.,2010,2018,8
-EXA-19,EXA,Licenciatura en Ciencias Ambientales,,2010,2025,16
-EXA-20,EXA,Licenciatura en Enseñanza de la Matemática,,2010,2018,9
-EXA-21,EXA,Licenciatura en Enseñanza de la Matemática (Ciclo de Licenciatura),,2019,2025,7
-EXA-22,EXA,Licenciatura en Enseñanza de la Computación,,2010,2018,9
-EXA-23,EXA,Licenciatura en Enseñanza de la Computación (Ciclo de Licenciatura),,2019,2025,7
-EXA-24,EXA,Licenciatura en Enseñanza de las Ciencias Experimentales,,2010,2019,10
-EXA-25,EXA,Licenciatura en Enseñanza de las Ciencias Experimentales (Ciclo de Licenciatura),,2020,2025,6
-EXA-26,EXA,Licenciatura en Energías Renovables,,2025,2025,1
-EXA-27,EXA,Licenciatura en Ciberseguridad,,2025,2025,1
-EXA-28,EXA,Licenciatura en Ciencias de Datos,,2024,2025,2
-EXA-29,EXA,Técnico Químico Universitario,,2001,2025,25
-EXA-30,EXA,Técnico en Informática,,2001,2019,19
-EXA-31,EXA,Técnico en Informática con Orientación en Diseño Web,,2017,2025,9
-EXA-32,EXA,Técnico en Informática con Orientación en Mantenimiento de Equipos,,2017,2025,9
-EXA-33,EXA,Técnico en Informática con Orientación en Redes,,2017,2025,9
-EXA-34,EXA,Técnico en Tecnología Educativa,,2003,2024,20
-EXA-35,EXA,Técnico en Estadísticas,,2001,2016,15
-EXA-36,EXA,Técnico en Laboratorio de Biología,,2001,2008,8
-EXA-37,EXA,Técnico en Física Médica,,2010,2019,10
-EXA-38,EXA,Técnico en Energías Renovables,,2017,2025,9
-EXA-39,EXA,Técnico en Ciencias Ambientales,,2017,2025,9
-EXA-40,EXA,Técnico en Ciberseguridad,,2024,2025,2
-EXA-41,EXA,Técnico en Ciencias de Datos,,2024,2025,2
-SAL-01,SAL,Licenciatura en Educación Física,,2001,2025,25
-SAL-02,SAL,Licenciatura en Enfermería,,2001,2025,25
-SAL-03,SAL,Licenciatura en Bromatología,,2001,2025,25
-SAL-04,SAL,Técnico en Hemoterapia,,2007,2025,19
-SAL-05,SAL,Licenciatura en Hemoterapia,,2024,2025,2
-SAL-06,SAL,Licenciatura en Nutrición,,2010,2025,16
-SAL-07,SAL,Obstetricia,"Aparece como «Obstetricia», «Obstetra» y «Licenciatura en Obstetricia»; se tratan como la misma carrera.",2001,2021,21
-SAL-08,SAL,Técnico en Inspección Bromatológica,,2001,2003,3
-SAL-09,SAL,Técnico en Instrumentación Quirúrgica,,2001,2002,2
-SAL-10,SAL,Educador Sanitario,,2001,2001,1
-SAL-11,SAL,Enfermera/o Universitaria/o,,2001,2001,1
-DER-01,DER,Abogacía,El anuario dice «Abogado» hasta 2001-2005 y «Abogacía» después; se tratan como la misma carrera.,2001,2025,25
-DER-02,DER,Perito en Criminalística,,2011,2025,15
-DER-03,DER,Licenciatura en Seguridad,Desde 2023 el anuario agrega «Ciclo Compl. Curricular» al nombre; se trata como la misma carrera (los totales cierran).,2020,2025,6
-DER-04,DER,Licenciatura en Criminalística,,2023,2025,3
-DER-05,DER,Licenciatura en Relaciones Internacionales,,2024,2025,2
-DER-06,DER,Notariado (Ciclo de Complementación Curricular),,2022,2025,4
-DER-07,DER,Ciclo de Complementación Curricular (carrera no indicada),"En 2021 el anuario no dice de qué carrera es el ciclo (probablemente Notariado, que aparece con ese nombre desde 2022). Confirmar.",2021,2021,1
-HUM-01,HUM,Profesorado en Geografía,,2001,2025,24
-HUM-02,HUM,Licenciatura en Geografía,,2001,2025,24
-HUM-03,HUM,Profesorado en Filosofía y Ciencias de la Educación,,2001,2020,19
-HUM-04,HUM,Profesorado en Ciencias de la Educación,,2011,2025,14
-HUM-05,HUM,Profesorado en Filosofía,,2011,2025,14
-HUM-06,HUM,Licenciatura en Ciencias de la Educación,,2001,2025,24
-HUM-07,HUM,Licenciatura en Filosofía,,2001,2025,24
-HUM-08,HUM,Profesorado en Inglés,,2001,2025,24
-HUM-09,HUM,Licenciatura en Inglés,,2001,2025,24
-HUM-10,HUM,Profesorado Superior en Inglés,,2005,2020,15
-HUM-11,HUM,Traductorado Público Nacional en Inglés,,2001,2025,24
-HUM-12,HUM,Profesorado en Francés,,2001,2025,24
-HUM-13,HUM,Licenciatura en Francés,,2001,2025,24
-HUM-14,HUM,Traductorado Público Nacional en Francés,,2001,2025,24
-HUM-15,HUM,Profesorado en Letras,,2001,2025,24
-HUM-16,HUM,Licenciatura en Letras,,2001,2025,24
-HUM-17,HUM,Licenciatura en Letras (Ciclo de Complementación Curricular),,2025,2025,1
-HUM-18,HUM,Profesorado en Historia,,2001,2025,24
-HUM-19,HUM,Licenciatura en Historia,,2001,2025,24
-HUM-20,HUM,Licenciatura en Trabajo Social,,2001,2025,24
-HUM-21,HUM,Licenciatura en Trabajo Social (Ciclo de Licenciatura),,2022,2024,3
-HUM-22,HUM,Licenciatura en Nivel Inicial,,2003,2020,17
-HUM-23,HUM,Licenciatura en Psicopedagogía,,2002,2025,23
-HUM-24,HUM,Licenciatura en Gestión Educativa,,2002,2023,21
-HUM-25,HUM,Licenciatura en Gestión Educativa (Ciclo de Complementación),"Aparece desde 2024, cuando deja de figurar «Licenciatura en Gestión Educativa»; NO se unificaron: confirmar.",2024,2025,2
-HUM-26,HUM,Licenciatura en Comunicación Social,,2001,2025,24
-HUM-27,HUM,Licenciatura en Educación Especial,,2007,2025,18
-HUM-28,HUM,Licenciatura en Turismo,,2008,2025,17
-HUM-29,HUM,Profesorado para Nivel Inicial,,2001,2002,2
-HUM-30,HUM,Profesorado en Educación General Básica,,2001,2005,3
-HUM-31,HUM,Profesorado en Enseñanza Primaria,,2001,2002,2
-HUM-32,HUM,Profesorado en Enseñanza Pre-Primaria,,2001,2001,1
-HUM-33,HUM,Profesorado en Educación Primaria para Adultos,,2001,2002,2
-TEC-01,TEC,Licenciatura en Geología,,2001,2025,25
-TEC-02,TEC,Licenciatura en Sistemas de Información,,2001,2023,23
-TEC-03,TEC,Ingeniería Electrónica,,2001,2025,25
-TEC-04,TEC,Ingeniería en Informática,,2002,2025,24
-TEC-05,TEC,Ingeniería de Minas,,2001,2025,25
-TEC-06,TEC,Ingeniería en Agrimensura,,2001,2025,25
-TEC-07,TEC,Ingeniería Civil,,2001,2007,7
-TEC-08,TEC,Arquitectura,«Arquitectura» (2018-2023) y «Arquitecto» (2024-2025); se tratan como la misma carrera.,2018,2025,8
-TEC-09,TEC,Técnico en Minas,,2016,2025,10
-TEC-10,TEC,Técnico Industrial,,2010,2025,16
-TEC-11,TEC,Técnico en Higiene y Seguridad,,2016,2025,10
-TEC-12,TEC,Técnico en Diseño de Software,,2024,2025,2
-TEC-13,TEC,Técnico en Procesamiento de Litio,,2024,2025,2
+carrera_id,unidad_id,nombre,carrera_principal_id,continuidad_a_confirmar,primer_anio,ultimo_anio,anios_con_datos
+ARQ-01,ARQ,Licenciatura en Arqueología,ARQ-01,,2001,2025,25
+ARQ-02,ARQ,Licenciatura en Patrimonio Cultural,ARQ-02,,2015,2025,11
+ARQ-03,ARQ,Licenciatura en Antropología Social y Cultural,ARQ-03,,2015,2025,11
+ARQ-04,ARQ,Licenciatura en Arqueología (plan anterior a 2014),ARQ-01,,2016,2016,1
+AGR-01,AGR,Técnico en Parques y Jardines,AGR-01,,2001,2025,25
+AGR-02,AGR,Ingeniería de Paisajes,AGR-02,,2004,2025,22
+AGR-03,AGR,Ingeniería Agronómica,AGR-03,,2001,2025,25
+AGR-04,AGR,Técnico en Procesamiento Agroalimentario,AGR-04,,2015,2025,11
+AGR-05,AGR,Técnico en Emprendimientos Comunitarios Rurales,AGR-05,,2001,2003,3
+AGR-06,AGR,Técnico en Producción Animal de Zonas Áridas y Semiáridas,AGR-06,,2024,2025,2
+AGR-07,AGR,Técnico en Producción Vegetal de Zonas Áridas y Semiáridas,AGR-07,,2024,2025,2
+ECO-01,ECO,Contador Público Nacional,ECO-01,En 2024 aparece como «Contador Público»; se trata como la misma carrera.,2001,2025,25
+ECO-02,ECO,Licenciatura en Administración,ECO-02,,2001,2025,25
+ECO-03,ECO,Técnico en Administración de la Educación Superior,ECO-03,,2004,2025,22
+ECO-04,ECO,Licenciatura en Gestión Pública,ECO-04,,2011,2025,15
+ECO-05,ECO,Licenciatura en Gestión de la Educación Superior,ECO-05,,2010,2025,16
+ECO-06,ECO,Técnico en Administración Pública,ECO-06,,2001,2025,14
+ECO-07,ECO,Técnico en Administración de la Comercialización Digital,ECO-07,,2025,2025,1
+ECO-08,ECO,Técnico en Contabilidad,ECO-08,,2025,2025,1
+ECO-09,ECO,Contador Público Nacional (plan anterior),ECO-01,,2024,2024,1
+EXA-01,EXA,Profesorado en Química,EXA-01,,2001,2025,25
+EXA-02,EXA,Profesorado en Matemática,EXA-02,,2001,2025,25
+EXA-03,EXA,Profesorado en Física,EXA-03,,2001,2025,25
+EXA-04,EXA,Profesorado en Biología,EXA-04,,2004,2025,22
+EXA-05,EXA,Profesorado en Ciencias Biológicas,EXA-05,Hasta 2003 se llamaba así; desde 2004 aparece «Profesorado en Biología». NO se unificaron: confirmar.,2001,2003,3
+EXA-06,EXA,Profesorado en Computación,EXA-06,,2001,2025,25
+EXA-07,EXA,Profesorado en Computación (Ciclo de Profesorado),EXA-07,,2011,2025,9
+EXA-08,EXA,Profesorado en Tecnología,EXA-08,,2001,2023,22
+EXA-09,EXA,Profesorado en Ciencias Naturales,EXA-09,,2002,2020,19
+EXA-10,EXA,Licenciatura en Química,EXA-10,,2001,2025,25
+EXA-11,EXA,Licenciatura en Matemática,EXA-11,,2001,2025,25
+EXA-12,EXA,Licenciatura en Matemática Aplicada,EXA-12,,2025,2025,1
+EXA-13,EXA,Licenciatura en Física,EXA-13,,2001,2025,25
+EXA-14,EXA,Licenciatura en Ciencias Biológicas,EXA-14,,2001,2025,25
+EXA-15,EXA,Licenciatura en Estadística,EXA-15,,2005,2021,16
+EXA-16,EXA,Licenciatura en Tecnología Educativa,EXA-16,,2003,2025,23
+EXA-17,EXA,Licenciatura en Tecnología Educativa (Ciclo Complementario),EXA-17,,2018,2025,6
+EXA-18,EXA,Licenciatura en Tecnología,EXA-18,Aparece 2010-2017 junto a «Licenciatura en Tecnología Educativa»; NO se unificaron: confirmar.,2010,2018,8
+EXA-19,EXA,Licenciatura en Ciencias Ambientales,EXA-19,,2010,2025,16
+EXA-20,EXA,Licenciatura en Enseñanza de la Matemática,EXA-20,,2010,2018,9
+EXA-21,EXA,Licenciatura en Enseñanza de la Matemática (Ciclo de Licenciatura),EXA-21,,2019,2025,7
+EXA-22,EXA,Licenciatura en Enseñanza de la Computación,EXA-22,,2010,2018,9
+EXA-23,EXA,Licenciatura en Enseñanza de la Computación (Ciclo de Licenciatura),EXA-23,,2019,2025,7
+EXA-24,EXA,Licenciatura en Enseñanza de las Ciencias Experimentales,EXA-24,,2010,2019,10
+EXA-25,EXA,Licenciatura en Enseñanza de las Ciencias Experimentales (Ciclo de Licenciatura),EXA-25,,2020,2025,6
+EXA-26,EXA,Licenciatura en Energías Renovables,EXA-26,,2025,2025,1
+EXA-27,EXA,Licenciatura en Ciberseguridad,EXA-27,,2025,2025,1
+EXA-28,EXA,Licenciatura en Ciencias de Datos,EXA-28,,2024,2025,2
+EXA-29,EXA,Técnico Químico Universitario,EXA-29,,2001,2025,25
+EXA-30,EXA,Técnico en Informática,EXA-30,,2001,2019,19
+EXA-31,EXA,Técnico en Informática con Orientación en Diseño Web,EXA-31,,2017,2025,9
+EXA-32,EXA,Técnico en Informática con Orientación en Mantenimiento de Equipos,EXA-32,,2017,2025,9
+EXA-33,EXA,Técnico en Informática con Orientación en Redes,EXA-33,,2017,2025,9
+EXA-34,EXA,Técnico en Tecnología Educativa,EXA-34,,2003,2024,20
+EXA-35,EXA,Técnico en Estadísticas,EXA-35,,2001,2016,15
+EXA-36,EXA,Técnico en Laboratorio de Biología,EXA-36,,2001,2008,8
+EXA-37,EXA,Técnico en Física Médica,EXA-37,,2010,2019,10
+EXA-38,EXA,Técnico en Energías Renovables,EXA-38,,2017,2025,9
+EXA-39,EXA,Técnico en Ciencias Ambientales,EXA-39,,2017,2025,9
+EXA-40,EXA,Técnico en Ciberseguridad,EXA-40,,2024,2025,2
+EXA-41,EXA,Técnico en Ciencias de Datos,EXA-41,,2024,2025,2
+EXA-42,EXA,Licenciatura en Química (Plan 2011),EXA-10,,2025,2025,1
+EXA-43,EXA,Técnico Químico Universitario (plan anterior),EXA-29,,2025,2025,1
+SAL-01,SAL,Licenciatura en Educación Física,SAL-01,,2001,2025,25
+SAL-02,SAL,Licenciatura en Enfermería,SAL-02,,2001,2025,25
+SAL-03,SAL,Licenciatura en Bromatología,SAL-03,,2001,2025,25
+SAL-04,SAL,Técnico en Hemoterapia,SAL-04,,2007,2025,19
+SAL-05,SAL,Licenciatura en Hemoterapia,SAL-05,,2024,2025,2
+SAL-06,SAL,Licenciatura en Nutrición,SAL-06,,2010,2025,16
+SAL-07,SAL,Obstetricia (Obstetra),SAL-07,Hasta 2006 el anuario solo dice «Obstetricia». Entre 2007 y 2017 aparece junto a «Licenciatura en Obstetricia» (dos filas distintas) y se tratan como dos carreras. Confirmar cuál es la de 2001-2006.,2001,2017,16
+SAL-08,SAL,Técnico en Inspección Bromatológica,SAL-08,,2001,2003,3
+SAL-09,SAL,Técnico en Instrumentación Quirúrgica,SAL-09,,2001,2002,2
+SAL-10,SAL,Educador Sanitario,SAL-10,,2001,2001,1
+SAL-11,SAL,Enfermera/o Universitaria/o,SAL-11,,2001,2001,1
+SAL-12,SAL,Licenciatura en Obstetricia,SAL-12,,2007,2021,15
+DER-01,DER,Abogacía,DER-01,El anuario dice «Abogado» hasta 2001-2005 y «Abogacía» después; se tratan como la misma carrera.,2001,2025,25
+DER-02,DER,Perito en Criminalística,DER-02,,2011,2025,15
+DER-03,DER,Licenciatura en Seguridad,DER-03,Desde 2023 el anuario agrega «Ciclo Compl. Curricular» al nombre; se trata como la misma carrera (los totales cierran).,2020,2025,6
+DER-04,DER,Licenciatura en Criminalística,DER-04,,2023,2025,3
+DER-05,DER,Licenciatura en Relaciones Internacionales,DER-05,,2024,2025,2
+DER-06,DER,Notariado (Ciclo de Complementación Curricular),DER-06,,2022,2025,4
+DER-07,DER,Ciclo de Complementación Curricular (carrera no indicada),DER-07,"En 2021 el anuario no dice de qué carrera es el ciclo (probablemente Notariado, que aparece con ese nombre desde 2022). Confirmar.",2021,2021,1
+HUM-01,HUM,Profesorado en Geografía,HUM-01,,2001,2025,24
+HUM-02,HUM,Licenciatura en Geografía,HUM-02,,2001,2025,24
+HUM-03,HUM,Profesorado en Filosofía y Ciencias de la Educación,HUM-03,,2001,2020,19
+HUM-04,HUM,Profesorado en Ciencias de la Educación,HUM-04,,2011,2025,14
+HUM-05,HUM,Profesorado en Filosofía,HUM-05,,2011,2025,14
+HUM-06,HUM,Licenciatura en Ciencias de la Educación,HUM-06,,2001,2025,24
+HUM-07,HUM,Licenciatura en Filosofía,HUM-07,,2001,2025,24
+HUM-08,HUM,Profesorado en Inglés,HUM-08,,2001,2025,24
+HUM-09,HUM,Licenciatura en Inglés,HUM-09,,2001,2025,24
+HUM-10,HUM,Profesorado Superior en Inglés,HUM-10,,2005,2020,15
+HUM-11,HUM,Traductorado Público Nacional en Inglés,HUM-11,,2001,2025,24
+HUM-12,HUM,Profesorado en Francés,HUM-12,,2001,2025,24
+HUM-13,HUM,Licenciatura en Francés,HUM-13,,2001,2025,24
+HUM-14,HUM,Traductorado Público Nacional en Francés,HUM-14,,2001,2025,24
+HUM-15,HUM,Profesorado en Letras,HUM-15,,2001,2025,24
+HUM-16,HUM,Licenciatura en Letras,HUM-16,,2001,2025,24
+HUM-17,HUM,Licenciatura en Letras (Ciclo de Complementación Curricular),HUM-17,,2025,2025,1
+HUM-18,HUM,Profesorado en Historia,HUM-18,,2001,2025,24
+HUM-19,HUM,Licenciatura en Historia,HUM-19,,2001,2025,24
+HUM-20,HUM,Licenciatura en Trabajo Social,HUM-20,,2001,2025,24
+HUM-21,HUM,Licenciatura en Trabajo Social (Ciclo de Licenciatura),HUM-21,,2022,2024,3
+HUM-22,HUM,Licenciatura en Nivel Inicial,HUM-22,,2003,2020,17
+HUM-23,HUM,Licenciatura en Psicopedagogía,HUM-23,,2002,2025,23
+HUM-24,HUM,Licenciatura en Gestión Educativa,HUM-24,,2002,2023,21
+HUM-25,HUM,Licenciatura en Gestión Educativa (Ciclo de Complementación),HUM-25,"Aparece desde 2024, cuando deja de figurar «Licenciatura en Gestión Educativa»; NO se unificaron: confirmar.",2024,2025,2
+HUM-26,HUM,Licenciatura en Comunicación Social,HUM-26,,2001,2025,24
+HUM-27,HUM,Licenciatura en Educación Especial,HUM-27,,2007,2025,18
+HUM-28,HUM,Licenciatura en Turismo,HUM-28,,2008,2025,17
+HUM-29,HUM,Profesorado para Nivel Inicial,HUM-29,,2001,2002,2
+HUM-30,HUM,Profesorado en Educación General Básica,HUM-30,,2001,2005,3
+HUM-31,HUM,Profesorado en Enseñanza Primaria,HUM-31,,2001,2002,2
+HUM-32,HUM,Profesorado en Enseñanza Pre-Primaria,HUM-32,,2001,2001,1
+HUM-33,HUM,Profesorado en Educación Primaria para Adultos,HUM-33,,2001,2002,2
+TEC-01,TEC,Licenciatura en Geología,TEC-01,,2001,2025,25
+TEC-02,TEC,Licenciatura en Sistemas de Información,TEC-02,,2001,2023,23
+TEC-03,TEC,Ingeniería Electrónica,TEC-03,,2001,2025,25
+TEC-04,TEC,Ingeniería en Informática,TEC-04,,2002,2025,24
+TEC-05,TEC,Ingeniería de Minas,TEC-05,,2001,2025,25
+TEC-06,TEC,Ingeniería en Agrimensura,TEC-06,,2001,2025,25
+TEC-07,TEC,Ingeniería Civil,TEC-07,,2001,2007,7
+TEC-08,TEC,Arquitectura,TEC-08,«Arquitectura» (2018-2023) y «Arquitecto» (2024-2025); se tratan como la misma carrera.,2018,2025,8
+TEC-09,TEC,Técnico en Minas,TEC-09,,2016,2025,10
+TEC-10,TEC,Técnico Industrial,TEC-10,,2010,2025,16
+TEC-11,TEC,Técnico en Higiene y Seguridad,TEC-11,,2016,2025,10
+TEC-12,TEC,Técnico en Diseño de Software,TEC-12,,2024,2025,2
+TEC-13,TEC,Técnico en Procesamiento de Litio,TEC-13,,2024,2025,2

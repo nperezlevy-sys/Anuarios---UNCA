@@ -35,6 +35,24 @@ def _patron_fila(n):
 SIN_NOMBRE = "(SIN NOMBRE EN EL PDF)"
 
 
+def _texto_pagina(pagina):
+    """Texto de una página de pdfplumber.
+
+    Si el título 'Cuadro ...' no aparece en las primeras líneas (hay páginas, como la
+    p.11 de 2014, con el texto levemente inclinado y los caracteres desordenados),
+    se vuelve a leer con use_text_flow=True y el título se pasa al principio.
+    """
+    texto = pagina.extract_text() or ""
+    if PATRON_TITULO.search(" ".join(texto.split("\n")[:3])):
+        return texto
+    alterno = pagina.extract_text(use_text_flow=True) or ""
+    lineas = alterno.split("\n")
+    for i, linea in enumerate(lineas):
+        if PATRON_TITULO.search(linea):
+            return "\n".join([linea] + lineas[:i] + lineas[i + 1:])
+    return texto
+
+
 def _detectar_n_columnas(lineas):
     """Cuenta cuántos números tiene la fila TOTAL de la página (4 o 6)."""
     for linea in lineas:
@@ -48,7 +66,7 @@ def extraer_cuadro(anio, pagina, sexo_inicial=None):
     """Lee UNA página del anuario `anio` y devuelve sus filas en un DataFrame."""
     ruta = CARPETA_PDF / f"{anio}.pdf"
     with pdfplumber.open(ruta) as pdf:
-        texto = pdf.pages[pagina - 1].extract_text() or ""
+        texto = _texto_pagina(pdf.pages[pagina - 1])
 
     lineas = texto.split("\n")
     m_titulo = PATRON_TITULO.search(" ".join(lineas[:3]))
@@ -68,6 +86,10 @@ def extraer_cuadro(anio, pagina, sexo_inicial=None):
     filas = []
     sexo = sexo_inicial
     for linea in lineas:
+        if linea.strip() in ("Sexo Masculino", "Sexo Femenino"):
+            # encabezado de bloque sin números impresos (ej. Arqueología 2014)
+            sexo = "Masculino" if linea.strip().endswith("Masculino") else "Femenino"
+            continue
         m = patron.match(linea.strip())
         if m:
             nombre = m.group("nombre").strip()
@@ -177,6 +199,11 @@ def buscar_paginas(anio, hasta_pagina=80):
                 # Si el recorte falla, leo la página entera
                 texto = pagina.extract_text() or ""
             m = PATRON_TITULO.search(" ".join(texto.split("\n")[:3]))
+            if not m:
+                # texto desordenado: leo la página entera con use_text_flow
+                alterno = pagina.extract_text(use_text_flow=True) or ""
+                m = next((mm for mm in (PATRON_TITULO.match(l) for l in alterno.split("\n"))
+                          if mm), None)
             if m and re.fullmatch(r"1(\.\d+)?", m.group("cuadro")):
                 encontradas.append((n, m.group("cuadro")))
     return encontradas

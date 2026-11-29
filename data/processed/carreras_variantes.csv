@@ -29,7 +29,8 @@ ARQ,+ Licenciado en Arqueología,ARQ-01,exacto,2001
 ARQ,Licenciado en Antropología Social y Cultural,ARQ-03,exacto,2015
 ARQ,Licenciado en Antropológica Social y Cultural,ARQ-03,exacto,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
 ARQ,Licenciado en Arqueologia,ARQ-01,exacto,2001
-ARQ,Licenciado en Arqueología,ARQ-01,exacto,"2001,2013,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ARQ,Licenciado en Arqueología,ARQ-01,exacto,"2001,2013,2014,2015,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ARQ,Licenciado en Arqueología,ARQ-04,exacto,2016
 ARQ,Licenciado en Arqueología - Plan 2014,ARQ-01,exacto,2016
 ARQ,Licenciado en Patrimonio Cultural,ARQ-02,exacto,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
 ARQ,Licenciatura en Arqueología,ARQ-01,exacto,"2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012"
@@ -66,7 +67,8 @@ DER,¡Perito en Criminalística,DER-02,exacto,2012
 DER,Ñ Abogado,DER-01,exacto,2001
 ECO,Contador Publico Nacional,ECO-01,exacto,"2001,2002,2003"
 ECO,Contador Público,ECO-01,exacto,2024
-ECO,Contador Público Nacional,ECO-01,exacto,"2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Contador Público Nacional,ECO-01,exacto,"2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2025"
+ECO,Contador Público Nacional,ECO-09,exacto,2024
 ECO,Contador Público Nacional ',ECO-01,exacto,2005
 ECO,Licenciado e n Gestión Pública,ECO-04,aproximado,2014
 ECO,Licenciado en Administración,ECO-02,exacto,"2001,2002,2003,2013,2014,2015,2016,2017"
@@ -82,6 +84,7 @@ ECO,Tecnicatura Universitaria en Administración Pública,ECO-06,exacto,"2023,20
 ECO,Tecnicatura Universitaria en Administración de la Comercialización Digital,ECO-07,exacto,2025
 ECO,Tecnicatura Universitaria en Contabilidad,ECO-08,exacto,2025
 ECO,Tecnicatura en Administración de Educación Superior,ECO-03,exacto,"2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
+ECO,Tecnicatura en Administración de Educación Superior,ECO-06,inferido,"2023,2024,2025"
 ECO,Técnicatura en Administración Pública,ECO-06,exacto,2007
 ECO,Técnicatura en Administración de Educación Superior,ECO-03,exacto,"2007,2009,2010"
 ECO,Técnicatura en Administración de la Educación Superior,ECO-03,exacto,2008
@@ -114,7 +117,7 @@ EXA,Licenciado en Física 0%,EXA-13,exacto,2005
 EXA,Licenciado en Matemática,EXA-11,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017,2025"
 EXA,Licenciado en Quimica,EXA-10,exacto,2001
 EXA,Licenciado en Química,EXA-10,exacto,"2001,2002,2003,2004,2005,2006,2013,2014,2015,2016,2017"
-EXA,Licenciado en Química - Plan 2011,EXA-10,exacto,2025
+EXA,Licenciado en Química - Plan 2011,EXA-42,exacto,2025
 EXA,Licenciado en Tecnología,EXA-18,exacto,"2013,2014,2015,2016"
 EXA,Licenciado en Tecnología Educativa,EXA-16,exacto,"2013,2014,2015,2016,2017,2025"
 EXA,Licenciado en Tecnología Educativa - Ciclo de Complementación Curricular,EXA-17,exacto,2025
@@ -219,7 +222,8 @@ EXA,Técnicatura en informática,EXA-30,exacto,"2007,2009"
 EXA,Técnicatura «n Estadisticas,EXA-35,exacto,2008
 EXA,Técnico Estadiudcas,EXA-35,exacto,2001
 EXA,Técnico Quimico Universitario,EXA-29,exacto,"2001,2003,2009"
-EXA,Técnico Químico Universitario,EXA-29,exacto,"2001,2002,2003,2004,2005,2006,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2025"
+EXA,Técnico Químico Universitario,EXA-29,exacto,"2001,2002,2003,2004,2005,2006,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017"
+EXA,Técnico Químico Universitario,EXA-43,exacto,2025
 EXA,Técnico Universitario en Física Médica,EXA-37,exacto,2015
 EXA,Técnico Universitario en Tecnología Educativa,EXA-34,exacto,"2013,2014,2015,2016,2017"
 EXA,Técnico en Ciencias Ambientales,EXA-39,exacto,"2017,2025"
@@ -408,7 +412,7 @@ SAL,Licenciado en Enfermería,SAL-02,exacto,"2001,2002,2003,2004,2005,2006,2013,
 SAL,Licenciado en Enfermería”,SAL-02,exacto,2004
 SAL,Licenciado en Enféiería Ñ,SAL-02,aproximado,2006
 SAL,Licenciado en Nutrición,SAL-06,exacto,"2013,2014,2015,2016,2017"
-SAL,Licenciado en Obstetricia,SAL-07,exacto,"2013,2014,2015,2016,2017"
+SAL,Licenciado en Obstetricia,SAL-12,exacto,"2013,2014,2015,2016,2017"
 SAL,Licenciatura en Bromatología,SAL-03,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
 SAL,Licenciatura en Brornatología,SAL-03,aproximado,2008
 SAL,Licenciatura en Educación Fisica,SAL-01,exacto,"2009,2010"
@@ -416,10 +420,10 @@ SAL,Licenciatura en Educación Física,SAL-01,exacto,"2007,2008,2009,2010,2011,2
 SAL,Licenciatura en Enfermería,SAL-02,exacto,"2007,2008,2009,2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
 SAL,Licenciatura en Hemoterapia,SAL-05,exacto,"2024,2025"
 SAL,Licenciatura en Nutrición,SAL-06,exacto,"2010,2011,2012,2018,2019,2020,2021,2022,2023,2024,2025"
-SAL,Licenciatura en Obstetricia,SAL-07,exacto,"2007,2008,2009,2018,2019,2020,2021"
-SAL,Licenciatura en Obtetricia,SAL-07,exacto,"2010,2011,2012"
-SAL,Licenciatura en Obtetrícia,SAL-07,exacto,"2010,2011"
-SAL,Lirenciatura en Obstetricia,SAL-07,aproximado,2008
+SAL,Licenciatura en Obstetricia,SAL-12,exacto,"2007,2008,2009,2018,2019,2020,2021"
+SAL,Licenciatura en Obtetricia,SAL-12,exacto,"2010,2011,2012"
+SAL,Licenciatura en Obtetrícia,SAL-12,exacto,"2010,2011"
+SAL,Lirenciatura en Obstetricia,SAL-12,aproximado,2008
 SAL,Obstetra,SAL-07,exacto,"2013,2014,2016,2017"
 SAL,Obstetricia,SAL-07,exacto,"2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012"
 SAL,Obstetricia ),SAL-07,exacto,2008

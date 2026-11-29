@@ -117,6 +117,7 @@ Se verificó con `pdftotext -layout` que el extractor copia lo que dice el PDF. 
 | Año | Pág. | Cuadro | Dónde | Qué dice el PDF | Problema |
 |---|---|---|---|---|---|
 | 2014 | 12 | 1.2 Agrarias | Encabezado "Sexo Femenino", alumnos | 43 | Las carreras suman 189 (146+28+15) y 455−266 = 189. Es un error de tipeo del encabezado. |
+| 2014 | 19 | 1.7 Humanidades | Traductor Público Nacional en Inglés, fila Total | Alumnos 122, nuevos 15, reinscriptos 103 | 15 + 103 = 118 ≠ 122. Masculino + Femenino da 19 nuevos, y con 19 sí cierra (19 + 103 = 122). Por eso el encabezado de la facultad también difiere (nuevos 632 vs 636). |
 | 2015 | 12–14 | 1.4 Exactas | Total vs. Masculino + Femenino | Total 3000; M 1425 + F 1681 = 3106 | Varias carreras no cierran (ej. Prof. en Química 106 vs 32+69 = 101; Prof. Ciencias Naturales 89 vs 27+126 = 153). Los bloques no son consistentes entre sí. |
 | 2018 | 29 | 1.8 Tecnología | Total vs. M + F | Total 1672; M 1132 + F 559 = 1691 | Ing. Electrónica 209 vs 177+66 = 243; Ing. de Minas 205 vs 121+88 = 209; Ing. en Agrimensura 190 vs 124+47 = 171. Cada bloque suma bien con su propio encabezado. |
 | 2023 | 13 | 1.3 Derecho | Encabezado "Sexo Femenino", alumnos | 1224 | Las carreras suman 1254 y 2003−749 = 1254. Error del encabezado. |
@@ -125,6 +126,15 @@ Se verificó con `pdftotext -layout` que el extractor copia lo que dice el PDF. 
 | 2025 | 14 | 1.4 Económicas | Última fila de Femenino | Mismo nombre repetido | Mismo caso (Femenino 359). |
 | 2024 | 17 | 1.5 Exactas | Femenino, últimas filas | Tec. en Ciencias Ambientales egresados 33; Tec. Univ. Energías Renovables 0/0/35; Tec. Química Universitaria 83/22/0/0 | Valores corridos de columna. No cierran con Total ni con Masculino. |
 | 2023 | 15–17 | 1.5 Exactas | Tec. Química Universitaria | Total 126; M 43; F 0/0/0/0 | Fila Femenino en cero, no cierra con el Total. |
+
+### Omisiones y filas incompletas o corridas (años digitales)
+
+| Año | Pág. | Qué pasa | Efecto en el dataset |
+|---|---|---|---|
+| 2015 | 17 | **El anuario no incluye el Cuadro 1.7 (Facultad de Humanidades).** La página 17 está en blanco, solo tiene el número. | No hay carreras de Humanidades en 2015. Solo existe la fila de Humanidades del Cuadro 1 (nivel unidad académica). |
+| 2019 | 16 | En el bloque Masculino de Exactas, la fila "Tecnicatura Universitario en Tecnología Educativa" trae un solo número (0) y las demás celdas vacías. | La fila Masculino no se carga por estar incompleta. Total y Femenino sí figuran (todo en 0). |
+| 2023 | 17 | En el bloque Femenino de Exactas aparece "Tecnicatura en Tecnología Educativa 83/24" y la fila siguiente, Química Universitaria, está en 0. Esa carrera no existe en Total ni en Masculino, y 126 − 43 = 83. | Los valores corresponden a Tecnicatura Química Universitaria, con el nombre corrido una fila. Se dejan como están impresos. |
+| 2024 | 17 | Mismo corrimiento de filas (Química Universitaria 83/22/0/0, ver tabla anterior). | Se dejan como están impresos. |
 
 **Criterio.** Tal como decidió el tutor, se publican los valores impresos y no se corrigen.
 Para el nombre repetido (filas de Económicas) el dataset conserva el nombre impreso en

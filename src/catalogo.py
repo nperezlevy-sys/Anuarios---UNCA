@@ -79,6 +79,7 @@ _CARRERAS = {
         ("Licenciatura en Arqueología", ["licenciatura en arqueologia"]),
         ("Licenciatura en Patrimonio Cultural", ["licenciatura en patrimonio cultural"]),
         ("Licenciatura en Antropología Social y Cultural", ["licenciatura en antropologica social y cultural", "licenciatura en antropologia social y cultural"]),
+        ("Licenciatura en Arqueología (plan anterior a 2014)", []),
     ],
     "AGR": [
         ("Técnico en Parques y Jardines", ["tecnicatura en parques y jardines"]),
@@ -98,6 +99,7 @@ _CARRERAS = {
         ("Técnico en Administración Pública", ["tecnicatura en administracion publica"]),
         ("Técnico en Administración de la Comercialización Digital", ["tecnicatura en administracion de la comercializacion digital"]),
         ("Técnico en Contabilidad", ["tecnicatura en contabilidad"]),
+        ("Contador Público Nacional (plan anterior)", []),
     ],
     "EXA": [
         ("Profesorado en Química", ["profesorado en quimica"]),
@@ -141,6 +143,8 @@ _CARRERAS = {
         ("Técnico en Ciencias Ambientales", ["tecnicatura en ciencias ambientales"]),
         ("Técnico en Ciberseguridad", ["tecnicatura en ciberseguridad"]),
         ("Técnico en Ciencias de Datos", ["tecnicatura en ciencias de datos"]),
+        ("Licenciatura en Química (Plan 2011)", []),
+        ("Técnico Químico Universitario (plan anterior)", []),
     ],
     "SAL": [
         ("Licenciatura en Educación Física", ["licenciatura en educacion fisica"]),
@@ -149,11 +153,12 @@ _CARRERAS = {
         ("Técnico en Hemoterapia", ["tecnicatura en hemoterapia"]),
         ("Licenciatura en Hemoterapia", ["licenciatura en hemoterapia"]),
         ("Licenciatura en Nutrición", ["licenciatura en nutricion"]),
-        ("Obstetricia", ["obstetricia", "obstetra", "licenciatura en obstetricia", "licenciatura en obtetricia"]),
+        ("Obstetricia (Obstetra)", ["obstetricia", "obstetra"]),
         ("Técnico en Inspección Bromatológica", ["tecnicatura en inspeccion bromatologica"]),
         ("Técnico en Instrumentación Quirúrgica", ["tecnicatura en instrumentacion quirurgica"]),
         ("Educador Sanitario", ["educador sanitario"]),
         ("Enfermera/o Universitaria/o", ["enfermera universitaria", "enfermera universitarialo"]),
+        ("Licenciatura en Obstetricia", ["licenciatura en obstetricia", "licenciatura en obtetricia"]),
     ],
     "DER": [
         ("Abogacía", ["abogacia", "abogado"]),
@@ -219,7 +224,7 @@ _CARRERAS = {
 # Casos en que el nombre cambió entre años y la continuidad es una suposición a confirmar.
 CONTINUIDAD_A_CONFIRMAR = {
     "Abogacía": "El anuario dice «Abogado» hasta 2001-2005 y «Abogacía» después; se tratan como la misma carrera.",
-    "Obstetricia": "Aparece como «Obstetricia», «Obstetra» y «Licenciatura en Obstetricia»; se tratan como la misma carrera.",
+    "Obstetricia (Obstetra)": "Hasta 2006 el anuario solo dice «Obstetricia». Entre 2007 y 2017 aparece junto a «Licenciatura en Obstetricia» (dos filas distintas) y se tratan como dos carreras. Confirmar cuál es la de 2001-2006.",
     "Arquitectura": "«Arquitectura» (2018-2023) y «Arquitecto» (2024-2025); se tratan como la misma carrera.",
     "Contador Público Nacional": "En 2024 aparece como «Contador Público»; se trata como la misma carrera.",
     "Profesorado en Ciencias Biológicas": "Hasta 2003 se llamaba así; desde 2004 aparece «Profesorado en Biología». NO se unificaron: confirmar.",
@@ -227,6 +232,24 @@ CONTINUIDAD_A_CONFIRMAR = {
     "Ciclo de Complementación Curricular (carrera no indicada)": "En 2021 el anuario no dice de qué carrera es el ciclo (probablemente Notariado, que aparece con ese nombre desde 2022). Confirmar.",
     "Licenciatura en Gestión Educativa (Ciclo de Complementación)": "Aparece desde 2024, cuando deja de figurar «Licenciatura en Gestión Educativa»; NO se unificaron: confirmar.",
     "Licenciatura en Tecnología": "Aparece 2010-2017 junto a «Licenciatura en Tecnología Educativa»; NO se unificaron: confirmar.",
+}
+
+
+# Filas que el anuario imprime DOS VECES en el mismo año con distinto plan (una sin ingresantes).
+# Para que (año, carrera_id, sexo) sea único, la fila del plan viejo recibe su propio id.
+# (año, unidad, nombre tal cual está impreso) -> nombre de la carrera en el catálogo
+_VARIANTES = {
+    (2016, "ARQ", "Licenciado en Arqueología"): "Licenciatura en Arqueología (plan anterior a 2014)",
+    (2025, "EXA", "Licenciado en Química - Plan 2011"): "Licenciatura en Química (Plan 2011)",
+    (2025, "EXA", "Técnico Químico Universitario"): "Técnico Químico Universitario (plan anterior)",
+    (2024, "ECO", "Contador Público Nacional"): "Contador Público Nacional (plan anterior)",
+}
+# nombre de la variante -> nombre de la carrera principal (para agrupar planes)
+PRINCIPAL = {
+    "Licenciatura en Arqueología (plan anterior a 2014)": "Licenciatura en Arqueología",
+    "Licenciatura en Química (Plan 2011)": "Licenciatura en Química",
+    "Técnico Químico Universitario (plan anterior)": "Técnico Químico Universitario",
+    "Contador Público Nacional (plan anterior)": "Contador Público Nacional",
 }
 
 
@@ -240,10 +263,14 @@ def construir():
                              "continuidad_a_confirmar": CONTINUIDAD_A_CONFIRMAR.get(nombre, "")})
             for k in claves:
                 indice[(unidad, k)] = cid
+    por_nombre = {c["nombre"]: c["carrera_id"] for c in carreras}
+    for c in carreras:
+        c["carrera_principal_id"] = por_nombre[PRINCIPAL[c["nombre"]]] if c["nombre"] in PRINCIPAL else c["carrera_id"]
     return carreras, indice
 
 
 _CARRERAS_LISTA, _INDICE = construir()
+_ID_POR_NOMBRE = {c["nombre"]: c["carrera_id"] for c in _CARRERAS_LISTA}
 
 
 # Nombres que el anuario imprime en blanco o cortados; la carrera se deduce porque el Total del
@@ -257,6 +284,9 @@ _INFERIDOS = {
 
 def carrera_id(nombre, unidad, umbral=0.80, anio=None):
     """(carrera_id, metodo, parecido). metodo: 'exacto', 'aproximado', 'inferido' o 'sin_asignar'."""
+    var = _VARIANTES.get((anio, unidad, str(nombre).strip()))
+    if var:
+        return _ID_POR_NOMBRE[var], "exacto", 1.0
     inf = _INFERIDOS.get((anio, unidad, str(nombre).strip()))
     if inf:
         return _INDICE[inf], "inferido", 1.0
