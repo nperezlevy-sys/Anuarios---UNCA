@@ -3,7 +3,8 @@ data/raw/
 __pycache__/
 *.pyc
 *.pdf
-data/interim/ocr/
-data/interim/vistas/*.zip
 *.zip
+data/interim/ocr/
 data/interim/vistas/
+*.viejo
+*.viejo2

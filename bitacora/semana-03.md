@@ -3,7 +3,7 @@
 **Proyecto:** Anuarios de Estadísticas Universitarias de la UNCa → conjunto de datos abierto
 **Semana:** 3 (aprox. 23 al 28 de noviembre de 2026) – *[confirmar fechas]*
 **Horas dedicadas:** *[completar]*
-**Etapas del plan que corresponden:** Etapa 3 (serie histórica: cierre del OCR 2001–2008) y Etapa 4 (modelo de datos, catálogos y controles de calidad)
+**Etapas del plan que corresponden:** Etapa 3 (serie histórica: cierre del OCR 2001–2008) y comienzo de la etapa de modelo de datos y calidad *[confirmar numeración con el plan]*
 
 > Borrador preparado a partir del trabajo realizado. Revisar fechas, horas y cualquier detalle antes de entregarlo.
 
@@ -62,6 +62,8 @@ Terminar la lectura de las ediciones escaneadas (2008 a 2001), unificar las 25 e
 - Filas con rótulo repetido en Económicas 2023–2025: ¿se asignan a Administración Pública (decisión actual) o se dejan con el nombre impreso?
 - Continuidad de carreras entre nombres (lista en `continuidad_a_confirmar`): Abogado/Abogacía, Arquitecto/Arquitectura, Contador Público, Obstetra, Profesorado en Ciencias Biológicas/Biología, Licenciatura en Tecnología.
 
+> Estas consultas no tendrán respuesta antes de la entrega. Quedan registradas como pendientes en el informe de calidad (sección 6).
+
 ## Próximos pasos
 
-Semana 4: consultas con DuckDB sobre el Parquet y tablero con la serie histórica; informe de calidad; informe final y material para el portfolio.
+Semana 4: consultas con DuckDB sobre el Parquet y tablero con la serie histórica (ya hecho: `docs/index.html`, un solo archivo que se abre en el navegador); informe de calidad (`docs/informe_calidad.md`); informe final y material para el portfolio.
