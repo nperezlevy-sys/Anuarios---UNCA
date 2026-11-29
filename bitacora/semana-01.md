@@ -1,8 +1,8 @@
 # Bitácora de la práctica – Semana 1
 
 **Proyecto:** Anuarios de Estadísticas Universitarias de la UNCa → conjunto de datos abierto
-**Semana:** 1 (aprox. 9 al 13 de noviembre de 2026) – *[confirmar fechas]*
-**Horas dedicadas:** *[completar]*
+**Semana:** 1 (9 al 15 de noviembre de 2026)
+**Horas dedicadas:** 24 (de un total de 60 en las 3 semanas de la práctica)
 **Etapas del plan que corresponden:** Etapa 1 (Inducción y relevamiento) y comienzo de la Etapa 2 (Extracción piloto)
 
 ## Objetivo de la semana

@@ -1,11 +1,9 @@
 # Bitácora de la práctica – Semana 2
 
 **Proyecto:** Anuarios de Estadísticas Universitarias de la UNCa → conjunto de datos abierto
-**Semana:** 2 (aprox. 16 al 20 de noviembre de 2026) – *[confirmar fechas]*
-**Horas dedicadas:** *[completar]*
+**Semana:** 2 (16 al 22 de noviembre de 2026)
+**Horas dedicadas:** 24 (de un total de 60 en las 3 semanas de la práctica)
 **Etapas del plan que corresponden:** Etapa 2 (cierre del piloto 2024–2025) y Etapa 3 (serie histórica)
-
-> Borrador preparado a partir del trabajo realizado. Revisar fechas, horas y cualquier detalle antes de entregarlo.
 
 ## Objetivo de la semana
 

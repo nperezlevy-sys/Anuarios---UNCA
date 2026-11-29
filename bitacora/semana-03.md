@@ -1,11 +1,9 @@
 # Bitácora de la práctica – Semana 3
 
 **Proyecto:** Anuarios de Estadísticas Universitarias de la UNCa → conjunto de datos abierto
-**Semana:** 3 (aprox. 23 al 28 de noviembre de 2026) – *[confirmar fechas]*
-**Horas dedicadas:** *[completar]*
-**Etapas del plan que corresponden:** Etapa 3 (serie histórica: cierre del OCR 2001–2008) y comienzo de la etapa de modelo de datos y calidad *[confirmar numeración con el plan]*
-
-> Borrador preparado a partir del trabajo realizado. Revisar fechas, horas y cualquier detalle antes de entregarlo.
+**Semana:** 3 (23 al 29 de noviembre de 2026; fecha de finalización: 29/11/2026)
+**Horas dedicadas:** 12 (de un total de 60 en las 3 semanas de la práctica)
+**Etapas del plan que corresponden:** Etapa 3 (serie histórica: cierre del OCR 2001–2008), Etapa 4 (modelado y almacenamiento), Etapa 5 (calidad y documentación) y comienzo de la Etapa 6 (tablero e informe final)
 
 ## Objetivo de la semana
 
@@ -66,4 +64,4 @@ Terminar la lectura de las ediciones escaneadas (2008 a 2001), unificar las 25 e
 
 ## Próximos pasos
 
-Semana 4: consultas con DuckDB sobre el Parquet y tablero con la serie histórica (ya hecho: `docs/index.html`, un solo archivo que se abre en el navegador); informe de calidad (`docs/informe_calidad.md`); informe final y material para el portfolio.
+Cierre de la práctica (29/11): consultas con DuckDB y tablero con la serie histórica (hechos: `docs/index.html`, publicado con GitHub Pages), informe de calidad (`docs/informe_calidad.md`), informe final y ficha de portafolio. Quedan registradas como pendientes las consultas a los tutores (planillas originales de 2001–2013, rótulo «Egresados» hasta 2009 y continuidad de carreras).
