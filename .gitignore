@@ -4,4 +4,4 @@ __pycache__/
 *.pyc
 *.pdf
 data/interim/ocr/
-data/interim/vistas/
+data/interim/vistas/*.zip
