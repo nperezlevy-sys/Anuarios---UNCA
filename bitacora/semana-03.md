@@ -60,7 +60,6 @@ Terminar la lectura de las ediciones escaneadas (2008 a 2001), unificar las 25 e
 - Filas con rótulo repetido en Económicas 2023–2025: ¿se asignan a Administración Pública (decisión actual) o se dejan con el nombre impreso?
 - Continuidad de carreras entre nombres (lista en `continuidad_a_confirmar`): Abogado/Abogacía, Arquitecto/Arquitectura, Contador Público, Obstetra, Profesorado en Ciencias Biológicas/Biología, Licenciatura en Tecnología.
 
-> Estas consultas no tendrán respuesta antes de la entrega. Quedan registradas como pendientes en el informe de calidad (sección 6).
 
 ## Próximos pasos
 
