@@ -1,0 +1,69 @@
+CELDAS QUE EL OCR NO PUDO LEER
+p.11: no pude leer la celda alumnos de 'Unidades Académicas'
+p.11: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
+p.11: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.11: descarté 2 fila(s) con números antes del primer bloque: ['Cuadro Universidad Nacional de', 'Unidades Académicas']
+p.14: no pude leer la celda reinscriptos de 'Cuadro 1.1 Escuela de Arqueología - Alum'
+p.14: no pude leer la celda egresados de 'Cuadro 1.1 Escuela de Arqueología - Alum'
+p.14: no pude leer la celda alumnos de 'Carreras'
+p.14: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.14: no pude leer la celda reinscriptos de 'Carreras'
+p.14: no pude leer la celda no_reinscriptos de 'Carreras'
+p.14: no pude leer la celda egresados de 'Carreras'
+p.14: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.1 Escuela de Arqueolo']
+p.17: no pude leer la celda alumnos de 'carreras'
+p.17: no pude leer la celda nuevos_inscriptos de 'carreras'
+p.17: no pude leer la celda reinscriptos de 'carreras'
+p.17: no pude leer la celda no_reinscriptos de 'carreras'
+p.17: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.4. Facultad de Cs. Ex']
+p.19: no pude leer la celda alumnos de 'e Carreras'
+p.19: no pude leer la celda nuevos_inscriptos de 'e Carreras'
+p.19: no pude leer la celda reinscriptos de 'e Carreras'
+p.19: no pude leer la celda no_reinscriptos de 'e Carreras'
+p.19: no pude leer la celda no_reinscriptos de 'Técnico en Tecnología Educativa'
+p.19: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.4. Facultad de Cs. Ex']
+p.20: no pude leer la celda alumnos de 'Carreras'
+p.20: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.20: no pude leer la celda reinscriptos de 'Carreras'
+p.20: no pude leer la celda no_reinscriptos de 'Carreras'
+p.20: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.5 Facultad de Ciencia']
+p.22: no pude leer la celda egresados de 'Cuadro 1.7 Facultad de Humanidades - Alu'
+p.22: no pude leer la celda alumnos de 'Carreras'
+p.22: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.22: no pude leer la celda reinscriptos de 'Carreras'
+p.22: no pude leer la celda no_reinscriptos de 'Carreras'
+p.22: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.23: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.23: no pude leer la celda reinscriptos de 'Carreras'
+p.23: no pude leer la celda no_reinscriptos de 'Carreras'
+p.23: no pude leer la celda egresados de 'Carreras'
+p.23: no pude leer la celda nuevos_inscriptos de 'Fuente Secretaría de Planeamiento - U N '
+p.23: no pude leer la celda reinscriptos de 'Fuente Secretaría de Planeamiento - U N '
+p.23: no pude leer la celda no_reinscriptos de 'Fuente Secretaría de Planeamiento - U N '
+p.23: no pude leer la celda egresados de 'Fuente Secretaría de Planeamiento - U N '
+p.23: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.24: no pude leer la celda alumnos de 'Carreras —'
+p.24: no pude leer la celda nuevos_inscriptos de 'Carreras —'
+p.24: no pude leer la celda reinscriptos de 'Carreras —'
+p.24: no pude leer la celda egresados de 'Carreras —'
+p.24: no pude leer la celda no_reinscriptos de 'Profusor en Inglés'
+p.24: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.25: no pude leer la celda nuevos_inscriptos de 'Cuadro 1.8 Facultad de Tecnología y Cs, '
+p.25: no pude leer la celda alumnos de 'Carreras'
+p.25: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.25: no pude leer la celda reinscriptos de 'Carreras'
+p.25: no pude leer la celda no_reinscriptos de 'Carreras'
+p.25: no pude leer la celda egresados de 'Carreras'
+p.25: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.8 Facultad de Tecnolo']
+
+PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)
+Suma != total en ('1.7', 'Facultad de Humanldades', 'Femenino'): diferencia 200
+M + F != Total en 1 Universidad Nacional de Catamarca: 1
+M + F != Total en 1.7 Facultad de Humanldades: 292
+Fila incoherente: 1 Masculino TOTAL
+Fila incoherente: 1 Masculino ESCUELA DE ARQUEOLOGÍA
+Fila incoherente: 1.1 Masculino TOTAL
+Fila incoherente: 1.1 Masculino Licenciatura en Arqueología
+Fila incoherente: 1.1 Femenino TOTAL
+Fila incoherente: 1.1 Femenino ¡Licenciatura en Arqueología
+Fila incoherente: 1.7 Femenino TOTAL

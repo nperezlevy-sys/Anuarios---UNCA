@@ -1,0 +1,226 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,no_reinscriptos,egresados,fila_id
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,TOTAL,True,11469,4112,,,7357,3182,373,p7-T0
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,1162,450,,,712,335,16,p7-T1
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE CIENCIAS DE LA SALUD,False,1189,496,,,693,203,40,p7-T2
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE.HUMANIDADES,False,2528,885,,,1643,728,246,p7-T3
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,2312,1187,,,1125,671,33,p7-T4
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINIST,False,1730,414,,,1316,492,6,p7-T5
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE CIENCIAS AGRARIAS,False,447,133,,,314,69,25,p7-T6
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,ESCUELA DE ARQUEOLOGIA,False,90,33,,,57,28,0,p7-T7
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Total,FACULTAD DE DERECHO,False,2011,514,,,1497,656,7,p7-T8
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,TOTAL,True,4935,1868,,,3067,1589,81,p7-M0
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,809,326,,,483,241,7,p7-M1
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,358,194,,,164,63,9,p7-M2
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE HUMANIDADES,False,618,203,,,415,182,37,p7-M3
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACUL: AD DE vIENCIAS EXACTAS Y NATURALES,False,1107,617,,,490,328,11,p7-M4
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINIST,False,839,212,,,627,230,1,p7-M5
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,291,80,,,211,32,13,p7-M6
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,ESCUELA DE ARQUEOLOGIA,False,53,19,,,34,17,0,p7-M7
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Masculino,FACULTAD DE DERECHO,False,860,217,,,643,496,3,p7-M8
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,TOTAL,True,6534,2244,,,4290,1593,292,p7-F0
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,353,124,,,229,94,9,p7-F1
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,831,302,,,529,140,31,p7-F2
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE HUMANIDADES,False,1910,682,,,1228,546,209,p7-F3
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1205,570,,,635,343,22,p7-F4
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINIST,False,891,202,,,689,262,5,p7-F5
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,156,53,,,103,37,12,p7-F6
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,ESCUELA DE ARQUEOLOGIA,False,37,14,,,23,11,0,p7-F7
+2001,7,1,"Universidad Nacional de Catamarca^ Alumnos, Nuevos Inscnplos, Reinscriptos y Egresados de Ofertas de Grado, por Unidad Academica y G6nero",Femenino,FACULTAD DE DERECHO,False,1151,297,,,854,160,4,p7-F8
+2001,10,1.1,Escuela de Arqueología,Total,TOTAL,True,90,33,,,57,28,0,p10-T0
+2001,10,1.1,Escuela de Arqueología,Total,Licenciado en Arqueologia,False,90,33,,,57,28,0,p10-T1
+2001,10,1.1,Escuela de Arqueología,Masculino,TOTAL,True,53,19,,,34,17,0,p10-M0
+2001,10,1.1,Escuela de Arqueología,Masculino,+ Licenciado en Arqueología,False,53,19,,,34,17,0,p10-M1
+2001,10,1.1,Escuela de Arqueología,Femenino,TOTAL,True,37,14,,,23,11,0,p10-F0
+2001,10,1.1,Escuela de Arqueología,Femenino,Licenciado en Arqueología,False,37,14,,,23,11,0,p10-F1
+2001,11,1.2,Facultad de Ciencias Agrarias,Total,TOTAL,True,447,133,,,314,69,25,p11-T0
+2001,11,1.2,Facultad de Ciencias Agrarias,Total,Técnico en Parques y Jardines,False,101,43,,,58,25,22,p11-T1
+2001,11,1.2,Facultad de Ciencias Agrarias,Total,Ingeniero Agrónomo,False,346,90,,,256,44,3,p11-T2
+2001,11,1.2,Facultad de Ciencias Agrarias,Total,Técnico en Emprendimientos Comunitarios Rurales,False,0,0,,,0,0,0,p11-T3
+2001,11,1.2,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,291,80,,,211,32,13,p11-M0
+2001,11,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico en Parques y Jardines,False,49,18,,,31,4,11,p11-M1
+2001,11,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniero Agrónomo,False,242,62,,,180,28,2,p11-M2
+2001,11,1.2,Facultad de Ciencias Agrarias,Masculino,Técnico en Emprendimientos Comunitarios Rurales,False,0,0,,,0,0,0,p11-M3
+2001,11,1.2,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,156,53,,,103,37,12,p11-F0
+2001,11,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico en Parques y Jardines,False,52,25,,,27,21,11,p11-F1
+2001,11,1.2,Facultad de Ciencias Agrarias,Femenino,Ingeniero Agrónomo,False,104,28,,,76,16,1,p11-F2
+2001,11,1.2,Facultad de Ciencias Agrarias,Femenino,Técnico en Emprendimientos Comunitarios Rurales,False,0,0,,,0,0,0,p11-F3
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Total,TOTAL,True,1730,414,,,1316,492,6,p12-T0
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Total,Contador Publico Nacional,False,1540,333,,,1207,435,4,p12-T1
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Total,Técnico en Administración Pública,False,50,0,,,50,11,0,p12-T2
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Total,Licenciado en Administración Ñ,False,140,81,,,59,46,2,p12-T3
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Masculino,TOTAL,True,839,212,,,627,230,1,p12-M0
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Masculino,Contador Publico Nacional,False,742,163,,,579,207,1,p12-M1
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Masculino,Técnico en Administración Pública,False,17,0,,,17,11,0,p12-M2
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Masculino,Licenciado en Administración,False,80,49,,,31,12,0,p12-M3
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Femenino,TOTAL,True,891,202,,,689,262,5,p12-F0
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Femenino,Contador Publico Nacional,False,798,170,,,628,228,3,p12-F1
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Femenino,Técnico en Administración Pública,False,33,0,,,33,0,0,p12-F2
+2001,12,1.3,Facultadde Clencias Econdmicas y Admintstraclon,Femenino,Licenciado en Administración,False,60,32,,,28,34,2,p12-F3
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,TOTAL,True,2312,1187,,,1125,697,33,p13-T0
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,— Profesor en Química,False,69,23,,,46,7,1,p13-T1
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Profesor en Ciencias Biológicas,False,183,82,,,101,42,6,p13-T2
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Licenciado en Ciencias Biológicas,False,99,58,,,41,40,2,p13-T3
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Licenciado en Matemática,False,182,86,,,96,25,4,p13-T4
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Profesor en Matemática,False,152,54,,,98,51,8,p13-T5
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Técnico Estadiudcas,False,1,0,,,1,0,0,p13-T6
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Técnico en Informática,False,664,323,,,341,283,0,p13-T7
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Técnico Químico Universitario,False,74,36,,,38,41,4,p13-T8
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Licenciado en Física,False,28,9,,,19,6,0,p13-T9
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Profesor de Fisica,False,26,7,,,19,16,0,p13-T10
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Licenciado en Química,False,66,20,,,46,17,5,p13-T11
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Profesor en Computación,False,564,313,,,251,142,3,p13-T12
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Técnico en Laboratorio de Biología,False,49,21,,,28,27,0,p13-T13
+2001,13,1.4,Facultad de Cienctas £:xactas y Naturaias,Total,Profesor en Tecnología,False,155,155,,,0,0,0,p13-T14
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,TOTAL,True,1107,617,,,490,328,11,p14-M0
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor en Química,False,14,10,,,4,4,1,p14-M1
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor en Ciencias Biológicas,False,45,19,,,26,10,2,p14-M2
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Licenciado en Ciencias Biológicas,False,23,14,,,9,12,0,p14-M3
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Licenciado en Matemática,False,52,30,,,22,23,0,p14-M4
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor en Matemática,False,60,25,,,35,16,4,p14-M5
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Técnico en Estadisticas,False,0,0,,,0,0,0,p14-M6
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Técnico en informática,False,398,199,,,199,138,0,p14-M7
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Técnico Químico Universitario,False,28,15,,,13,23,1,p14-M8
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Licenciado en Fisica,False,19,8,,,11,4,0,p14-M9
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor de Física,False,16,4,,,12,11,0,p14-M10
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Licenciado en Quimica,False,23,10,,,13,1,1,p14-M11
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor en Computación,False,326,190,,,136,85,2,p14-M12
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,¡Técnico en Laboratorio de Biología,False,14,4,,,10,1,0,p14-M13
+2001,14,1.4,Facultad de Cienctas £:xactas y Naturaias,Masculino,Profesor en Tecnología Ñ,False,89,89,,,0,0,0,p14-M14
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,TOTAL,True,1205,570,,,635,343,22,p15-F0
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor en Química,False,55,13,,,42,3,0,p15-F1
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor en Ciencias Biológicas,False,138,63,,,75,32,4,p15-F2
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Licenciado en Ciencias Biológicas,False,76,44,,,32,2,2,p15-F3
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Licenciado en Matemática,False,130,56,,,74,2,4,p15-F4
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor en Matemática,False,92,29,,,63,35,4,p15-F5
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Técnico en Estadisticas,False,1,0,,,1,0,0,p15-F6
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Técnito en informática,False,266,124,,,142,145,0,p15-F7
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Técnico Quimico Universitario,False,46,21,,,25,18,3,p15-F8
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Licenciado en Fisica,False,9,1,,,8,2,0,p15-F9
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor de Fisica,False,10,3,,,7,5,0,p15-F10
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Licenciado en Química,False,43,10,,,33,16,4,p15-F11
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor en Computación,False,238,123,,,115,57,1,p15-F12
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Técnico en Laboratorio de Biologia,False,35,17,,,18,26,0,p15-F13
+2001,15,1.4,Facultad de Cienctas £:xactas y Naturaias,Femenino,Profesor en Tecnología,False,66,66,,,0,0,0,p15-F14
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,TOTAL,True,1189,496,,,693,203,40,p16-T0
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Técnico en instrumentación Quirúrgica,False,1,0,,,1,0,2,p16-T1
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Entermera/o Universitarialo,False,0,0,,,0,0,0,p16-T2
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Licenciado en Educación Física,False,217,120,,,97,28,9,p16-T3
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Educador Sanitario,False,0,0,,,0,0,0,p16-T4
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Licenciado en Enfermería,False,282,115,,,167,41,14,p16-T5
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Licenciado en Bromatología,False,211,81,,,130,38,13,p16-T6
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Técnico en Inspección Bromatológica,False,264,180,,,84,39,2,p16-T7
+2001,16,1.5,Facudad de Ctencias de la Salad,Total,Obstetricia,False,214,0,,,214,57,0,p16-T8
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,TOTAL,True,358,194,,,164,63,9,p16-M0
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Técnico en Instrumentación Quirúrgica,False,1,0,,,1,0,0,p16-M1
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Enfermera/o Universitaria/o,False,0,0,,,0,0,0,p16-M2
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Licenciado en Educación Fisica,False,136,76,,,60,4,3,p16-M3
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Educador Sanitario,False,0,0,,,0,0,0,p16-M4
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Licenciado en Enfermeria,False,50,16,,,34,10,3,p16-M5
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,Licenciado en Bromatología,False,54,21,,,33,36,2,p16-M6
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,"""Técnico en inspección Bromatológica",False,117,81,,,36,13,1,p16-M7
+2001,16,1.5,Facudad de Ctencias de la Salad,Masculino,' Obstetricia,False,0,0,,,0,0,0,p16-M8
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,TOTAL,True,831,302,,,529,140,31,p16-F0
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Técnico en Instrumentación Quirúrgica,False,0,0,,,0,0,2,p16-F1
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Enfermera/o Universitaria/o,False,0,0,,,0,0,0,p16-F2
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Licenciado en Educación Fisica,False,81,44,,,37,24,6,p16-F3
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Educador Sanitario,False,0,0,,,0,0,0,p16-F4
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Licenciado en Enfermería,False,232,99,,,133,31,11,p16-F5
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Licenciado en Bromatología,False,157,60,,,97,2,11,p16-F6
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Técnico en Inspección Bromatológica,False,147,99,,,48,26,1,p16-F7
+2001,16,1.5,Facudad de Ctencias de la Salad,Femenino,Obstetricia,False,214,0,,,214,57,0,p16-F8
+2001,17,1.6,FacuHad de Derecho,Total,TOTAL,True,2011,514,,,1497,656,7,p17-T0
+2001,17,1.6,FacuHad de Derecho,Total,Ñ Abogado,False,2011,514,,,1497,656,7,p17-T1
+2001,17,1.6,FacuHad de Derecho,Masculino,TOTAL,True,860,217,,,643,496,3,p17-M0
+2001,17,1.6,FacuHad de Derecho,Masculino,Abogado EN,False,860,217,,,643,496,3,p17-M1
+2001,17,1.6,FacuHad de Derecho,Femenino,TOTAL,True,1151,297,,,854,160,4,p17-F0
+2001,17,1.6,FacuHad de Derecho,Femenino,Abogado,False,1151,297,,,854,160,4,p17-F1
+2001,18,1.7,Facultad de Humanidades,Total,TOTAL,True,2528,885,,,1643,728,246,p18-T0
+2001,18,1.7,Facultad de Humanidades,Total,Profesor en Geografía,False,170,45,,,125,56,5,p18-T1
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Geografía,False,90,43,,,47,15,8,p18-T2
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Filosofía y Ciencias de la Educación,False,268,96,,,172,71,9,p18-T3
+2001,18,1.7,Facultad de Humanidades,Total,Licenciado en Ciencias de la Educación,False,380,147,,,233,97,11,p18-T4
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Filosofia,False,43,9,,,34,2,1,p18-T5
+2001,18,1.7,Facultad de Humanidades,Total,¡Profesor en Inglés,False,340,151,,,189,84,1,p18-T6
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Inglés,False,46,12,,,34,6,0,p18-T7
+2001,18,1.7,Facultad de Humanidades,Total,Traductorado Público Nacional en Inglés,False,109,44,,,65,78,2,p18-T8
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Francés,False,19,4,,,15,10,0,p18-T9
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Francés,False,22,16,,,6,5,5,p18-T10
+2001,18,1.7,Facultad de Humanidades,Total,Traductórado Público Nacional en Francés,False,7,3,,,4,10,0,p18-T11
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Letras,False,197,51,,,146,36,3,p18-T12
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Letras,False,39,17,,,22,43,3,p18-T13
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Historia,False,238,82,,,156,55,4,p18-T14
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Historia,False,93,31,,,62,15,4,p18-T15
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Trabajo Social,False,443,134,,,309,136,82,p18-T16
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado para Nivel Inicial,False,6,0,,,6,0,21,p18-T17
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Educación General Básica,False,4,0,,,4,9,47,p18-T18
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado en Educación Primaria para Adulto,False,7,0,,,7,0,6,p18-T19
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado Enseñanza Primaria,False,7,0,,,7,0,8,p18-T20
+2001,18,1.7,Facultad de Humanidades,Total,Profesorado Enseñanza Pre-Primaria,False,0,0,,,0,0,2,p18-T21
+2001,18,1.7,Facultad de Humanidades,Total,Licenciatura en Comunicación Social,False,0,0,,,0,0,24,p18-T22
+2001,19,1.7,Facultad de Humanidades,Masculino,TOTAL,True,618,203,,,415,182,37,p19-M0
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesor en Geografía,False,77,16,,,61,28,2,p19-M1
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Geografía,False,35,16,,,19,0,1,p19-M2
+2001,19,1.7,Facultad de Humanidades,Masculino,¿Profesorado en Filosofia y Ciencias de ta Educación,False,61,21,,,40,30,3,p19-M3
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciado en Ciencias de la Educación,False,54,20,,,34,15,0,p19-M4
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Fitosofía,False,18,3,,,15,2,1,p19-M5
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesor en Inglés,False,66,30,,,36,20,0,p19-M6
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Inglés,False,9,2,,,7,0,0,p19-M7
+2001,19,1.7,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Inglés,False,29,16,,,13,23,1,p19-M8
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Francés,False,1,1,,,0,1,0,p19-M9
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Francés,False,1,1,,,0,0,0,p19-M10
+2001,19,1.7,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Francés,False,0,0,,,0,0,0,p19-M11
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Letras,False,37,11,,,26,11,1,p19-M12
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Letras,False,8,2,,,6,7,2,p19-M13
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Historia,False,117,37,,,80,19,0,p19-M14
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Historia,False,51,16,,,35,4,1,p19-M15
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Trabajo Social,False,49,11,,,38,21,4,p19-M16
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado para Nivel Inicial,False,0,0,,,0,0,0,p19-M17
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Educación General Básica,False,0,0,,,0,1,9,p19-M18
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Educación Primaria para Adulto,False,2,0,,,2,0,1,p19-M19
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado Enseñanza Primaria,False,3,0,,,3,0,2,p19-M20
+2001,19,1.7,Facultad de Humanidades,Masculino,Profesorado Enseñanza Pre-Primaria,False,0,0,,,0,0,0,p19-M21
+2001,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Comunicación Social,False,0,0,,,0,0,9,p19-M22
+2001,20,1.7,Facultad de Humanidades,Femenino,TOTAL,True,1910,682,,,1228,546,209,p20-F0
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesor en Geografía,False,93,29,,,64,28,3,p20-F1
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Geografía,False,55,27,,,28,15,7,p20-F2
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Filosofía y Ciencias de la Educación,False,207,75,,,132,41,6,p20-F3
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciado en Ciencias de la Educación,False,326,127,,,199,82,11,p20-F4
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Filosofía,False,25,6,,,19,0,0,p20-F5
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesor en Inglés,False,274,121,,,153,64,1,p20-F6
+2001,20,1.7,Facultad de Humanidades,Femenino,licenciatura en Inglés,False,37,10,,,27,6,0,p20-F7
+2001,20,1.7,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Inglés,False,80,28,,,52,55,1,p20-F8
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Francés,False,18,3,,,15,9,0,p20-F9
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Francés,False,21,15,,,6,5,5,p20-F10
+2001,20,1.7,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Francés,False,7,3,,,4,10,0,p20-F11
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Letras,False,160,40,,,120,25,2,p20-F12
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Letras,False,31,15,,,16,36,1,p20-F13
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Historia,False,121,45,,,76,36,4,p20-F14
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Historia,False,42,15,,,27,11,3,p20-F15
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Trabajo Social,False,394,123,,,271,115,78,p20-F16
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado para Nivel Inicial,False,6,0,,,6,0,21,p20-F17
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Educación General Básica,False,4,0,,,4,8,38,p20-F18
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Educación Primaria para Adulto,False,5,0,,,5,0,5,p20-F19
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado Enseñanza Primaria,False,4,0,,,4,0,6,p20-F20
+2001,20,1.7,Facultad de Humanidades,Femenino,Profesorado Enseñanza Pre-Primaria,False,0,0,,,0,0,2,p20-F21
+2001,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Comunicación Social Ñ,False,0,0,,,0,0,15,p20-F22
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,TOTAL,True,1162,450,,,712,335,16,p21-T0
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,ingeniero en Minas,False,68,17,,,51,10,1,p21-T1
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,Licenciado en Sistemas de Información,False,686,248,,,438,214,10,p21-T2
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,Licenciado en Geologia,False,49,13,,,36,1,0,p21-T3
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,ingeniero Agrimensor,False,131,23,,,108,23,5,p21-T4
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,Ingeniero Civil,False,110,76,,,34,29,0,p21-T5
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Total,Ingeniero Electronico,False,118,73,,,45,58,0,p21-T6
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,TOTAL,True,809,326,,,483,241,7,p21-M0
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,ingeniero en Minas,False,50,11,,,39,9,1,p21-M1
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,Licenciado en Sistemas de Información,False,434,165,,,269,131,3,p21-M2
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,Licenciado en Geología,False,27,7,,,20,1,0,p21-M3
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,Ingerero Agrimensor,False,103,17,,,86,18,3,p21-M4
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,Ingeniero Civil,False,84,60,,,24,28,0,p21-M5
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Masculino,ingeniero Electronico,False,111,66,,,45,54,0,p21-M6
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,TOTAL,True,353,124,,,229,94,9,p21-F0
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,Ingeniero en Minas,False,18,6,,,12,1,0,p21-F1
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,Licenciado en Sistemas de Información,False,252,83,,,169,83,7,p21-F2
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,Licenciado en Geologla,False,22,6,,,16,0,0,p21-F3
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,Ingeniero Agrimensor,False,28,6,,,22,5,2,p21-F4
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,Ingernero Civil,False,26,16,,,10,1,0,p21-F5
+2001,21,1.8,Facultaddo Taenologla y Clonclas Aplicadaa,Femenino,ingeniero Electrónico,False,7,7,,,0,4,0,p21-F6

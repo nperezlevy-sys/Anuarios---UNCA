@@ -30,7 +30,7 @@ def calcular_discrepancias(t):
     # a) suma de las carreras = TOTAL de la unidad (por sexo)
     s = car.groupby(["anio", "unidad_id", "sexo"])[V].sum(min_count=1)
     u = uni.groupby(["anio", "unidad_id", "sexo"])[V].sum(min_count=1)
-    j = s.join(u, lsuffix="_c", rsuffix="_u", how="outer")
+    j = s.join(u, suffixes=("_c", "_u"), how="outer")
     for v in V:
         d = j[v + "_c"] - j[v + "_u"]
         for (anio, unidad, sexo), _ in d[d.notna() & (d != 0)].items():
@@ -56,7 +56,7 @@ def calcular_discrepancias(t):
 
     # c) fila de la unidad en el Cuadro 1 = TOTAL de la unidad en su propio cuadro
     a = c1.groupby(["anio", "unidad_id", "sexo"])[V].sum(min_count=1)
-    jj = a.join(u, lsuffix="_c1", rsuffix="_cu", how="outer")
+    jj = a.join(u, suffixes=("_c1", "_cu"), how="outer")
     for v in V:
         d = jj[v + "_c1"] - jj[v + "_cu"]
         for (anio, unidad, sexo), _ in d[d.notna() & (d != 0)].items():
@@ -66,7 +66,7 @@ def calcular_discrepancias(t):
     # d) suma de las unidades del Cuadro 1 = total de la universidad
     su = c1.groupby(["anio", "sexo"])[V].sum(min_count=1)
     un = t[t.nivel == "universidad"].groupby(["anio", "sexo"])[V].sum(min_count=1)
-    j4 = su.join(un, lsuffix="_s", rsuffix="_u")
+    j4 = su.join(un, suffixes=("_s", "_u"))
     for v in V:
         d = j4[v + "_s"] - j4[v + "_u"]
         for (anio, sexo), _ in d[d.notna() & (d != 0)].items():

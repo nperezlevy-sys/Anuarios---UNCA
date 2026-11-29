@@ -1,0 +1,3 @@
+anio,pagina,cuadro,sexo,nombre,columna,leido,corregido,motivo
+2007,21,1.8,Masculino,TOTAL,reinscriptos,37,537,"arregla 3 controles (Total = M + F, sumas y Alumnos = Nuevos + Reinscriptos)"
+2007,21,1.8,Femenino,ingeniería Agrimensor,no_reinscriptos,4,1,"arregla 2 controles (Total = M + F, sumas y Alumnos = Nuevos + Reinscriptos)"

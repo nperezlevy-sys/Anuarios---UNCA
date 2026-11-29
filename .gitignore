@@ -6,3 +6,4 @@ __pycache__/
 data/interim/ocr/
 data/interim/vistas/*.zip
 *.zip
+data/interim/vistas/

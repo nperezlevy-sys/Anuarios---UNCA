@@ -1,0 +1,73 @@
+CELDAS QUE EL OCR NO PUDO LEER
+p.9: no pude leer la celda alumnos de 'Unidades Académicas'
+p.9: no pude leer la celda nuevos_inscriptos de 'Unidades Académicas'
+p.9: no pude leer la celda reinscriptos de 'Unidades Académicas'
+p.9: no pude leer la celda no_reinscriptos de 'Unidades Académicas'
+p.9: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro Universidad Nacional de']
+p.11: no pude leer la celda alumnos de 'Carreras'
+p.11: no pude leer la celda reinscriptos de 'Carreras'
+p.11: no pude leer la celda no_reinscriptos de 'Carreras'
+p.11: no pude leer la celda egresados de 'Carreras'
+p.11: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.1 Escuela de Arqueolo']
+p.12: no pude leer la celda alumnos de 'Carreras'
+p.12: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.12: no pude leer la celda reinscriptos de 'Carreras'
+p.12: no pude leer la celda no_reinscriptos de 'Carreras'
+p.12: no pude leer la celda egresados de 'Carreras'
+p.12: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.2 Facultad de Ciencia']
+p.13: no pude leer la celda nuevos_inscriptos de 'Cuadro 1.3. Fac. de Cs. Económicas y de '
+p.13: no pude leer la celda no_reinscriptos de 'Cuadro 1.3. Fac. de Cs. Económicas y de '
+p.13: no pude leer la celda alumnos de 'Carreras'
+p.13: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.13: no pude leer la celda reinscriptos de 'Carreras'
+p.13: no pude leer la celda no_reinscriptos de 'Carreras'
+p.13: no pude leer la celda egresados de 'Carreras'
+p.13: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.3. Fac. de Cs. Económ']
+p.14: no pude leer la celda alumnos de 'Carreras'
+p.14: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.14: no pude leer la celda reinscriptos de 'Carreras'
+p.14: no pude leer la celda no_reinscriptos de 'Carreras'
+p.14: no pude leer la celda egresados de 'Carreras'
+p.14: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.4. Facultad de Cienci']
+p.16: no pude leer la celda alumnos de 'Carreras'
+p.16: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.16: no pude leer la celda reinscriptos de 'Carreras'
+p.16: no pude leer la celda no_reinscriptos de 'Carreras'
+p.16: no pude leer la celda egresados de 'Carreras'
+p.16: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.4. Facultad de Cienci']
+p.17: no pude leer la celda nuevos_inscriptos de 'Cuadro 1.5 Facultad de Ciencias de la Sa'
+p.17: no pude leer la celda reinscriptos de 'Cuadro 1.5 Facultad de Ciencias de la Sa'
+p.17: no pude leer la celda no_reinscriptos de 'Cuadro 1.5 Facultad de Ciencias de la Sa'
+p.17: no pude leer la celda alumnos de 'Carreras'
+p.17: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.17: no pude leer la celda reinscriptos de 'Carreras'
+p.17: no pude leer la celda no_reinscriptos de 'Carreras'
+p.17: no pude leer la celda egresados de 'Carreras'
+p.17: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.5 Facultad de Ciencia']
+p.19: no pude leer la celda alumnos de 'Carreras'
+p.19: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.19: no pude leer la celda reinscriptos de 'Carreras'
+p.19: no pude leer la celda no_reinscriptos de 'Carreras'
+p.19: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.20: no pude leer la celda alumnos de 'Carreras'
+p.20: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.20: no pude leer la celda reinscriptos de 'Carreras'
+p.20: no pude leer la celda no_reinscriptos de 'Carreras'
+p.20: no pude leer la celda egresados de 'Carreras'
+p.20: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.21: no pude leer la celda alumnos de 'Carreras'
+p.21: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.21: no pude leer la celda reinscriptos de 'Carreras'
+p.21: no pude leer la celda no_reinscriptos de 'Carreras'
+p.21: no pude leer la celda egresados de 'Carreras'
+p.21: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.7 Facultad de Humanid']
+p.22: no pude leer la celda alumnos de 'Cuadro 1.8 Facultad de Tecnología y Cs. '
+p.22: no pude leer la celda reinscriptos de 'Cuadro 1.8 Facultad de Tecnología y Cs. '
+p.22: no pude leer la celda no_reinscriptos de 'Cuadro 1.8 Facultad de Tecnología y Cs. '
+p.22: no pude leer la celda alumnos de 'Carreras'
+p.22: no pude leer la celda nuevos_inscriptos de 'Carreras'
+p.22: no pude leer la celda reinscriptos de 'Carreras'
+p.22: no pude leer la celda no_reinscriptos de 'Carreras'
+p.22: descarté 1 fila(s) con números antes del primer bloque: ['Cuadro 1.8 Facultad de Tecnolo']
+
+PROBLEMAS DE LOS CONTROLES (pueden ser errores de lectura o errores del propio anuario impreso, que se dejan como están)

@@ -1,0 +1,2 @@
+anio,pagina,cuadro,sexo,nombre,columna,leido,corregido,motivo
+2004,20,1.7,Masculino,TOTAL,nuevos_inscriptos,2231,231,"arregla 3 controles (Total = M + F, sumas y Alumnos = Nuevos + Reinscriptos)"

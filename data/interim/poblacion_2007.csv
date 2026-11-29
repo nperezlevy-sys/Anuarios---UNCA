@@ -1,0 +1,238 @@
+anio,pagina,cuadro,ambito,sexo,nombre,es_total,alumnos,nuevos_inscriptos,nuevos_primera_vez,nuevos_equivalencia,reinscriptos,no_reinscriptos,egresados,fila_id
+2007,8,1,Universidad Nacional de Catamarca,Total,TOTAL,True,11608,3268,,,8340,3733,436,p8-T0
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,920,167,,,753,208,28,p8-T1
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS DE LA SALUD,False,820,421,,,399,349,77,p8-T2
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE HUMANIDADES,False,3130,918,,,2212,668,94,p8-T3
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,3117,1105,,,2012,1378,100,p8-T4
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS ECONONICAS Y DE ADMINISTRACION,False,1516,244,,,1272,474,70,p8-T5
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE CIENCIAS AGRARIAS,False,531,89,,,442,104,39,p8-T6
+2007,8,1,Universidad Nacional de Catamarca,Total,ESCUELA DE ARQUEOLOGIA,False,75,18,,,57,28,3,p8-T7
+2007,8,1,Universidad Nacional de Catamarca,Total,FACULTAD DE DERECHO,False,1499,306,,,1193,524,25,p8-T8
+2007,8,1,Universidad Nacional de Catamarca,Masculino,TOTAL,True,4704,1324,,,3381,1659,168,p8-M0
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,654,117,,,537,195,20,p8-M1
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS DE LA SALUD,False,240,122,,,118,128,14,p8-M2
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE HUMANIDADES,False,758,265,,,493,205,23,p8-M3
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1359,507,,,852,633,49,p8-M4
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,687,120,,,567,214,34,p8-M5
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE CIENCIAS AGRARIAS,False,337,49,,,288,56,21,p8-M6
+2007,8,1,Universidad Nacional de Catamarca,Masculino,ESCUELA DE ARQUEOLOGIA,False,31,7,,,25,16,2,p8-M7
+2007,8,1,Universidad Nacional de Catamarca,Masculino,FACULTAD DE DERECHO,False,638,137,,,501,212,5,p8-M8
+2007,8,1,Universidad Nacional de Catamarca,Femenino,TOTAL,True,6903,1944,,,4959,2074,268,p8-F0
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE TECNOLOGIA Y CIENCIAS APLICADAS,False,266,50,,,216,13,8,p8-F1
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS DE LA SALUD,False,580,299,,,281,221,63,p8-F2
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE HUMANIDADES,False,2372,653,,,1719,463,71,p8-F3
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS EXACTAS Y NATURALES,False,1758,598,,,1160,745,51,p8-F4
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS ECONOMICAS Y DE ADMINISTRACION,False,829,124,,,705,260,36,p8-F5
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE CIENCIAS AGRARIAS,False,194,40,,,154,48,18,p8-F6
+2007,8,1,Universidad Nacional de Catamarca,Femenino,ESCUELA DE ARQUEOLOGIA,False,43,11,,,32,12,1,p8-F7
+2007,8,1,Universidad Nacional de Catamarca,Femenino,FACULTAD DE DERECHO,False,861,169,,,692,312,20,p8-F8
+2007,10,1.1,Escuela de Arqueologia,Total,TOTAL,True,75,18,,,57,28,3,p10-T0
+2007,10,1.1,Escuela de Arqueologia,Total,Licenciatura en Arqueología,False,75,18,,,57,28,3,p10-T1
+2007,10,1.1,Escuela de Arqueologia,Masculino,TOTAL,True,,,,,,,,p10-M0
+2007,10,1.1,Escuela de Arqueologia,Masculino,Licenciatura en Arqueología,False,31,7,,,24,16,2,p10-M1
+2007,10,1.1,Escuela de Arqueologia,Femenino,TOTAL,True,,,,,,,,p10-F0
+2007,10,1.1,Escuela de Arqueologia,Femenino,Licenciatura en Arqueología,False,44,11,,,33,12,1,p10-F1
+2007,11,1.2,Facultad de Ciencias Agrarias,Total,TOTAL,True,531,89,,,442,104,39,p11-T0
+2007,11,1.2,Facultad de Ciencias Agrarias,Total,Ingeniería Agronómica,False,437,67,,,370,61,26,p11-T1
+2007,11,1.2,Facultad de Ciencias Agrarias,Total,Ingeniería de Paisajes,False,34,9,,,25,20,0,p11-T2
+2007,11,1.2,Facultad de Ciencias Agrarias,Total,Técnicatura en Parques y Jardines,False,60,13,,,47,23,13,p11-T3
+2007,11,1.2,Facultad de Ciencias Agrarias,Masculino,TOTAL,True,337,49,,,288,56,21,p11-M0
+2007,11,1.2,Facultad de Ciencias Agrarias,Masculino,Ingeniería Agronómica,False,291,39,,,252,42,17,p11-M1
+2007,11,1.2,Facultad de Ciencias Agrarias,Masculino,ingeniería de Paisajes,False,13,6,,,7,8,0,p11-M2
+2007,11,1.2,Facultad de Ciencias Agrarias,Masculino,Técnicatura en Parques y Jardines,False,33,4,,,29,6,4,p11-M3
+2007,11,1.2,Facultad de Ciencias Agrarias,Femenino,TOTAL,True,194,40,,,154,48,18,p11-F0
+2007,11,1.2,Facultad de Ciencias Agrarias,Femenino,ingeniería Agronómica,False,146,28,,,118,19,9,p11-F1
+2007,11,1.2,Facultad de Ciencias Agrarias,Femenino,ingeniería de Paisajes,False,21,3,,,18,12,0,p11-F2
+2007,11,1.2,Facultad de Ciencias Agrarias,Femenino,Técnicatura en Parques y Jardines,False,27,9,,,18,17,9,p11-F3
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Total,TOTAL,True,1516,244,,,1272,474,70,p12-T0
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Total,Contador Público Nacional,False,1237,178,,,1059,305,47,p12-T1
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Total,Técnicatura en Administración Pública,False,0,0,,,0,0,4,p12-T2
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Total,Licenciatura en Administración,False,189,65,,,124,39,3,p12-T3
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Total,Técnico en Administración de Educación Superior,False,90,1,,,89,130,16,p12-T4
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Masculino,TOTAL,True,687,120,,,567,214,34,p12-M0
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Masculino,Contador Público Nacional,False,562,91,,,471,156,28,p12-M1
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Masculino,Técnicatura en Administración Pública,False,0,0,,,0,0,1,p12-M2
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Masculino,Licenciatura en Administración,False,90,29,,,61,13,2,p12-M3
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Masculino,Técnicatura en Administración de Educación Superior,False,35,0,,,35,45,3,p12-M4
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Femenino,TOTAL,True,829,124,,,705,260,36,p12-F0
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Femenino,Contador Público Nacional,False,675,87,,,588,149,19,p12-F1
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Femenino,Técnicatura en Administración Pública,False,0,0,,,0,0,3,p12-F2
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Femenino,Licenciatura en Administración,False,99,36,,,63,26,1,p12-F3
+2007,12,1.3,Fac. de Cs. Econ6micas y de Administracidn,Femenino,Técnico en Administración de Educación Superior,False,55,1,,,54,85,13,p12-F4
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,TOTAL,True,3117,1105,,,2012,1378,100,p13-T0
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Química,False,117,38,,,79,59,2,p13-T1
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Química,False,143,44,,,99,50,0,p13-T2
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Biología,False,283,94,,,189,71,2,p13-T3
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Ciencias Biológicas,False,196,45,,,151,85,0,p13-T4
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Matemática,False,178,72,,,106,76,12,p13-T5
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Matemática,False,110,40,,,70,109,1,p13-T6
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado de Física,False,35,10,,,25,6,0,p13-T7
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Física,False,24,8,,,16,8,3,p13-T8
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Cs. Naturales,False,143,10,,,133,64,1,p13-T9
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Tecnología,False,181,41,,,140,106,50,p13-T10
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnicatura en Tecnología Educativa,False,240,116,,,124,83,10,p13-T11
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Licenciatura en Tecnología Educativa,False,267,132,,,135,87,0,p13-T12
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Profesorado en Computación,False,467,138,,,329,188,5,p13-T13
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnicatura en Informática,False,550,211,,,339,257,4,p13-T14
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnicatura Químico Universitario,False,143,71,,,72,85,10,p13-T15
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnicatura en Laboratorio de Biología,False,0,0,,,0,1,0,p13-T16
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,"""Licenciatura en Estadística",False,19,15,,,4,17,0,p13-T17
+2007,13,1.4,Facultad de Ciencias Exactas y Naturales,Total,Técnicatura en Estadísticas,False,21,20,,,1,26,0,p13-T18
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,TOTAL,True,1359,507,,,852,633,49,p14-M0
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Química,False,33,10,,,23,6,0,p14-M1
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Química,False,40,11,,,29,14,0,p14-M2
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Biología,False,75,32,,,43,21,0,p14-M3
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Ciencias Biológicas,False,45,17,,,28,20,0,p14-M4
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Matemática,False,72,30,,,42,32,4,p14-M5
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Matemática,False,38,18,,,20,49,1,p14-M6
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado de Fisica,False,22,5,,,17,3,0,p14-M7
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Física,False,18,5,,,13,6,1,p14-M8
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Cs. Naturales,False,29,0,,,29,16,0,p14-M9
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Tecnología,False,102,22,,,80,53,31,p14-M10
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnicatura en Tecnología Educativa,False,96,46,,,50,42,4,p14-M11
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Tecnología Educativa,False,112,56,,,56,37,0,p14-M12
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Profesorado en Computación,False,268,83,,,185,122,3,p14-M13
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnicatura en Informática,False,349,139,,,210,164,4,p14-M14
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnicatura Químico Universitario,False,45,19,,,26,31,1,p14-M15
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnicatura en Laboratorio de Biología,False,0,0,,,0,1,0,p14-M16
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Licenciatura en Estadística,False,8,7,,,1,7,0,p14-M17
+2007,14,1.4,Facultad de Ciencias Exactas y Naturales,Masculino,Técnicatura en Estadísticas,False,7,7,,,0,9,0,p14-M18
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,TOTAL,True,1758,598,,,1160,745,51,p15-F0
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Química,False,84,28,,,56,53,2,p15-F1
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Química,False,103,33,,,70,36,0,p15-F2
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Biología,False,208,62,,,146,50,2,p15-F3
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Ciencias Biológicas,False,151,28,,,123,65,0,p15-F4
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Matemática,False,106,42,,,64,44,8,p15-F5
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Matemática,False,72,22,,,50,60,0,p15-F6
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado de Física,False,13,5,,,8,3,0,p15-F7
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Física,False,6,3,,,3,2,2,p15-F8
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Cs. Naturales,False,114,10,,,104,48,1,p15-F9
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Tecnología,False,79,19,,,60,53,19,p15-F10
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Téenicatura en Tecnología Educativa,False,144,70,,,74,41,6,p15-F11
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Tecnología Educativa,False,155,76,,,79,50,0,p15-F12
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Profesorado en Computación,False,199,55,,,144,66,2,p15-F13
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnicatura en informática,False,201,72,,,129,93,0,p15-F14
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnicatura Químico Universitario,False,98,52,,,46,54,9,p15-F15
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnicatura en Laboratorio de Biología,False,0,0,,,0,0,0,p15-F16
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Licenciatura en Estadística,False,11,8,,,3,10,0,p15-F17
+2007,15,1.4,Facultad de Ciencias Exactas y Naturales,Femenino,Técnicatura en Estadísticas,False,14,13,,,1,17,0,p15-F18
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,TOTAL,True,820,421,,,399,349,77,p16-T0
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Licenciatura en Educación Física,False,62,28,,,34,82,8,p16-T1
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Licenciatura en Enfermería,False,306,105,,,201,170,42,p16-T2
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Licenciatura en Bromatología,False,210,54,,,156,97,8,p16-T3
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Obstetricia,False,8,0,,,8,0,19,p16-T4
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Licenciatura en Obstetricia,False,36,36,,,0,0,0,p16-T5
+2007,16,1.5,Facultad de Ciencias de la Salud,Total,Tecnicatura en Hemoterapia,False,198,198,,,0,0,0,p16-T6
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,TOTAL,True,240,122,,,118,128,14,p16-M0
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Educación Física,False,47,19,,,28,55,4,p16-M1
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Enfermería,False,82,36,,,46,38,9,p16-M2
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Bromatología,False,61,17,,,44,35,1,p16-M3
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Obstetricia,False,0,0,,,0,0,0,p16-M4
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Licenciatura en Obstetricia,False,0,0,,,0,0,0,p16-M5
+2007,16,1.5,Facultad de Ciencias de la Salud,Masculino,Tecnicatura en Hemoterapia,False,50,50,,,0,0,0,p16-M6
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,TOTAL,True,580,299,,,281,221,63,p16-F0
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Educación Física,False,15,9,,,6,27,4,p16-F1
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Enfermería,False,224,69,,,155,132,33,p16-F2
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Bromatología,False,149,37,,,112,62,7,p16-F3
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Obstetricia,False,8,0,,,8,0,19,p16-F4
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Licenciatura en Obstetricia,False,36,36,,,0,0,0,p16-F5
+2007,16,1.5,Facultad de Ciencias de la Salud,Femenino,Tecnicatura en Hemoterapia,False,148,148,,,0,0,0,p16-F6
+2007,17,1.6,Facultad de Derecho,Total,TOTAL,True,1499,306,,,1193,524,25,p17-T0
+2007,17,1.6,Facultad de Derecho,Total,Abogacia,False,1499,306,,,1193,524,25,p17-T1
+2007,17,1.6,Facultad de Derecho,Masculino,TOTAL,True,638,137,,,501,212,5,p17-M0
+2007,17,1.6,Facultad de Derecho,Masculino,Abogacia,False,638,137,,,501,212,5,p17-M1
+2007,17,1.6,Facultad de Derecho,Femenino,TOTAL,True,861,169,,,692,312,20,p17-F0
+2007,17,1.6,Facultad de Derecho,Femenino,_ Abogacia,False,861,169,,,692,312,20,p17-F1
+2007,18,1.7,Facultad de Humanidades,Total,TOTAL,True,3130,918,,,2212,668,94,p18-T0
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Geografía,False,221,70,,,151,51,1,p18-T1
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Geografía,False,65,12,,,53,10,7,p18-T2
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Filosofía y Ciencias de la Educación,False,358,119,,,239,80,8,p18-T3
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Ciencias de la Educación,False,142,7,,,135,4,9,p18-T4
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Filosofía,False,29,6,,,23,0,1,p18-T5
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Inglés,False,374,76,,,298,58,5,p18-T6
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Inglés,False,33,11,,,22,6,0,p18-T7
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado Superior en Inglés,False,23,1,,,22,5,2,p18-T8
+2007,18,1.7,Facultad de Humanidades,Total,Traductorado Público Nacional en Inglés,False,151,60,,,91,48,8,p18-T9
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Francés,False,41,15,,,26,9,0,p18-T10
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Francés,False,13,0,,,13,0,0,p18-T11
+2007,18,1.7,Facultad de Humanidades,Total,Traductorado Público Nacional en Francés,False,10,3,,,7,4,0,p18-T12
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Letras,False,211,47,,,164,52,1,p18-T13
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Letras,False,37,12,,,25,8,1,p18-T14
+2007,18,1.7,Facultad de Humanidades,Total,Profesorado en Historia,False,205,60,,,145,82,13,p18-T15
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Historia,False,68,20,,,48,12,1,p18-T16
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Trabajo Social,False,583,110,,,473,182,30,p18-T17
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Nivel Inicial,False,7,0,,,7,7,0,p18-T18
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Psicopedagogía,False,99,64,,,35,2,3,p18-T19
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Gestión Educativa,False,282,83,,,199,48,0,p18-T20
+2007,18,1.7,Facultad de Humanidades,Total,Licenciatura en Comunicación Social,False,36,0,,,36,0,4,p18-T21
+2007,18,1.7,Facultad de Humanidades,Total,"Licenciatura en Educación Especial (*,)",False,142,142,,,0,0,0,p18-T22
+2007,19,1.7,Facultad de Humanidades,Masculino,TOTAL,True,758,265,,,493,205,23,p19-M0
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Geografía,False,108,43,,,65,34,0,p19-M1
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Geografía,False,31,6,,,25,2,4,p19-M2
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Filosofía y Ciencias de la Educación,False,106,43,,,63,22,0,p19-M3
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Ciencias de la Educación,False,14,2,,,12,3,0,p19-M4
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Filosofía,False,13,3,,,10,2,1,p19-M5
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Inglés,False,78,24,,,54,26,0,p19-M6
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Inglés,False,6,2,,,4,1,0,p19-M7
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado Superior en Inglés,False,2,0,,,2,1,1,p19-M8
+2007,19,1.7,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Inglés,False,32,6,,,26,10,1,p19-M9
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Francés,False,13,10,,,3,1,0,p19-M10
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Francés,False,0,0,,,0,0,0,p19-M11
+2007,19,1.7,Facultad de Humanidades,Masculino,Traductorado Público Nacional en Francés,False,2,1,,,1,1,0,p19-M12
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Letras,False,47,12,,,35,12,0,p19-M13
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Letras,False,11,5,,,6,0,0,p19-M14
+2007,19,1.7,Facultad de Humanidades,Masculino,Profesorado en Historia,False,94,35,,,59,50,11,p19-M15
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Historia,False,42,16,,,26,3,1,p19-M16
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Trabajo Social,False,77,22,,,55,31,2,p19-M17
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Nivel Inicial,False,0,0,,,0,0,0,p19-M18
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Psicopedagogía,False,8,5,,,3,0,0,p19-M19
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Gestión Educativa,False,56,21,,,35,6,0,p19-M20
+2007,19,1.7,Facultad de Humanidades,Masculino,Licenciatura en Comunicación Social,False,9,0,,,9,0,2,p19-M21
+2007,19,1.7,Facultad de Humanidades,Masculino,"Licenciatura en Educación Especial (*,)",False,9,9,,,0,0,0,p19-M22
+2007,20,1.7,Facultad de Humanidades,Femenino,TOTAL,True,2372,653,,,1719,465,71,p20-F0
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Geografía,False,113,27,,,86,17,1,p20-F1
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Geografía,False,34,6,,,28,8,3,p20-F2
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Filosofía y Ciencias de la Educación,False,252,76,,,176,58,8,p20-F3
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Ciencias de la Educación,False,128,5,,,123,1,9,p20-F4
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Filosofía,False,16,3,,,13,0,0,p20-F5
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Inglés,False,296,52,,,244,32,5,p20-F6
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Inglés,False,27,9,,,18,5,0,p20-F7
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado Superior en Ingiés,False,21,1,,,20,4,1,p20-F8
+2007,20,1.7,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Inglés,False,119,54,,,65,38,7,p20-F9
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Francés,False,28,5,,,23,8,0,p20-F10
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Francés,False,13,0,,,13,0,0,p20-F11
+2007,20,1.7,Facultad de Humanidades,Femenino,Traductorado Público Nacional en Francés,False,8,2,,,6,3,0,p20-F12
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Letras,False,164,35,,,129,40,1,p20-F13
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Letras,False,26,7,,,19,8,1,p20-F14
+2007,20,1.7,Facultad de Humanidades,Femenino,Profesorado en Historia,False,111,25,,,86,32,2,p20-F15
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Historia,False,26,4,,,22,9,0,p20-F16
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Trabajo Social,False,506,88,,,418,151,28,p20-F17
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Nivel Inicial,False,7,0,,,7,7,0,p20-F18
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Psicopedagogía,False,91,59,,,32,2,3,p20-F19
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Gestión Educativa,False,226,62,,,164,42,0,p20-F20
+2007,20,1.7,Facultad de Humanidades,Femenino,Licenciatura en Comunicación Social,False,27,0,,,27,0,2,p20-F21
+2007,20,1.7,Facultad de Humanidades,Femenino,"Licenciatura en Educación Especial (*,)",False,133,133,,,0,0,0,p20-F22
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,TOTAL,True,920,167,,,753,208,28,p21-T0
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,Ingeniería en Minas,False,114,33,,,81,27,3,p21-T1
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,ingeniería en Informática,False,270,62,,,208,94,0,p21-T2
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,Licenciatura en Sistemas de Información,False,133,0,,,133,0,11,p21-T3
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,Licenciatura en Geología,False,102,15,,,87,11,3,p21-T4
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,ingeniería Agrimensor,False,125,23,,,102,27,9,p21-T5
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,Ingeniería Civil,False,19,0,,,19,3,0,p21-T6
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Total,Ingeniería Electrónica,False,157,34,,,123,46,2,p21-T7
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,TOTAL,True,654,117,,,537,195,20,p21-M0
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,Inger iría en Minas,False,70,18,,,52,27,2,p21-M1
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,ingeniería en Informática,False,185,47,,,138,82,0,p21-M2
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,Licenciatura en Sistemas de Información,False,82,0,,,82,0,4,p21-M3
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,Licenciatura en Geología,False,55,3,,,52,11,3,p21-M4
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,Ingeniería Agrimensor,False,99,19,,,80,26,9,p21-M5
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,Ingeniería Civil,False,18,0,,,18,3,0,p21-M6
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Masculino,ingeniería Electrónica,False,145,30,,,115,46,2,p21-M7
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,TOTAL,True,266,50,,,216,13,8,p21-F0
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,Ingeniería en Minas,False,44,15,,,29,0,1,p21-F1
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,Ingeniería en Informática,False,85,15,,,70,12,0,p21-F2
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,Licenciatura en Sistemas de Información,False,51,0,,,51,0,7,p21-F3
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,Licenciatura en Geología,False,47,12,,,35,0,0,p21-F4
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,ingeniería Agrimensor,False,26,4,,,22,1,0,p21-F5
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,¡Ingenieria Civil,False,1,0,,,1,0,0,p21-F6
+2007,21,1.8,Facultad de Tecnologia y Cs. Aplicadas,Femenino,ingeniería Electrónica,False,12,4,,,8,0,0,p21-F7

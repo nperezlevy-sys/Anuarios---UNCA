@@ -1,0 +1,11 @@
+fila_id,anio,pagina_pdf,cuadro,bloque,fila,columna,valor_leido,otras_lecturas,motivo,valor_correcto
+p8-M0,2007,8,1,Masculino,TOTAL,alumnos,4704,4704,la fila no suma (¿error impreso?),
+p8-M0,2007,8,1,Masculino,TOTAL,nuevos_inscriptos,1324,1324,la fila no suma (¿error impreso?),
+p8-M0,2007,8,1,Masculino,TOTAL,reinscriptos,3381,3381,la fila no suma (¿error impreso?),
+p8-M0,2007,8,1,Masculino,TOTAL,no_reinscriptos,1659,1659,la fila no suma (¿error impreso?),
+p8-M0,2007,8,1,Masculino,TOTAL,egresados,168,168,la fila no suma (¿error impreso?),
+p8-M7,2007,8,1,Masculino,ESCUELA DE ARQUEOLOGIA,alumnos,31,31,la fila no suma (¿error impreso?),
+p8-M7,2007,8,1,Masculino,ESCUELA DE ARQUEOLOGIA,nuevos_inscriptos,7,7,la fila no suma (¿error impreso?),
+p8-M7,2007,8,1,Masculino,ESCUELA DE ARQUEOLOGIA,reinscriptos,25,25,la fila no suma (¿error impreso?),
+p8-M7,2007,8,1,Masculino,ESCUELA DE ARQUEOLOGIA,no_reinscriptos,16,16,la fila no suma (¿error impreso?),
+p8-M7,2007,8,1,Masculino,ESCUELA DE ARQUEOLOGIA,egresados,2,2,la fila no suma (¿error impreso?),
